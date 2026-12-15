@@ -1,107 +1,572 @@
 [
     {
-        "job_title": "Full Stack Developer (Node.js + React + AI/ML)",
-        "company": "Axnol Digital Solutions Pvt Ltd",
-        "url": "https://technopark.in/job-details/34819",
+        "job_title": "Full Stack Developer (.NET and Angular)",
+        "company": "Kameda Infologics (P) Ltd",
+        "url": "https://technopark.in/job-details/34857",
         "location": "Technopark",
-        "closing_date": "12 Jan 2027",
-        "job_description": "<h2>Full Stack Developer (Node.js + React + AI/ML)</h2>\n<p><strong>Experience:</strong> 3+ Years</p>\n<h3>Required Technical Skills</h3>\n<p><strong>Backend Development</strong>\n- Node.js\n- TypeScript\n- NestJS</p>\n<p><strong>Frontend Development</strong>\n- React.js\n- TypeScript\n- Vite\n- Material UI</p>\n<p><strong>Database Management</strong>\n- MongoDB Atlas\n- PostgreSQL\n- Relational and document\u2011oriented databases</p>\n<p><strong>AI/ML Development</strong>\n- Python\n- FastAPI\n- PyTorch\n- TensorFlow\n- LangChain</p>\n<p><strong>AI\u2011Powered Development \u2013 Claude AI</strong>\n- Hands\u2011on experience using Claude AI (Anthropic) for website and application development\n- Integration of Claude API into web applications\n- Knowledge of AI\u2011powered website development and automation\n- Prompt engineering and AI\u2011driven development workflows\n- Using AI tools for coding, debugging, and optimization</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Develop and maintain scalable web applications</li>\n<li>Build responsive, user\u2011friendly frontend interfaces</li>\n<li>Develop robust backend APIs and microservices</li>\n<li>Manage database design, integration, and optimization</li>\n<li>Integrate AI/ML models and Claude AI capabilities into web applications</li>\n<li>Develop AI\u2011powered website features and automation solutions</li>\n<li>Collaborate with the development team to deliver high\u2011quality solutions</li>\n<li>Troubleshoot, test, and optimize application performance</li>\n</ul>",
+        "closing_date": "23 Dec 2026",
+        "job_description": "<h2>Company Overview</h2>\n<p>Kameda Infologics (KI) is a provider of integrated IT solutions for the healthcare industry. For several decades KI has pursued perfection to develop world\u2011class software products specializing in healthcare, with R&amp;D headquarters in Japan &amp; India and branches in UAE, KSA, USA, Malaysia, and UK.</p>\n<h2>Position: Full Stack Developer</h2>\n<p>We are seeking a skilled and enthusiastic Full Stack Developer with hands\u2011on experience in modern web technologies to join our development team. The ideal candidate will have a strong background in both front\u2011end and back\u2011end development, with exposure to cloud\u2011native practices and CI/CD environments.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design, develop, and maintain scalable and high\u2011performance web applications using <strong>.NET Core</strong> and <strong>Angular</strong>.</li>\n<li>Collaborate with cross\u2011functional teams to define, design, and deliver new features.</li>\n<li>Develop, integrate, and maintain <strong>microservices</strong> architecture for modular and efficient systems.</li>\n<li>Work with relational databases such as <strong>MSSQL</strong>, <strong>Oracle</strong>, or <strong>PostgreSQL</strong>, ensuring optimal performance and data integrity.</li>\n<li>Implement and maintain <strong>CI/CD pipelines</strong>; basic exposure to <strong>Docker</strong> and <strong>Kubernetes</strong> is an added advantage.</li>\n<li>Debug, troubleshoot, and resolve issues across development, testing, and production environments.</li>\n<li>Manage and maintain code repositories using <strong>Git</strong>, ensuring proper version control and code quality.</li>\n<li>Follow <strong>Clean Code</strong> principles and contribute to maintaining a robust and maintainable codebase.</li>\n<li>Work in an <strong>Agile</strong> environment, participating in sprint planning, reviews, and retrospectives.</li>\n</ul>",
         "tags": [
-            "3+ Years",
-            "Node.js",
+            "2-4 Years",
+            ".NET Core",
+            "Angular",
+            "Microservices"
+        ],
+        "summary": "Full Stack Developer needed to build high\u2011performance web apps using .NET Core and Angular, with microservices, CI/CD, and Agile experience."
+    },
+    {
+        "job_title": "SENIOR TECHNICAL BUSINESS ANALYST",
+        "company": "Gnx Digital Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34856",
+        "location": "Technopark",
+        "closing_date": "21 Dec 2026",
+        "job_description": "<h2>Job Summary</h2>\n<p>We are looking for a technically strong <strong>Senior Business Analyst</strong> with <strong>6+ years</strong> of experience in handling software development and AI-based projects. The ideal candidate should possess a strong understanding of software technologies, application architecture, system integrations and AI/GenAI solutions.</p>\n<p>The candidate will act as a bridge between clients, business stakeholders, architects and development teams, translating business requirements into detailed technical specifications and ensuring successful project execution.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Lead requirement gathering and analysis for AI-based and enterprise software development projects.</li>\n<li>Understand business requirements and translate them into functional and technical specifications.</li>\n<li>Work closely with software developers, solution architects, AI/ML engineers and QA teams.</li>\n<li>Analyse existing systems, application architecture, workflows and technical dependencies.</li>\n<li>Participate in technical discussions covering solution design, APIs, databases and system integrations.</li>\n<li>Define project scope, requirements, user stories, acceptance criteria and functional workflows.</li>\n<li>Understand AI/GenAI use cases and translate business problems into potential technical solutions.</li>\n<li>Coordinate with development teams throughout the SDLC, from requirement analysis to deployment.</li>\n<li>Identify technical gaps, project risks, dependencies and implementation challenges.</li>\n<li>Prepare BRD, FRD, SRS, technical requirement documents, process flows and use cases.</li>\n<li>Support sprint planning, backlog prioritisation, UAT and release activities.</li>\n<li>Conduct client meetings, requirement workshops and technical discussions.</li>\n<li>Ensure business requirements are accurately implemented and delivered.</li>\n</ul>\n<h2>Technical Skills</h2>\n<p><strong>Software Development &amp; Architecture</strong>\n- Strong understanding of SDLC and software development methodologies.\n- Knowledge of programming concepts and exposure to Python, Java, C#, .NET or JavaScript.\n- Understanding of frontend, backend and full\u2011stack application development.\n- Knowledge of application architecture, microservices and system design.</p>\n<p><strong>AI &amp; Emerging Technologies</strong>\n- Understanding of AI, Machine Learning and Generative AI concepts.\n- Exposure to LLMs, RAG, AI agents and AI\u2011powered applications.\n- Ability to understand AI use cases, workflows and technical implementation requirements.\n- Knowledge of AI integrations and intelligent automation is an advantage.</p>\n<p><strong>APIs, Databases &amp; Integrations</strong>\n- Strong understanding of REST APIs, web services and third\u2011party integrations.\n- Knowledge of SQL, database structures and data mapping.\n- Familiarity with JSON and XML.\n- Exposure to cloud technologies such as AWS or Azure.</p>\n<p><strong>Tools &amp; Methodologies</strong>\n- Jira, Confluence, Azure DevOps or similar tools.\n- Agile/Scrum and Waterfall methodologies.\n- UML diagrams, workflow modelling and process documentation.\n- Experience preparing technical and functional documentation.</p>\n<h2>Required Qualifications</h2>\n<ul>\n<li>6+ years of experience as a Technical Business Analyst or Senior Business Analyst in IT/software development.</li>\n<li>Proven experience handling software development projects.</li>\n<li>Strong technical understanding of software applications, APIs, databases and integrations.</li>\n<li>Experience working closely with development and technical teams.</li>\n<li>Ability to understand technical challenges and translate them into business requirements.</li>\n<li>Excellent client communication, stakeholder management and analytical skills.</li>\n<li>Strong problem\u2011solving and documentation skills.</li>\n</ul>\n<h2>Preferred Qualifications</h2>\n<ul>\n<li>Experience in AI/GenAI\u2011based projects.</li>\n<li>Exposure to RPA, automation and enterprise application development.</li>\n<li>Experience working with international clients.</li>\n<li>Previous software development or technical background is an added advantage.</li>\n</ul>",
+        "tags": [
+            "6+ Years",
+            "AI/GenAI",
+            "Python",
+            "REST APIs"
+        ],
+        "summary": "Senior Business Analyst leads AI-driven software projects, bridging business and technical teams to deliver robust solutions. Requires 6+ years IT experience."
+    },
+    {
+        "job_title": "Senior Dot Net Developer",
+        "company": "Kenland It Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34855",
+        "location": "Technopark",
+        "closing_date": "23 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p><strong>Junior ASP.NET Developer</strong> (4+ years experience)</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Design, develop, and maintain web applications using <strong>ASP.NET MVC</strong> and <strong>.NET Core</strong>.</li>\n<li>Develop, test, and deploy ASP.NET MVC applications.</li>\n<li>Collaborate with cross\u2011functional teams to define and implement new features.</li>\n<li>Debug and resolve software issues to ensure optimal performance.</li>\n<li>Participate in code reviews and follow best coding practices.</li>\n<li>Maintain and improve existing applications, identifying areas for optimization.</li>\n<li>Stay updated with the latest technologies and ASP.NET best practices.</li>\n<li>Document code and technical designs for future reference.</li>\n<li>Provide basic technical support and troubleshooting for applications in production.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>4+ years of professional experience in ASP.NET development.</li>\n<li>Strong knowledge of <strong>ASP.NET MVC</strong>, <strong>.NET Core</strong>, and <strong>C#</strong>.</li>\n<li>Experience with web development, testing, and deployment processes.</li>\n<li>Ability to work collaboratively in a team environment.</li>\n</ul>",
+        "tags": [
+            "4+ Years",
+            "ASP.NET MVC",
+            ".NET Core",
+            "C#"
+        ],
+        "summary": "Junior ASP.NET Developer needed to design, develop, and maintain web applications using ASP.NET MVC and .NET Core. Responsibilities include coding, testing, debugging, and support."
+    },
+    {
+        "job_title": "ETL Tester",
+        "company": "Se-Mentor Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34854",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Position: ETL Tester (Pharma Domain)</h2>\n<ul>\n<li><strong>Location:</strong> Kochi</li>\n<li><strong>Experience Required:</strong> 4+ Years</li>\n<li><strong>Notice Period:</strong> Immediate to 15 Days</li>\n<li><strong>Interview Process:</strong> Final round will be face-to-face (F2F) in Kochi</li>\n<li><strong>Domain:</strong> Pharma</li>\n</ul>",
+        "tags": [
+            "4+ Years",
+            "ETL Testing",
+            "Pharma Domain",
+            "Kochi"
+        ],
+        "summary": "Seeking an ETL Tester with 4+ years experience for Pharma domain projects in Kochi. Immediate joiners preferred; final interview on-site."
+    },
+    {
+        "job_title": "Business Analyst cum Project Manager",
+        "company": "Se-Mentor Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34853",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<ul>\n<li><strong>Experience:</strong> 8+ Years</li>\n<li><strong>Location:</strong> Kochi / Bangalore</li>\n<li><strong>Notice Period:</strong> Immediate to 15 Days</li>\n</ul>\n<p><strong>Preferred Background:</strong>\n- Strong Senior Business Analyst experience\n- Direct client handling for UK/US markets\n- Prior exposure to Project Management role</p>",
+        "tags": [
+            "8+ Years",
+            "Senior Business Analyst",
+            "Client Management",
+            "Project Management"
+        ],
+        "summary": "Seeking a senior business analyst with 8+ years experience, capable of handling UK/US clients and project management. Immediate start, based in Kochi or Bangalore."
+    },
+    {
+        "job_title": "Business Development Associate (BDA)",
+        "company": "Yarab Technologies (P) Ltd",
+        "url": "https://technopark.in/job-details/34852",
+        "location": "Technopark",
+        "closing_date": "21 Dec 2026",
+        "job_description": "<h2>Role Overview</h2>\n<p>We are seeking a <strong>high\u2011performing Business Development Associate (BDA)</strong> with proven international sales experience in the <strong>UK General Insurance</strong> sector. The role is commercially focused and combines sales acquisition, customer retention, renewals management, upselling, and revenue growth. The ideal candidate will be commercially astute, process\u2011driven, compliance\u2011aware, and capable of handling regulated insurance conversations while operating in an international sales environment.</p>\n<h2>Key Responsibilities</h2>\n<h3>Sales &amp; New Business Acquisition</h3>\n<ul>\n<li>Proactively generate new business leads and convert prospects into policyholders</li>\n<li>Conduct outbound and inbound sales activity targeting UK customers</li>\n<li>Deliver structured sales conversations aligned with UK regulatory standards</li>\n<li>Achieve individual and team revenue targets</li>\n</ul>\n<h3>Retention &amp; Renewals</h3>\n<ul>\n<li>Manage customer retention journeys to minimise churn</li>\n<li>Handle renewals proactively through structured engagement strategies</li>\n<li>Identify attrition risks and apply targeted retention techniques</li>\n<li>Improve customer lifetime value (CLV)</li>\n</ul>\n<h3>Upselling &amp; Cross\u2011selling</h3>\n<ul>\n<li>Identify upsell opportunities across insurance products and add\u2011ons</li>\n<li>Drive product penetration across the existing customer base</li>\n<li>Maximise policy value through compliant product recommendations</li>\n</ul>\n<h3>Customer Relationship Management</h3>\n<ul>\n<li>Build long\u2011term customer relationships</li>\n<li>Maintain accurate CRM records</li>\n<li>Ensure data accuracy, auditability, and traceability</li>\n<li>Follow structured sales pipelines and workflows</li>\n</ul>\n<h3>Compliance &amp; Quality</h3>\n<ul>\n<li>Operate within UK General Insurance regulatory frameworks</li>\n<li>Adhere to FCA\u2011aligned conduct standards</li>\n<li>Maintain call quality, documentation, and audit readiness</li>\n<li>Follow internal governance and compliance processes</li>\n</ul>",
+        "tags": [
+            "2-4 Years",
+            "UK General Insurance",
+            "Sales Acquisition",
+            "Regulatory Compliance"
+        ],
+        "summary": "Business Development Associate drives UK insurance sales, retention, and upselling while ensuring regulatory compliance. Focus on revenue growth and customer relationships."
+    },
+    {
+        "job_title": "Sales Manager \u2013 Retail Insurance",
+        "company": "Yarab Technologies (P) Ltd",
+        "url": "https://technopark.in/job-details/34851",
+        "location": "Technopark",
+        "closing_date": "21 Dec 2026",
+        "job_description": "<h2>Sales Manager \u2013 UK Domestic Insurance Portfolio</h2>\n<p>We are seeking an experienced and driven <strong>Sales Manager</strong> to lead growth across our UK domestic insurance portfolio, covering both:\n- Direct\u2011to\u2011customer (D2C) sales channels\n- Landlord and letting agent (B2B2C) distribution channels</p>\n<p>This senior leadership role is within an FCA\u2011regulated general insurance business and is responsible for driving commercial performance, managing sales teams, and ensuring excellent customer outcomes across all channels.</p>\n<p><strong>Key Responsibilities</strong></p>\n<h3>Sales Growth &amp; Revenue Performance</h3>\n<ul>\n<li>Own and deliver sales targets across direct customers, landlords, and letting\u2011agent channels.</li>\n<li>Drive growth in Gross Written Premium (GWP), policy volumes, renewals and upsells.</li>\n<li>Improve conversion rates across all sales funnels (direct and partner\u2011led).</li>\n<li>Reduce cancellations and improve customer retention performance.</li>\n<li>Identify and execute growth opportunities across all distribution channels.</li>\n</ul>\n<h3>Channel &amp; Partner Management</h3>\n<ul>\n<li>Manage relationships with letting agents, landlords, and property\u2011management partners.</li>\n<li>Support onboarding and activation of new partner accounts.</li>\n<li>Ensure partners are effectively trained on products and processes.</li>\n<li>Drive performance improvement across both direct and intermediary channels.</li>\n<li>Act as escalation point for partner and customer issues.</li>\n</ul>\n<h3>Team Leadership <strong>(MANDATORY REQUIREMENT)</strong></h3>\n<ul>\n<li>Lead, manage, and develop a high\u2011performing sales team.</li>\n<li>Set KPIs, performance expectations, and accountability frameworks.</li>\n<li>Coach and develop team members through structured performance management.</li>\n<li>Manage underperformance with clear improvement plans.</li>\n<li>Build a strong, compliant, and results\u2011driven sales culture.</li>\n</ul>\n<h3>FCA Compliance &amp; Consumer Duty</h3>\n<ul>\n<li>Ensure all sales activity across direct and partner channels meets FCA requirements.</li>\n<li>Embed Consumer Duty principles across the entire customer journey:</li>\n<li>Fair value</li>\n<li>Clear communication</li>\n<li>No foreseeable harm</li>\n<li>Customer support</li>\n<li>Prevent mis\u2011selling across all channels.</li>\n<li>Work closely with Compliance and QA teams on audits, monitoring, and improvements.</li>\n</ul>\n<h3>MI, Reporting &amp; Performance Insight</h3>\n<ul>\n<li>Track and report on sales performance (direct vs partner channels), GWP, policy volumes, conversion and retention rates, cancellation and complaint trends.</li>\n<li>Provide insights and recommendations to senior leadership.</li>\n<li>Support forecasting and business planning.</li>\n</ul>\n<p><em>If you are passionate about multi\u2011channel insurance sales, partner growth, and regulated leadership, this role offers real impact and ownership.</em></p>",
+        "tags": [
+            "5+ Years",
+            "Sales Leadership",
+            "Channel Management",
+            "FCA Compliance"
+        ],
+        "summary": "Senior Sales Manager leading multi\u2011channel insurance growth, team performance, and FCA\u2011compliant customer outcomes across the UK market."
+    },
+    {
+        "job_title": "L2 SOC Analyst \u2013 Microsoft Security",
+        "company": "Gruppozenit India (P) Ltd",
+        "url": "https://technopark.in/job-details/34850",
+        "location": "Technopark",
+        "closing_date": "14 Jan 2027",
+        "job_description": "<h2>L2 SOC Analyst \u2013 Security Operations Center</h2>\n<p>We are seeking an <strong>L2 SOC Analyst</strong> to join our Security Operations Center, supporting monitoring, investigation, and response to cybersecurity incidents across customer environments. The role includes participation in a SOC shift roster and focuses on Microsoft security technologies.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Investigate and manage security incidents escalated by L1 analysts.</li>\n<li>Monitor and investigate alerts using <strong>Microsoft Sentinel</strong> and <strong>Microsoft Defender XDR</strong>.</li>\n<li>Perform advanced investigations using <strong>KQL</strong> and Advanced Hunting.</li>\n<li>Investigate endpoint threats with <strong>Microsoft Defender for Endpoint P2</strong>.</li>\n<li>Investigate phishing, malware, BEC, and email threats using <strong>Microsoft Defender for Office 365</strong>.</li>\n<li>Investigate identity\u2011related threats across <strong>Microsoft Entra ID</strong> and Active Directory.</li>\n<li>Correlate events across identities, endpoints, email, and cloud services.</li>\n<li>Identify IOCs, attack techniques, affected assets, and potential root causes.</li>\n<li>Support containment, remediation, and incident escalation.</li>\n<li>Maintain accurate incident documentation and structured shift handovers.</li>\n<li>Work according to SOC procedures, customer SLAs, and escalation processes.</li>\n</ul>",
+        "tags": [
+            "2+ Years",
+            "Microsoft Sentinel",
+            "Microsoft Defender XDR",
+            "KQL"
+        ],
+        "summary": "L2 SOC Analyst monitors, investigates, and responds to security incidents using Microsoft security tools. Works shift roster, handles escalation and documentation."
+    },
+    {
+        "job_title": "AI/ML INTERN",
+        "company": "Gaude Business Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34849",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Company Overview</h2>\n<p>Gaude Business and Infrastructure Solutions Pvt. Ltd. (Gaude AI Solutions) is an AI and enterprise software company based at Technopark, Trivandrum. The company serves clients across India, the US, the UK, the UAE, and Saudi Arabia.</p>\n<p>Gaude focuses on developing and scaling production\u2011grade AI products and enterprise platforms, working with modern technologies in Artificial Intelligence, Machine Learning, Generative AI, and Agentic AI.</p>\n<h2>Role Overview</h2>\n<p>We are looking for enthusiastic and technically curious <strong>AI/ML Interns</strong> who want hands\u2011on experience in Artificial Intelligence, Machine Learning, and Generative AI. Interns will work alongside experienced engineers on real\u2011world AI projects, assisting in developing AI\u2011powered applications, building machine learning models, integrating Large Language Models (LLMs), and exploring Agentic AI solutions.</p>\n<h2>Key Responsibilities</h2>\n<h3>Artificial Intelligence &amp; Machine Learning</h3>\n<ul>\n<li>Assist in developing and implementing basic machine learning and deep learning models.</li>\n<li>Work on data collection, preprocessing, cleaning, and analysis.</li>\n<li>Explore supervised and unsupervised machine learning algorithms.</li>\n<li>Assist in model training, testing, evaluation, and optimization.</li>\n<li>Understand and implement basic NLP techniques.</li>\n</ul>\n<h3>Generative AI &amp; LLM Development</h3>\n<ul>\n<li>Explore and work with Large Language Models (LLMs).</li>\n<li>Assist in developing AI\u2011powered applications using OpenAI APIs and other LLM platforms.</li>\n<li>Learn prompt engineering and prompt optimization techniques.</li>\n<li>Work on embeddings, semantic search, and vector databases.</li>\n<li>Assist in developing Retrieval\u2011Augmented Generation (RAG) applications.</li>\n<li>Explore LLM integration using frameworks such as LangChain and LlamaIndex.</li>\n</ul>\n<h3>Agentic AI &amp; Automation</h3>\n<ul>\n<li>Understand fundamentals of Agentic AI and AI agents.</li>\n<li>Assist in developing AI agents capable of performing specific tasks.</li>\n<li>Explore tool calling, function calling, and workflow automation.</li>\n<li>Gain exposure to multi\u2011agent frameworks such as LangGraph and CrewAI.</li>\n<li>Assist in integrating AI agents with APIs and external applications.</li>\n</ul>\n<h3>Python &amp; Backend Development</h3>\n<ul>\n<li>Develop and maintain Python\u2011based applications.</li>\n<li>Work with Python libraries such as NumPy, Pandas, Scikit\u2011learn, and PyTorch.</li>\n<li>Gain exposure to backend development using FastAPI or Flask.</li>\n<li>Assist in API integration and testing.</li>\n<li>Write clean, reusable, and well\u2011documented code.</li>\n</ul>\n<h3>Database &amp; Data Processing</h3>\n<ul>\n<li>Work with structured and unstructured datasets.</li>\n<li>Gain practical exposure to SQL and database operations.</li>\n<li>Understand data storage, retrieval, and processing.</li>\n<li>Explore vector databases such as ChromaDB, FAISS, and Pinecone.</li>\n<li>Assist in preparing datasets for AI and LLM applications.</li>\n</ul>\n<h3>Testing &amp; Deployment</h3>\n<ul>\n<li>Assist in testing and debugging AI applications.</li>\n<li>Understand model performance evaluation.</li>\n<li>Gain exposure to Git and GitHub for version control.</li>\n<li>Learn fundamentals of Docker and cloud deployment.</li>\n<li>Assist in documenting technical workflows and project implementations.</li>\n</ul>\n<h2>Required Skills &amp; Qualifications</h2>\n<ul>\n<li>Pursuing or recently completed a Bachelor's or Master's degree in Computer Science, Artificial Intelligence and Machine Learning, Data Science, Information Technology, Computer Applications, Electronics, or related fields.</li>\n<li>Basic to intermediate knowledge of Python programming.</li>\n<li>Understanding of fundamental AI and Machine Learning concepts.</li>\n<li>Basic knowledge of data structures and algorithms.</li>\n<li>Familiarity with SQL and database concepts.</li>\n<li>Strong analytical and problem\u2011solving abilities.</li>\n<li>Good communication and teamwork skills.</li>\n<li>Strong interest in learning new AI technologies and tools.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Python",
+            "Machine Learning",
+            "Large Language Models"
+        ],
+        "summary": "AI/ML Intern assisting in ML model and LLM application development, gaining Python and deployment experience; suitable for CS/AI students."
+    },
+    {
+        "job_title": "Insurance Sales Agent",
+        "company": "Orisysindia Consultancy Services (P) Ltd",
+        "url": "https://technopark.in/job-details/34848",
+        "location": "Technopark",
+        "closing_date": "22 Dec 2026",
+        "job_description": "<h2>About the Role</h2>\n<p>We are looking for a dynamic and result\u2011oriented <strong>Insurance Sales Agent</strong> with prior experience in the insurance industry. The ideal candidate will be responsible for outbound calling, lead conversion, customer follow\u2011ups, policy sales support, and maintaining strong customer relationships. The candidate must possess excellent communication skills in <strong>English and Malayalam</strong> and have a proven track record of achieving sales and conversion targets.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Make outbound calls to prospective and existing customers.</li>\n<li>Explain insurance products, benefits, and policy features clearly.</li>\n<li>Generate leads and convert prospects into customers.</li>\n<li>Follow up with interested customers through calls, WhatsApp, SMS, and emails.</li>\n<li>Build and maintain strong customer relationships.</li>\n<li>Understand customer requirements and recommend suitable insurance plans.</li>\n<li>Handle customer inquiries and provide accurate information.</li>\n<li>Maintain detailed records of customer interactions in CRM/software.</li>\n<li>Achieve daily, weekly, and monthly sales targets.</li>\n<li>Coordinate with internal teams for policy issuance and customer support.</li>\n<li>Ensure compliance with company policies and insurance regulations.</li>\n<li>Track policy renewals and generate repeat business opportunities.</li>\n</ul>",
+        "tags": [
+            "2-4 Years",
+            "Insurance Sales",
+            "Lead Conversion",
+            "CRM"
+        ],
+        "summary": "Dynamic Insurance Sales Agent role focusing on outbound calls, lead conversion, and strong customer relationship management. Requires proven sales track record."
+    },
+    {
+        "job_title": "Marketing Operations & Program Manager",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/34847",
+        "location": "Technopark",
+        "closing_date": "22 Dec 2026",
+        "job_description": "<h2>Experience</h2>\n<ul>\n<li><strong>6-8 years</strong></li>\n</ul>\n<h2>Core Platforms</h2>\n<ul>\n<li>GA4</li>\n<li>Looker Studio</li>\n<li>Power BI</li>\n<li>Excel</li>\n<li>Project management tools</li>\n<li>CRM / CDP</li>\n<li>Marketing analytics platforms</li>\n</ul>\n<h2>Primary Business Impact</h2>\n<ul>\n<li>Faster execution</li>\n<li>Improved accountability</li>\n<li>Reporting reliability</li>\n<li>Leadership productivity</li>\n</ul>\n<h2>Role Objective</h2>\n<p>Act as the operational extension of marketing leadership, owning cross\u2011channel initiative tracking, execution governance, performance intelligence, and stakeholder accountability to ensure the successful delivery of Way's 2027 marketing roadmap. This cross\u2011functional marketing role covers SEO, AEO/GEO, SEM, lifecycle marketing, social media, influencers, community, acquisition partnerships, and marketing technology.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Convert the annual marketing strategy into executable initiatives, workstreams, milestones, owners, dependencies, and measurable deliverables.</li>\n<li>Maintain a centralized marketing program tracker covering all strategic initiatives and channel\u2011level activities.</li>\n<li>Establish daily delivery tracking across channel owners, including commitments, completed work, pending deliverables and blockers.</li>\n<li>Conduct structured weekly progress reviews and independently follow through on agreed action items.</li>\n<li>Identify execution risks, resource constraints and interdepartmental dependencies before they impact timelines.</li>\n<li>Coordinate with Product, Engineering, Analytics, Finance, Operations and business vertical owners to resolve bottlenecks.</li>\n<li>Consolidate marketing performance reports across acquisition, retention, engagement, revenue and profitability.</li>\n<li>Work with Analytics and Finance to reconcile marketing KPIs with backend booking and revenue data.</li>\n<li>Analyze performance variances and challenge channel owners on missed targets, underperformance, and corrective actions.</li>\n<li>Maintain visibility into marketing investments, vendor commitments, campaign budgets, and expected returns.</li>\n<li>Track martech initiatives, including CDP evaluation, Netcore migration, attribution improvements and automation enablement.</li>\n<li>Manage cross\u2011channel campaign coordination, ensuring alignment between audiences, offers, inventory, landing pages, and measurement.</li>\n<li>Build and maintain SOPs, approval processes, governance frameworks, and reporting standards.</li>\n<li>Prepare executive review decks, monthly business reviews, and leadership decision briefs.</li>\n<li>Identify opportunities to improve marketing productivity through automation, AI, and process redesign.</li>\n<li>Independently drive assigned marketing projects from planning through execution and performance evaluation.</li>\n</ul>",
+        "tags": [
+            "6-8 Years",
+            "GA4",
+            "Power BI",
+            "Looker Studio"
+        ],
+        "summary": "Operational marketing leader drives cross\u2011channel initiatives, governance, and performance analytics, leveraging GA4, Power\u202fBI, and Looker\u202fStudio to meet 2027 roadmap goals."
+    },
+    {
+        "job_title": "Community & Reputation Manager",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/34846",
+        "location": "Technopark",
+        "closing_date": "22 Dec 2026",
+        "job_description": "<h2>Experience</h2>\n<ul>\n<li><strong>6-7 years</strong></li>\n</ul>\n<h2>Core Platforms</h2>\n<ul>\n<li>Reddit</li>\n<li>Google Business Profile</li>\n<li>Trustpilot</li>\n<li>App\u2011store reviews</li>\n<li>Social listening and reputation management tools</li>\n</ul>\n<h2>Primary Business Impact</h2>\n<ul>\n<li>Customer trust</li>\n<li>Reputation improvement</li>\n<li>Customer experience intelligence</li>\n</ul>\n<h2>Role Objective</h2>\n<p>Build Way's community marketing and online reputation management function, improving customer trust, organic brand discovery, customer sentiment, and actionable market intelligence across the US consumer ecosystem.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and own the community engagement and reputation management strategy across Way's business verticals.</li>\n<li>Identify relevant Reddit communities, travel forums, local communities, and consumer discussion platforms.</li>\n<li>Establish transparent engagement guidelines that respect community rules and avoid promotional spam or undisclosed brand participation.</li>\n<li>Build community engagement playbooks for airport travel, city parking, events, car wash, and mileage tracking.</li>\n<li>Develop a structured review of acquisition strategy targeting genuine customers at relevant post\u2011purchase moments.</li>\n<li>Establish response guidelines, escalation matrices, and SLAs for negative reviews and customer complaints.</li>\n<li>Monitor recurring customer concerns related to pricing, refunds, shuttle services, facility quality, cancellations, and booking experiences.</li>\n<li>Translate customer feedback into actionable recommendations for Product, Engineering, Customer Support, and Operations.</li>\n<li>Build location\u2011level reputation monitoring for priority parking facilities and markets.</li>\n<li>Develop crisis response protocols and proactively identify emerging reputation risks.</li>\n<li>Identify organic community partnership, content, and brand\u2011discovery opportunities.</li>\n</ul>\n<p><strong>Contact Information:</strong> <em>(not provided in the description)</em></p>",
+        "tags": [
+            "6-7 Years",
+            "Reddit",
+            "Google Business Profile",
+            "Trustpilot"
+        ],
+        "summary": "Lead Way's community marketing and reputation function, driving customer trust and market intelligence. Oversee strategy, engagement, monitoring, and crisis response across US platforms."
+    },
+    {
+        "job_title": "Team Leader-Banking Call Centre Operations-Kannur",
+        "company": "Orisysindia Consultancy Services (P) Ltd",
+        "url": "https://technopark.in/job-details/34845",
+        "location": "Technopark",
+        "closing_date": "22 Dec 2026",
+        "job_description": "<h2>Department</h2>\n<p>Banking Call Centre Operations</p>\n<h2>Process</h2>\n<p>Debt Recovery \u2013 Inbound &amp; Outbound Operations</p>\n<h2>Location</h2>\n<p>Kannur</p>\n<h2>Employment Type</h2>\n<p>Full-time</p>\n<h2>Experience</h2>\n<p>3\u20135 years in banking call centre operations, with at least 1\u20132 years in a Team Leader or supervisory role.</p>\n<h2>Role Summary</h2>\n<p>We are looking for an experienced and result\u2011oriented <strong>Team Leader</strong> to manage both inbound and outbound operations for a banking debt recovery process. The candidate will supervise agents, monitor daily operational performance, ensure recovery targets are achieved, maintain call quality standards, and coordinate with bank officials. The ideal candidate should have strong team management, communication, problem\u2011solving and analytical skills, practical knowledge of banking operations and debt recovery processes, and fluency in English and Malayalam.</p>\n<h2>Key Responsibilities</h2>\n<h3>A. Team Management and Floor Operations</h3>\n<ul>\n<li>Manage and supervise a team of inbound and outbound call centre agents.</li>\n<li>Allocate daily workloads, customer accounts and calling assignments.</li>\n<li>Monitor agent attendance, punctuality, productivity and schedule adherence.</li>\n<li>Conduct daily team briefings and performance review meetings.</li>\n<li>Guide, motivate and coach agents to achieve individual and team targets.</li>\n<li>Handle escalations and support agents in resolving complex customer cases.</li>\n<li>Identify performance gaps and implement corrective action plans.</li>\n<li>Support onboarding and training of new team members.</li>\n</ul>\n<h3>B. Inbound Operations</h3>\n<ul>\n<li>Supervise incoming customer calls related to loan repayment, overdue accounts and debt recovery.</li>\n<li>Ensure customer queries regarding outstanding dues, payment status and repayment options are handled effectively.</li>\n<li>Guide agents in handling customer requests, disputes, payment\u2011related concerns and complaints.</li>\n<li>Monitor call queues, missed calls, abandoned calls and service levels.</li>\n<li>Ensure timely resolution or escalation of customer issues.</li>\n</ul>\n<h3>C. Outbound Debt Recovery Operations</h3>\n<ul>\n<li>Plan and monitor daily outbound calling activities based on assigned overdue accounts.</li>\n<li>Ensure agents follow up with customers regarding outstanding payments and repayment commitments.</li>\n<li>Monitor promise\u2011to\u2011pay (PTP) commitments and ensure timely follow\u2011up.</li>\n<li>Review collection performance against assigned targets.</li>\n<li>Identify high\u2011priority pending cases and guide agents on appropriate follow\u2011up.</li>\n<li>Monitor contactability, right\u2011party contact, call outcomes and recovery conversion.</li>\n<li>Coordinate with the bank for account\u2011related clarifications and unresolved cases.</li>\n</ul>\n<h3>D. Performance Monitoring and Reporting</h3>\n<ul>\n<li>Track daily, weekly and monthly team performance.</li>\n<li>Monitor inbound and outbound call volumes, service levels, AHT, PTP commitments, recovery amounts, collection efficiency and agent productivity.</li>\n<li>Prepare daily, weekly and monthly operational reports.</li>\n<li>Analyse performance trends and recommend improvement measures.</li>\n<li>Present operational updates and challenges to management and bank representatives.</li>\n</ul>\n<h3>E. Quality Assurance and Compliance</h3>\n<ul>\n<li>Conduct regular call monitoring and quality audits.</li>\n<li>Ensure agents follow approved scripts, bank guidelines and recovery procedures.</li>\n<li>Maintain confidentiality of customer information and banking data.</li>\n<li>Ensure all recovery communication is professional, transparent and respectful.</li>\n<li>Ensure compliance with applicable RBI guidelines, bank policies, data protection requirements and customer grievance procedures.</li>\n<li>Escalate serious customer complaints and compliance concerns.</li>\n</ul>\n<h3>F. Bank Coordination</h3>\n<ul>\n<li>Act as the primary operational point of contact between the call centre team and bank officials.</li>\n<li>Coordinate regarding account allocation, recovery updates, customer disputes and operational issues.</li>\n<li>Communicate process changes and bank instructions to the team.</li>\n<li>Escalate technical issues, system downtime and operational bottlenecks.</li>\n<li>Participate in periodic review meetings with bank representatives.</li>\n</ul>\n<h2>Mandatory Requirements</h2>\n<ul>\n<li><strong>Language Proficiency:</strong> Fluent in English and Malayalam.</li>\n<li><strong>RBI Certification:</strong> Must complete the applicable RBI\u2011prescribed or RBI\u2011recognised certification for debt recovery/collection within four months of joining; successful completion is mandatory.</li>\n<li><strong>Relocation:</strong> Willing to relocate to and work from Kannur.</li>\n<li>Comfortable managing both inbound and outbound banking operations and working towards operational and recovery targets.</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "Team Leadership",
+            "Debt Recovery",
+            "Call Center Operations"
+        ],
+        "summary": "Team Leader needed to oversee inbound/outbound debt recovery centre operations in Kannur, managing agents and meeting recovery targets. Requires 3\u20115 years banking call centre experience."
+    },
+    {
+        "job_title": "Subject Matter Expert -Banking Call Centre Operations-Mysore",
+        "company": "Orisysindia Consultancy Services (P) Ltd",
+        "url": "https://technopark.in/job-details/34844",
+        "location": "Technopark",
+        "closing_date": "22 Dec 2026",
+        "job_description": "<h2>Department</h2>\n<p>Banking Call Centre Operations</p>\n<h2>Process</h2>\n<p>Banking \u2013 Debt Recovery (Inbound &amp; Outbound)</p>\n<h2>Location</h2>\n<p>Mysore, Karnataka</p>\n<h2>Employment Type</h2>\n<p>Full-time</p>\n<h2>Experience</h2>\n<p>3\u20135 years in banking operations, debt recovery, collections or banking call centre operations.</p>\n<h2>Role Summary</h2>\n<p>We are looking for a knowledgeable and experienced <strong>Subject Matter Expert (SME)</strong> to support banking call centre operations, covering both inbound and outbound debt recovery processes. The SME will act as the primary process knowledge resource for call centre agents, providing guidance on banking products, loan accounts, overdue payments, recovery procedures, customer queries and operational processes. The candidate should have good practical knowledge of banking operations, strong communication skills and the ability to train, guide and support agents in handling customer interactions effectively.</p>\n<h2>Key Responsibilities</h2>\n<h3>A. Banking Process Knowledge</h3>\n<ul>\n<li>Develop a thorough understanding of banking products, services and operational procedures.</li>\n<li>Provide process guidance on loan accounts, overdue payments, outstanding balances, repayment schedules and collection procedures.</li>\n<li>Understand basic banking terminology, loan classifications, repayment processes and customer account handling.</li>\n<li>Clarify process\u2011related doubts raised by agents during customer interactions.</li>\n<li>Keep the team updated on changes in banking procedures, process guidelines and bank instructions.</li>\n<li>Coordinate with bank officials to clarify complex account\u2011related and process\u2011related queries.</li>\n</ul>\n<h3>B. Inbound Operations Support</h3>\n<ul>\n<li>Guide agents in handling inbound customer calls related to loan accounts, overdue payments and repayment enquiries.</li>\n<li>Support agents in resolving customer queries regarding outstanding dues, payment confirmation and repayment options.</li>\n<li>Assist in handling complex customer complaints and escalations.</li>\n<li>Ensure agents provide accurate information based on approved banking records and guidelines.</li>\n<li>Help improve customer query resolution and first\u2011call resolution.</li>\n</ul>\n<h3>C. Outbound Debt Recovery Support</h3>\n<ul>\n<li>Guide agents on appropriate customer communication and follow\u2011up procedures for overdue accounts.</li>\n<li>Explain collection workflows, account allocation and follow\u2011up processes.</li>\n<li>Support agents in handling customer objections, payment\u2011related disputes and repayment commitments.</li>\n<li>Guide the team in tracking Promise\u2011to\u2011Pay (PTP) commitments and follow\u2011up outcomes.</li>\n<li>Help identify process gaps affecting recovery performance.</li>\n<li>Ensure agents follow approved and respectful collection practices.</li>\n</ul>\n<h3>D. Training and Knowledge Development</h3>\n<ul>\n<li>Conduct induction and process training for new employees.</li>\n<li>Provide regular refresher training on banking products, debt recovery procedures and customer handling.</li>\n<li>Prepare training materials, process documents, FAQs and standard operating procedures (SOPs).</li>\n<li>Conduct knowledge assessment sessions and evaluate agent understanding.</li>\n<li>Identify knowledge gaps and arrange focused training sessions.</li>\n<li>Support Team Leaders in improving agent productivity and process knowledge.</li>\n</ul>\n<h3>E. Quality Monitoring and Process Compliance</h3>\n<ul>\n<li>Review calls to identify process\u2011related errors and knowledge gaps.</li>\n<li>Support quality audits and provide constructive feedback to agents.</li>\n<li>Ensure agents follow approved scripts, bank policies and operational procedures.</li>\n<li>Monitor accuracy of information communicated to customers.</li>\n<li>Ensure customer confidentiality and proper handling of banking information.</li>\n<li>Promote ethical recovery practices and compliance with applicable RBI guidelines and bank instructions.</li>\n<li>Escalate serious process deviations, customer complaints and compliance concerns.</li>\n</ul>\n<h3>F. MIS, Documentation and Reporting</h3>\n<ul>\n<li>Maintain process documentation, training records and frequently asked questions.</li>\n<li>Prepare reports on training completion, knowledge assessments and recurring process issues.</li>\n<li>Analyse common customer queries and agent errors.</li>\n<li>Identify process improvement opportunities and recommend corrective actions.</li>\n<li>Share regular updates with the Team Leader and Operations Manager.</li>\n</ul>\n<h3>G. Bank and Internal Coordination</h3>\n<ul>\n<li>Coordinate with bank representatives for process clarifications and updates.</li>\n<li>Act as a bridge between bank officials, Team Leaders and call centre agents for process\u2011related matters.</li>\n<li>Communicate new instructions and process changes to the operations team.</li>\n<li>Support management during operational reviews, audits and process assessments.</li>\n</ul>\n<h2>Mandatory Requirements</h2>\n<ul>\n<li><strong>Banking Knowledge:</strong> Good practical understanding of banking operations, loan products, repayment procedures, overdue accounts and debt recovery processes.</li>\n<li><strong>Language Proficiency:</strong> Must be fluent in English and able to communicate effectively in Kannada. Both are mandatory.</li>\n<li><strong>RBI Certification:</strong> Must be willing to complete the applicable RBI\u2011prescribed or RBI\u2011recognised certification relevant to the debt recovery/collection process within four months of joining. Successful completion within the stipulated period is mandatory.</li>\n<li><strong>Relocation:</strong> Must be willing to relocate to Mysore, Karnataka.</li>\n<li>Strong communication, training and problem\u2011solving abilities.</li>\n<li>Ability to guide agents in both inbound and outbound operations.</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "Debt Recovery",
+            "Banking Operations",
+            "Call Centre Management"
+        ],
+        "summary": "Subject Matter Expert for banking call centre debt recovery, guiding agents in inbound/outbound operations and training. Requires 3-5 years banking experience."
+    },
+    {
+        "job_title": "Team Leader-Banking Call Centre Operations",
+        "company": "Orisysindia Consultancy Services (P) Ltd",
+        "url": "https://technopark.in/job-details/34843",
+        "location": "Technopark",
+        "closing_date": "21 Dec 2026",
+        "job_description": "<h2>Department</h2>\n<ul>\n<li><strong>Banking Call Centre Operations</strong></li>\n</ul>\n<h2>Process</h2>\n<ul>\n<li><strong>Debt Recovery \u2013 Inbound &amp; Outbound Operations</strong></li>\n</ul>\n<h2>Location</h2>\n<ul>\n<li>Mysore, Karnataka</li>\n</ul>\n<h2>Employment Type</h2>\n<ul>\n<li>Full-time</li>\n</ul>\n<h2>Experience</h2>\n<ul>\n<li><strong>3\u20135 years</strong> in banking call centre operations, with at least <strong>1\u20132 years</strong> in a Team Leader or supervisory role.</li>\n</ul>\n<h2>Role Summary</h2>\n<p>We are looking for an experienced and result\u2011oriented <strong>Team Leader</strong> to manage both inbound and outbound operations for a banking debt recovery process. The candidate will supervise agents, monitor daily operational performance, ensure recovery targets are achieved, maintain call quality standards, and coordinate with bank officials. The ideal candidate should have strong team management, communication, problem\u2011solving and analytical skills, practical knowledge of banking operations and debt recovery processes, and fluency in English and Kannada.</p>\n<h2>Key Responsibilities</h2>\n<h3>A. Team Management and Floor Operations</h3>\n<ul>\n<li>Manage and supervise a team of inbound and outbound call centre agents.</li>\n<li>Allocate daily workloads, customer accounts and calling assignments.</li>\n<li>Monitor agent attendance, punctuality, productivity and schedule adherence.</li>\n<li>Conduct daily team briefings and performance review meetings.</li>\n<li>Guide, motivate and coach agents to achieve individual and team targets.</li>\n<li>Handle escalations and support agents in resolving complex customer cases.</li>\n<li>Identify performance gaps and implement corrective action plans.</li>\n<li>Support onboarding and training of new team members.</li>\n</ul>\n<h3>B. Inbound Operations</h3>\n<ul>\n<li>Supervise incoming customer calls related to loan repayment, overdue accounts and debt recovery.</li>\n<li>Ensure customer queries regarding outstanding dues, payment status and repayment options are handled effectively.</li>\n<li>Guide agents in handling customer requests, disputes, payment\u2011related concerns and complaints.</li>\n<li>Monitor call queues, missed calls, abandoned calls and service levels.</li>\n<li>Ensure timely resolution or escalation of customer issues.</li>\n</ul>\n<h3>C. Outbound Debt Recovery Operations</h3>\n<ul>\n<li>Plan and monitor daily outbound calling activities based on assigned overdue accounts.</li>\n<li>Ensure agents follow up with customers regarding outstanding payments and repayment commitments.</li>\n<li>Review collection performance against assigned targets.</li>\n<li>Identify high\u2011priority pending cases and guide agents on appropriate follow\u2011up.</li>\n<li>Monitor contactability, right\u2011party contact, call outcomes and recovery conversion.</li>\n<li>Coordinate with the bank for account\u2011related clarifications and unresolved cases.</li>\n</ul>\n<h3>D. Performance Monitoring and Reporting</h3>\n<ul>\n<li>Track daily, weekly and monthly team performance.</li>\n<li>Monitor inbound and outbound call volumes, service levels, AHT, PTP commitments, recovery amounts, collection efficiency and agent productivity.</li>\n<li>Prepare daily, weekly and monthly operational reports.</li>\n<li>Analyse performance trends and recommend improvement measures.</li>\n<li>Present operational updates and challenges to management and bank representatives.</li>\n</ul>\n<h3>E. Quality Assurance and Compliance</h3>\n<ul>\n<li>Conduct regular call monitoring and quality audits.</li>\n<li>Ensure agents follow approved scripts, bank guidelines and recovery procedures.</li>\n<li>Maintain confidentiality of customer information and banking data.</li>\n<li>Ensure all recovery communication is professional, transparent and respectful.</li>\n<li>Ensure compliance with applicable RBI guidelines, bank policies, data protection requirements and customer grievance procedures.</li>\n<li>Escalate serious customer complaints and compliance concerns.</li>\n</ul>\n<h3>F. Bank Coordination</h3>\n<ul>\n<li>Act as the primary operational point of contact between the call centre team and bank officials.</li>\n<li>Coordinate regarding account allocation, recovery updates, customer disputes and operational issues.</li>\n<li>Communicate process changes and bank instructions to the team.</li>\n<li>Escalate technical issues, system downtime and operational bottlenecks.</li>\n<li>Participate in periodic review meetings with bank representatives.</li>\n</ul>\n<h2>Mandatory Requirements</h2>\n<ul>\n<li><strong>Language Proficiency:</strong> Fluent in English and Kannada (both mandatory).</li>\n<li><strong>RBI Certification:</strong> Must complete the applicable RBI\u2011prescribed or RBI\u2011recognised certification for debt recovery/collection within four months of joining.</li>\n<li><strong>Relocation:</strong> Willing to relocate to and work from Mysore, Karnataka.</li>\n<li>Comfortable managing both inbound and outbound banking operations and working towards operational and recovery targets.</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "Team Leadership",
+            "Debt Recovery",
+            "Call Centre Operations"
+        ],
+        "summary": "Team Leader for banking debt recovery call centre, overseeing inbound/outbound operations and meeting recovery targets. Requires 3\u20115 years experience and bilingual fluency."
+    },
+    {
+        "job_title": "Sr.Full Stack Developer \u2013 AI-Assisted Development & Deployment (EXP: 3+ Yrs)",
+        "company": "Reizend (P) Ltd",
+        "url": "https://technopark.in/job-details/34842",
+        "location": "Technopark",
+        "closing_date": "29 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<ul>\n<li><strong>Experience:</strong> 3-6 Years</li>\n<li><strong>Salary Package:</strong> Up to \u20b920 LPA</li>\n<li><strong>Location:</strong> Trivandrum (Work From Office)</li>\n</ul>\n<p>We are looking for a <strong>Full Stack Developer</strong> to build and deploy applications end\u2011to\u2011end, using AI coding tools as a core part of the daily workflow rather than an occasional aid. The role covers hands\u2011on development, deployment automation, and defining the specifications and standards that keep AI\u2011assisted work consistent and reliable across projects. The ideal candidate already builds software faster and better by working closely with AI tools and can help set the standards and templates other engineers on the team follow.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li><strong>Design the Practice</strong></li>\n<li>Define specification formats, API contract standards, and project templates used as the starting point for new builds.</li>\n<li>Establish coding standards, engineering\u2011context files, and AI\u2011usage guidelines that keep AI\u2011assisted output consistent and safe across projects.</li>\n<li>Determine where AI tools are used in the workflow (implementation, testing, documentation, review) and where manual review is required.</li>\n<li><strong>Build the Reference Implementation</strong></li>\n<li>Design and build full\u2011stack applications end\u2011to\u2011end, applying established specifications, standards, and pipeline as the reference implementation.</li>\n<li>Design and maintain CI/CD pipelines and release strategy as a reusable capability across projects, not a one\u2011off setup per project.</li>\n<li>Deploy applications to cloud and containerised environments and monitor performance after release.</li>\n<li><strong>Roll Out &amp; Support Adoption</strong></li>\n<li>Onboard other engineers and teams onto established workflows, including walkthroughs and support during initial adoption.</li>\n<li>Review code from teams following the practice, including AI\u2011generated code, applying consistent quality standards.</li>\n<li>Incorporate delivery outcomes and feedback from adopting teams to refine templates, guidelines, and pipelines on an ongoing basis.</li>\n</ul>\n<h2>Required Skills</h2>\n<ul>\n<li><strong>Full\u2011Stack Development</strong></li>\n<li>3\u20136 years of hands\u2011on experience building and shipping full\u2011stack applications in production.</li>\n<li>Strong experience with <strong>React.js</strong> or <strong>Angular</strong> on the frontend, and <strong>Node.js</strong> and/or <strong>Python</strong> on the backend.</li>\n<li>Experience owning CI/CD pipelines and deployment automation, including Docker and at least one major cloud provider (AWS, Azure, or GCP).</li>\n<li>Solid Git workflow discipline and ability to work from written specifications.</li>\n<li>Working knowledge of relational databases (MySQL/PostgreSQL) and familiarity with NoSQL databases.</li>\n<li>Understanding of authentication mechanisms such as JWT and OAuth.</li>\n<li><strong>AI Tools &amp; Usage</strong></li>\n<li>Daily experience using AI coding assistants (GitHub Copilot, Cursor, Claude Code, ChatGPT, etc.) for writing, reviewing, and debugging code.</li>\n<li>Proficiency with more than one AI tool or model and the judgment to choose the right one for a given task.</li>\n<li>Practical experience using AI tools beyond code generation \u2013 for testing, documentation, code review, and troubleshooting.</li>\n<li>Ability to craft clear prompts and catch/correct AI mistakes.</li>\n<li>Active interest in staying up\u2011to\u2011date with new AI tools, models, and techniques.</li>\n<li><strong>Communication</strong></li>\n<li>Strong written and spoken English communication skills.</li>\n<li>Excellent interpretation skills: read specifications or tickets carefully, ask clarifying questions, and understand exact requirements.</li>\n<li>Ability to explain technical decisions and AI\u2011assisted work to both technical and non\u2011technical stakeholders.</li>\n</ul>",
+        "tags": [
+            "3-6 Years",
             "React.js",
-            "Claude AI"
+            "Node.js",
+            "AI Coding Tools"
         ],
-        "summary": "Build scalable full\u2011stack web applications integrating AI/ML and Claude AI. Requires 3+ years experience with Node.js, React, and AI technologies."
+        "summary": "Full Stack Developer needed to build AI\u2011enhanced applications, define standards, and guide team adoption. 3\u20116 years experience required."
     },
     {
-        "job_title": "PRE-SALES & VENDOR MANAGEMENT",
-        "company": "Exalans & Hunar Corporate Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34818",
+        "job_title": "Customer Success Executive",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/34841",
         "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Job Summary</h2>\n<p>We are looking for a proactive and detail\u2011oriented <strong>Pre\u2011Sales &amp; Internal Management Executive</strong> with prior experience in the aviation industry. The candidate will handle pre\u2011sales activities, coordinate with clients, prepare commercial proposals, and manage internal operations to ensure smooth business processes and effective communication between departments.</p>\n<h2>Key Responsibilities</h2>\n<h3>Pre\u2011Sales &amp; Business Coordination</h3>\n<ul>\n<li>Handle pre\u2011sales activities, client enquiries and initial business discussions.</li>\n<li>Understand client requirements and coordinate with relevant teams to provide suitable aviation\u2011related solutions.</li>\n<li>Prepare quotations, proposals, presentations and commercial documentation.</li>\n<li>Follow up with prospective clients and support the sales team in converting business opportunities.</li>\n<li>Maintain client databases and track enquiries, leads and sales progress.</li>\n</ul>\n<h3>Internal Management &amp; Coordination</h3>\n<ul>\n<li>Coordinate with internal departments to ensure smooth workflow and timely execution of business activities.</li>\n<li>Monitor daily operational activities and ensure proper follow\u2011up on pending tasks.</li>\n<li>Maintain records, reports, agreements and other commercial documents.</li>\n<li>Coordinate meetings, schedules and communication between management, clients and internal teams.</li>\n<li>Support management in administrative and operational activities.</li>\n</ul>\n<p><strong>Industry:</strong> Aviation\n<strong>Employment Type:</strong> Full\u2011Time\n<strong>Experience Required:</strong> Relevant aviation industry experience mandatory</p>",
-        "tags": [
-            "Experience Required",
-            "Aviation Industry",
-            "Pre\u2011Sales",
-            "Client Coordination"
-        ],
-        "summary": "Proactive Pre\u2011Sales & Internal Management Executive needed for aviation sector, handling proposals, client coordination, and internal workflow. Ensures smooth operations and sales support."
-    },
-    {
-        "job_title": "PROCESS ASSOCIATE TRAINEE",
-        "company": "Iic Web Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34817",
-        "location": "Technopark",
-        "closing_date": "12 Jan 2027",
-        "job_description": "<h2>Position Overview</h2>\n<p>Looking for motivated, responsible and career-oriented individuals to join our growing international business operations team.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Learn and execute assigned business processes.</li>\n<li>Conduct online research, data collection and analysis.</li>\n<li>Prepare reports and maintain accurate documentation.</li>\n<li>Ensure quality and timely completion of assigned tasks.</li>\n<li>Follow established operational procedures and client requirements.</li>\n</ul>\n<h2>Additional Information</h2>\n<ul>\n<li>Immediate joiners preferred.</li>\n</ul>",
-        "tags": [
-            "0-1 Years",
-            "Online Research",
-            "Data Analysis",
-            "Report Preparation"
-        ],
-        "summary": "Join our international operations team to execute business processes, conduct research, and prepare reports. Immediate joiners preferred."
-    },
-    {
-        "job_title": "Videographer",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34815",
-        "location": "Technopark",
-        "closing_date": "16 Dec 2026",
-        "job_description": "<h2>Job Overview</h2>\n<p>The selected candidate will be responsible for planning, shooting, and producing high\u2011quality video content for digital marketing, promotional activities, client projects, and social media platforms. The candidate must have hands\u2011on experience in camera handling, lighting, framing, and video production.</p>\n<p><strong>Important Requirement:</strong> Candidates must own a professional camera and be capable of independently handling video shoots.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Plan and execute professional video shoots for promotional campaigns, advertisements, and social media content.</li>\n<li>Capture high\u2011quality video footage for Instagram Reels, YouTube, Facebook, and other digital platforms.</li>\n<li>Handle camera operations, framing, lighting, composition, and audio recording during shoots.</li>\n<li>Coordinate with creative and digital marketing teams to understand project requirements and concepts.</li>\n<li>Shoot product videos, promotional videos, corporate videos, interviews, testimonials, and event coverage.</li>\n<li>Ensure proper lighting, camera settings, shot composition, and visual consistency.</li>\n<li>Collaborate with video editors and content creators to ensure smooth production workflows.</li>\n<li>Manage shoot schedules, equipment preparation, and on\u2011location production requirements.</li>\n<li>Maintain the quality and consistency of visual content in accordance with client expectations and brand guidelines.</li>\n<li>Ensure timely completion and delivery of assigned video shoots.</li>\n</ul>\n<h2>Benefits &amp; Opportunities</h2>\n<ul>\n<li><strong>Salary:</strong> \u20b918,000 onwards per month, based on experience, technical expertise, and portfolio.</li>\n<li>Opportunity to work on diverse client projects and professional video productions.</li>\n<li>Exposure to digital marketing campaigns and brand\u2011building activities.</li>\n<li>Collaboration with creative, content, and marketing professionals.</li>\n<li>Professional growth and opportunities to enhance videography skills.</li>\n</ul>",
-        "tags": [
-            "0-1 Years",
-            "Video Production",
-            "Camera Operation",
-            "Lighting"
-        ],
-        "summary": "Create and deliver high\u2011quality video content for digital marketing and client projects, managing shoots from planning to final delivery."
-    },
-    {
-        "job_title": "WordPress Developer",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34814",
-        "location": "Technopark",
-        "closing_date": "16 Dec 2026",
-        "job_description": "<h2>WordPress Developer</h2>\n<p>We are looking for a skilled and creative <strong>WordPress Developer</strong> to join our team. The ideal candidate should have hands\u2011on experience in developing, customizing, maintaining, and optimizing WordPress websites.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Develop, customize, and maintain WordPress websites based on client and business requirements.</li>\n<li>Create responsive, mobile\u2011friendly sites with a strong focus on user experience.</li>\n<li>Customize WordPress themes and plugins as needed.</li>\n<li>Develop and integrate features, forms, APIs, payment gateways, and third\u2011party tools.</li>\n<li>Work with page builders such as <strong>Elementor</strong>, <strong>WPBakery</strong>, or similar.</li>\n<li>Customize HTML, CSS, JavaScript, and PHP code when required.</li>\n<li>Troubleshoot and resolve errors, bugs, technical issues, and performance problems.</li>\n<li>Perform regular updates, maintenance, backups, and security checks.</li>\n<li>Optimize sites for speed, performance, SEO, and mobile responsiveness.</li>\n<li>Implement basic on\u2011page SEO and ensure proper site structure.</li>\n<li>Manage domains, hosting, SSL, DNS, and basic server configurations.</li>\n<li>Test websites across browsers and devices before deployment.</li>\n<li>Coordinate with designers, digital marketers, project managers, and clients.</li>\n<li>Translate client requirements into functional website solutions.</li>\n<li>Handle revisions and ensure timely task completion.</li>\n<li>Maintain documentation, credentials, files, and project information.</li>\n<li>Deliver projects on time while maintaining quality and accuracy.</li>\n<li>Stay updated with the latest WordPress technologies, plugins, security practices, and web development trends.</li>\n</ul>",
-        "tags": [
-            "0+ Years",
-            "WordPress",
-            "PHP",
-            "Elementor"
-        ],
-        "summary": "Creative WordPress Developer needed to build, customize, and optimize responsive sites. Collaborates with design, marketing, and project teams to deliver high\u2011quality web solutions."
-    },
-    {
-        "job_title": "Models (In-House)",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34813",
-        "location": "Technopark",
-        "closing_date": "16 Dec 2026",
-        "job_description": "<h2>Company Overview</h2>\n<p>Trainonex Solutions Pvt. Ltd. is seeking a confident, creative, and presentable <strong>In\u2011House Model</strong> to join our team and represent the company and its clients in various promotional activities.</p>\n<h2>Role Overview</h2>\n<p>The selected candidate will be the face of the brand in promotional campaigns, photoshoots, video shoots, social media content, advertisements, and other digital marketing initiatives. Strong communication skills, camera confidence, and an interest in modelling, fashion, and digital content creation are essential.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Participate in professional photoshoots, video shoots, promotional campaigns, and brand advertisements.</li>\n<li>Represent the company and its clients in social media reels, promotional videos, and marketing content.</li>\n<li>Confidently present products, services, and brands in front of the camera.</li>\n<li>Collaborate with digital marketing, videography, and creative teams to develop engaging content.</li>\n<li>Follow creative directions, scripts, and concepts provided by the content team.</li>\n<li>Maintain a professional appearance and a positive attitude during shoots.</li>\n<li>Be available for scheduled indoor and outdoor shoots, as required.</li>\n<li>Actively contribute creative ideas for promotional and social media campaigns.</li>\n</ul>",
-        "tags": [
-            "0-1 Years",
-            "Modeling",
-            "Photography",
-            "Social Media Content"
-        ],
-        "summary": "In\u2011House Model needed to represent the company in photoshoots, videos, and social media campaigns. Must be camera\u2011confident, communicative, and creative."
-    },
-    {
-        "job_title": "Business Development Executive ( 0-2 years experienced)",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34812",
-        "location": "Technopark",
-        "closing_date": "16 Dec 2026",
-        "job_description": "<h2>Business Associate \u2013 Inside Sales</h2>\n<p>We are looking for a dynamic, confident, and results\u2011oriented <strong>Business Associate \u2013 Inside Sales</strong> to join our growing team. This role is ideal for individuals who are passionate about sales, customer engagement, and building long\u2011term client relationships. The successful candidate will play a key role in driving revenue growth by connecting with prospective customers, promoting our products and services, and converting leads into successful sales opportunities.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Conduct outbound calls to potential and existing customers to introduce and promote the company\u2019s products and services.</li>\n<li>Present product features, benefits, and pricing in a clear, professional, and persuasive manner.</li>\n<li>Understand customer requirements and recommend appropriate solutions.</li>\n<li>Address customer inquiries, provide accurate information, and resolve basic concerns.</li>\n<li>Follow up with prospective clients to nurture leads and convert them into sales opportunities.</li>\n<li>Build and maintain strong customer relationships to encourage repeat business and referrals.</li>\n<li>Achieve individual sales targets and contribute to overall team performance.</li>\n</ul>\n<p><em>No contact information was provided in the original posting.</em></p>",
+        "closing_date": "17 Dec 2026",
+        "job_description": "<h2>Customer Success Executive</h2>\n<p><strong>Apply Now:</strong> https://waydot.greythr.com/hire/jobs/customer-success-executive</p>\n<p>We are looking for a proactive and customer\u2011focused <strong>Customer Success Executive</strong> to join our team. In this role, you will be the first point of contact for customers, providing exceptional support and ensuring a seamless customer experience. You will handle customer inquiries, resolve issues efficiently, and work closely with internal teams to deliver timely solutions. If you enjoy helping people, solving problems, and building positive customer relationships, we'd love to hear from you.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Respond to customer inquiries via phone, email, chat, or social media.</li>\n<li>Troubleshoot customer issues and provide timely and effective solutions.</li>\n<li>Assist customers with product inquiries, order status, returns, and general support.</li>\n<li>Record and maintain accurate customer information and interaction details in the CRM system.</li>\n<li>Escalate complex customer issues to the appropriate team when necessary.</li>\n<li>Track customer feedback and satisfaction to identify opportunities for service improvement.</li>\n<li>Ensure every customer interaction is handled professionally, courteously, and efficiently.</li>\n<li>Collaborate with cross\u2011functional teams to resolve customer concerns and improve the overall customer experience.</li>\n</ul>",
         "tags": [
             "0-2 Years",
-            "Outbound Sales",
-            "Customer Relationship Management",
+            "Customer Support",
+            "CRM",
+            "Communication"
+        ],
+        "summary": "Customer Success Executive provides first\u2011line support, resolves issues, and collaborates across teams to ensure a seamless experience. Ideal for proactive, customer\u2011focused professionals."
+    },
+    {
+        "job_title": "Strategic Implementation Associate || 0-2 Yrs",
+        "company": "Reizend (P) Ltd",
+        "url": "https://technopark.in/job-details/34840",
+        "location": "Technopark",
+        "closing_date": "29 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a highly intellectual and academic individual to join our team as a <strong>Strategic Role (Fresher)</strong>. This position combines strategic thinking with practical execution to implement our product successfully at client locations and deliver high\u2011impact outcomes.</p>\n<h2>Location &amp; Compensation</h2>\n<ul>\n<li><strong>Location:</strong> Trivandrum</li>\n<li><strong>Work Mode:</strong> Work From Office</li>\n<li><strong>Salary Package:</strong> 7\u201114 LPA</li>\n<li><strong>Experience Required:</strong> Freshers to 2 years</li>\n</ul>\n<h2>Role Summary</h2>\n<p>The role involves leading product deployment, analyzing client requirements, aligning implementation strategies with business goals, and ensuring seamless adoption.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Lead successful deployment and adoption of our product at client sites, ensuring minimal disruption and maximum value.</li>\n<li>Analyse complex client requirements and business challenges to develop tailored solutions.</li>\n<li>Engage with clients to align implementation strategies with broader business goals.</li>\n<li>Collaborate with internal teams and client stakeholders to ensure timely delivery and user satisfaction.</li>\n<li>Conduct workshops, training sessions, and presentations to facilitate seamless transitions and product understanding.</li>\n<li>Identify opportunities to improve the product based on client feedback and market insights.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>Bachelor's or Master\u2019s degree in Engineering, Business, or a related field.</li>\n<li>Recent pass\u2011outs are preferred.</li>\n</ul>\n<h2>Application</h2>\n<p>Please submit your resume to the provided contact channel.</p>",
+        "tags": [
+            "0-2 Years",
+            "Strategic Thinking",
+            "Client Implementation",
+            "Product Deployment"
+        ],
+        "summary": "Strategic role focused on product deployment and client adoption for fresh graduates. Requires strong analytical and execution skills."
+    },
+    {
+        "job_title": "Account Manager (Sales) \u2013 Test and Measurement",
+        "company": "Averna Test  India (P) Ltd",
+        "url": "https://technopark.in/job-details/34839",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>The Account Manager role is responsible for developing top\u2011tier accounts in India. This role blends complex technical problems, a consultative solution\u2011based selling culture, and exposure to world\u2011renowned technology organizations we proudly call our customers. The ideal candidate will have a solid technical background in engineering fields such as mechanical, automation, electrical, or electronics, and a proven ability to develop and implement sales strategies for complex technical solutions. This highly visible, cross\u2011functional role is a great opportunity to showcase your skills within all departments of Averna and across the globe.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Identify and develop new business focusing on <strong>Test System Integration</strong> (design, replication, support) in Averna\u2019s target industries.</li>\n<li>Maintain and grow existing accounts.</li>\n<li>Build, execute, and report on account plans through collaboration with internal teams (Marketing, Operations, etc.).</li>\n<li>Present solution concepts and business proposals to customers.</li>\n<li>Manage opportunities by leveraging strong relationships with Averna\u2019s world\u2011class pre\u2011sales teams.</li>\n<li>Define account strategies and execute sales plans.</li>\n<li>Manage Salesforce CRM to maintain the sales funnel, forecast sales, and generate accurate sales reports.</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "Technical Sales",
+            "Account Management",
+            "Salesforce"
+        ],
+        "summary": "Account Manager drives new business and grows existing accounts for test system integration, collaborating across teams. Requires strong technical background and sales expertise."
+    },
+    {
+        "job_title": "Technical Project Manager",
+        "company": "Gnx Digital Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34838",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Technical Project Manager \u2013 GNX Digital Solutions Pvt. Ltd.</h2>\n<p><strong>Location:</strong> Technopark, Trivandrum<br />\n<strong>Employment Type:</strong> Full\u2011time<br />\n<strong>Experience Required:</strong> 7+ Years  </p>\n<h3>Position Overview</h3>\n<p>GNX Digital Solutions is seeking an experienced and technically strong Technical Project Manager with 7+ years of experience in managing software development projects, technical teams, and end\u2011to\u2011end delivery. The role requires strong understanding of software engineering, application architecture, backend technologies, AI\u2011driven solutions, and Agile methodologies.</p>\n<h3>Key Responsibilities</h3>\n<ol>\n<li><strong>Technical Project Management</strong></li>\n<li>Manage end\u2011to\u2011end software development projects from requirement gathering to deployment.</li>\n<li>Understand software architecture, system design, backend technologies, and application workflows.</li>\n<li>Coordinate with developers, technical leads, architects, QA engineers, and business stakeholders.</li>\n<li>Define project scope, timelines, milestones, deliverables, and resource requirements.</li>\n<li>Identify technical risks, dependencies, and bottlenecks.</li>\n<li>Ensure quality deliverables and timely execution.</li>\n<li><strong>Agile &amp; Sprint Management</strong></li>\n<li>Lead Agile/Scrum processes and sprint execution.</li>\n<li>Conduct sprint planning, daily stand\u2011ups, reviews, and retrospectives.</li>\n<li>Create, prioritize, and manage product backlogs and user stories.</li>\n<li>Define sprint goals and track commitments, velocity, burndown charts, and team productivity.</li>\n<li>Manage workflows, dashboards, and reporting using <strong>Jira</strong> and <strong>Confluence</strong>.</li>\n<li>Identify blockers and coordinate resolutions.</li>\n<li><strong>Technical Skills &amp; Software Engineering Knowledge</strong></li>\n<li>Strong grasp of software development concepts and programming fundamentals.</li>\n<li>Backend/frontend technologies: <strong>JavaScript, Node.js, Python, Java</strong> (or similar).</li>\n<li>REST APIs, microservices, web services, system integrations.</li>\n<li>Databases: <strong>MySQL, PostgreSQL, MongoDB</strong> (or similar).</li>\n<li>Application architecture, authentication, security.</li>\n<li>Git, GitHub/GitLab, CI/CD pipelines, deployment processes.</li>\n<li>Review technical specifications and participate in architecture discussions.</li>\n<li><strong>AI &amp; Emerging Technologies</strong></li>\n<li>Understanding of AI/ML and Generative AI concepts.</li>\n<li>Knowledge of Large Language Models (LLMs), AI APIs, OpenAI APIs, prompt engineering, RAG, AI agents.</li>\n<li>AI integration, intelligent automation, workflow automation.</li>\n<li>Coordinate AI\u2011driven development initiatives.</li>\n<li><strong>Business Analysis &amp; Requirement Management</strong></li>\n<li>Gather, analyze, and document business and functional requirements.</li>\n<li>Translate requirements into technical specifications and user stories.</li>\n<li>Prepare BRDs, FRDs, workflows, functional documentation, and acceptance criteria.</li>\n<li>Facilitate communication between clients, stakeholders, and technical teams.</li>\n</ol>\n<h3>Required Technical Skills</h3>\n<ul>\n<li>SDLC and software engineering principles.</li>\n<li>Programming languages and backend development.</li>\n<li>APIs, databases, microservices, system architecture.</li>\n<li>Hands\u2011on Jira and Agile/Scrum.</li>\n<li>CI/CD, Git, cloud\u2011based development environments.</li>\n<li>Exposure to AI/ML, Generative AI, application integrations.</li>\n<li>Technical documentation and requirement analysis.</li>\n</ul>\n<h3>Experience &amp; Qualifications</h3>\n<ul>\n<li>7+ years in IT/software development, technical project management, or technical business analysis.</li>\n<li>Proven track record managing software projects and technical teams.</li>\n<li>Strong technical understanding for development and architecture discussions.</li>\n<li>Agile project execution and sprint management experience.</li>\n<li>Bachelor\u2019s degree in Computer Science, IT, or related field.</li>\n<li>PMP, Scrum Master, or Agile certifications (advantageous).</li>\n</ul>\n<h3>Preferred Skills</h3>\n<ul>\n<li>Managing multiple software development projects.</li>\n<li>Cloud platforms: <strong>AWS, Azure, GCP</strong>.</li>\n<li>AI\u2011based applications and automation solutions.</li>\n<li>Stakeholder management, leadership, problem\u2011solving.</li>\n</ul>\n<h3>Application</h3>\n<p>Interested candidates can send their updated resumes to: <strong>hr@gnxsolutions.in</strong></p>",
+        "tags": [
+            "7+ Years",
+            "Jira",
+            "AI/ML",
+            "Agile/Scrum"
+        ],
+        "summary": "Technical Project Manager needed to lead end\u2011to\u2011end software projects, Agile sprints, and AI\u2011driven initiatives. Requires 7+ years experience and strong backend/AI skills."
+    },
+    {
+        "job_title": "Senior .Net Developer",
+        "company": "Klystron Technologies",
+        "url": "https://technopark.in/job-details/34837",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>About Us</h2>\n<p>Klystron Global is a leading provider of cutting\u2011edge Digital Transformation solutions, tailored to meet the evolving needs of businesses across diverse industries. Established in 2009, the company operates worldwide with branches in UAE, Oman, Bahrain, India, and the US.</p>\n<h2>Position Overview</h2>\n<p>We are seeking a highly skilled and inspiring <strong>.NET Team Lead</strong> to guide our engineering team in building high\u2011performance, scalable enterprise applications. The role balances hands\u2011on technical architecture/development with team mentorship. You will own technical excellence of the delivery pipeline\u2014translating architectural designs into clean code, enforcing engineering best practices, and collaborating with the Project Manager to resolve technical challenges and ensure successful sprints.</p>\n<h2>Roles &amp; Responsibilities</h2>\n<h3>Technical Leadership &amp; Mentorship</h3>\n<ul>\n<li>Lead, mentor, and inspire a team of .NET developers.</li>\n<li>Foster a culture of technical excellence, continuous learning, and clean coding practices.</li>\n</ul>\n<h3>Architecture &amp; Design</h3>\n<ul>\n<li>Drive application design, database schema modeling, and integration strategies (APIs, microservices, event\u2011driven patterns).</li>\n<li>Research and prototype complex technical solutions.</li>\n</ul>\n<h3>Code Quality &amp; Governance</h3>\n<ul>\n<li>Establish and enforce strict coding standards, guidelines, and security best practices.</li>\n<li>Conduct rigorous code reviews and provide constructive feedback.</li>\n</ul>\n<h3>Delivery Collaboration</h3>\n<ul>\n<li>Work closely with the Project Manager to provide accurate technical estimations, break down features into tasks, and flag technical risks or scope creep early.</li>\n</ul>\n<h3>Cross\u2011Functional Alignment</h3>\n<ul>\n<li>Coordinate with Business Analysts and Test Analysts to ensure architecture fulfills functional requirements and meets QA standards.</li>\n</ul>\n<h3>Problem Resolution</h3>\n<ul>\n<li>Act as the highest escalation point for technical issues, debugging complex defects, performance bottlenecks, and post\u2011deployment production challenges.</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li>Oversee creation of system sequence diagrams, database workflows, and comprehensive technical documentation to maintain system maintainability.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            ".NET",
+            "Microservices",
+            "Architecture"
+        ],
+        "summary": "Lead .NET development teams, design scalable enterprise solutions, and ensure high code quality. Combines hands\u2011on architecture with mentorship and cross\u2011functional collaboration."
+    },
+    {
+        "job_title": "Junior Odoo Developer",
+        "company": "Klystron Technologies",
+        "url": "https://technopark.in/job-details/34836",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>About Us</h2>\n<p>Klystron Global is a leading provider of cutting\u2011edge Digital Transformation solutions, tailored to meet the evolving needs of businesses across diverse industries. Established in 2009, we have a global presence with branches in Dubai, Oman, Bahrain, India, and the US. Our focus is on innovation and client satisfaction, delivering technology solutions that empower organizations to thrive in the digital era.</p>\n<h2>Joining Time</h2>\n<p><strong>Immediate Joiner</strong></p>\n<h2>Position Overview</h2>\n<p>We are seeking dynamic, results\u2011driven <strong>Odoo Developers</strong> who can develop and support existing applications. The role covers back\u2011end to client\u2011side code, using optimal technologies, frameworks, and patterns. Primary responsibilities include designing and developing Odoo applications.</p>\n<h2>Roles &amp; Responsibilities</h2>\n<ul>\n<li><strong>Programming Languages:</strong> Python &amp; JavaScript</li>\n<li><strong>Database:</strong> PostgreSQL (with object\u2011relational mapping)</li>\n<li><strong>Collaboration Platform:</strong> GitHub</li>\n<li>Design, review, and test code within the Odoo ecosystem</li>\n<li>Develop integrated Odoo applications following proper conventions and design standards</li>\n<li>Analyze, diagnose, and resolve application errors</li>\n<li>Create solutions for clients across various industries and company sizes</li>\n<li>Provide client support</li>\n<li>Perform development and customizations of Odoo ERP modules</li>\n</ul>\n<h2>Preferred Education / Experience</h2>\n<ul>\n<li>Bachelor\u2019s degree in Computer Science, Information Technology, Software Engineering, or a related field</li>\n<li><strong>6 months to 1 year</strong> of hands\u2011on experience or training in Odoo (mandatory)</li>\n<li>Prior experience as a Python Developer</li>\n<li>PostgreSQL or other relational database skills</li>\n<li>Keen eye for detail</li>\n<li>Strong communication skills</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Odoo",
+            "Python",
+            "PostgreSQL"
+        ],
+        "summary": "Seeking Odoo developers to design, develop, and support Odoo ERP applications. Requires 6 months\u20131 year Odoo experience and Python skills."
+    },
+    {
+        "job_title": "Sales and Marketing Executive Intern",
+        "company": "Klystron Technologies",
+        "url": "https://technopark.in/job-details/34835",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>About Us</h2>\n<p>We are a dynamic Information Technology (IT) Products and Services Company based in Technopark, Thiruvananthapuram, delivering innovative software solutions and IT services to businesses across industries. Our goal is to help businesses enhance efficiency, automate processes, and drive digital transformation.</p>\n<h2>Role Overview</h2>\n<p>We are looking for a passionate and energetic <strong>Sales and Marketing Executive Intern</strong> to join our team. This internship offers hands\u2011on experience in B2B sales, digital marketing, lead generation, and client relationship management within the IT industry. The ideal candidate will support the sales and marketing team in expanding our market presence and driving business growth.</p>\n<h2>Key Responsibilities</h2>\n<h3>Sales &amp; Business Development</h3>\n<ul>\n<li>Identify and research potential clients in the IT products and services sector.</li>\n<li>Assist in lead generation through cold calling, emailing, LinkedIn outreach, and networking events.</li>\n<li>Support in preparing sales proposals, presentations, and other sales\u2011related materials.</li>\n<li>Follow up with prospective clients to nurture relationships and schedule meetings.</li>\n<li>Work closely with the sales team to achieve monthly and quarterly sales targets.</li>\n</ul>\n<h3>Marketing &amp; Branding</h3>\n<ul>\n<li>Contribute to digital marketing campaigns, including social media, SEO, and email marketing.</li>\n<li>Assist in content creation for the company\u2019s website, blogs, and social media pages.</li>\n<li>Monitor and analyze marketing campaign performance and suggest improvements.</li>\n<li>Research and implement growth hacking strategies for lead generation and brand awareness.</li>\n</ul>\n<h3>Client Engagement &amp; Market Research</h3>\n<ul>\n<li>Conduct market research to identify industry trends, competitors, and customer needs.</li>\n<li>Support in organizing webinars, events, and networking sessions for lead generation.</li>\n<li>Gather client feedback to improve products and services.</li>\n<li>Maintain and update the customer relationship management (CRM) system.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "B2B Sales",
+            "Digital Marketing",
             "Lead Generation"
         ],
-        "summary": "Drive revenue by managing outbound sales, nurturing leads, and building lasting client relationships. Meet individual targets while supporting overall team growth."
+        "summary": "Join as a Sales & Marketing Intern to drive B2B sales, digital campaigns, and client engagement in IT. Gain lead generation and market research experience."
+    },
+    {
+        "job_title": "BUSINESS DEVELOPMENT OFFICER",
+        "company": "Relaxplzz Technologies",
+        "url": "https://technopark.in/job-details/34834",
+        "location": "Technopark",
+        "closing_date": "16 Dec 2026",
+        "job_description": "<h2>Job Responsibilities &amp; Requirements</h2>\n<ul>\n<li><strong>Good verbal and written communication</strong></li>\n<li><strong>Strong interpersonal and client\u2011handling skills</strong></li>\n<li><strong>Confidence in speaking with clients</strong></li>\n<li><strong>Lead generation and prospecting skills</strong></li>\n<li><strong>Sales and negotiation skills</strong></li>\n<li><strong>Presentation and convincing skills</strong></li>\n<li><strong>Active listening and problem\u2011solving skills</strong></li>\n<li><strong>Ability to understand client requirements</strong></li>\n<li><strong>Relationship\u2011building skills</strong></li>\n<li><strong>Basic knowledge of MS Office and Google Workspace</strong></li>\n<li><strong>Ability to conduct calls and follow up with leads</strong></li>\n<li><strong>Positive attitude and self\u2011motivation</strong></li>\n<li><strong>Target\u2011oriented approach</strong></li>\n<li><strong>Time management and organizational skills</strong></li>\n<li><strong>Willingness to learn and adapt</strong></li>\n<li><strong>Ability to work independently and as part of a team</strong></li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Client Communication",
+            "Lead Generation",
+            "Sales Negotiation"
+        ],
+        "summary": "Seeking a proactive professional skilled in client communication, lead generation, and sales negotiation. Must be self\u2011motivated, organized, and team\u2011oriented."
+    },
+    {
+        "job_title": "SEO Content Writer",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/34833",
+        "location": "Technopark",
+        "closing_date": "20 Dec 2026",
+        "job_description": "<h2>Apply Now</h2>\n<p><a href=\"https://waydot.greythr.com/hire/jobs/seo-content-writer-970\">https://waydot.greythr.com/hire/jobs/seo-content-writer-970</a></p>\n<h2>About Way.com</h2>\n<p>Way.com is building the ecosystem and marketplace for everyday mobility. Way helps drivers save money and earn rewards on everyday car needs including car washes, parking, gas, and insurance, while providing roadside assistance and towing when things go wrong. With over ten million customers and a growing network of partner locations across the U.S., Way is redefining how drivers care for and use their vehicles.</p>\n<h2>Role Overview</h2>\n<p>We are looking for a <strong>Content Writer</strong> who can research, write, and publish high\u2011quality content that drives organic traffic and supports Way\u2019s growth in the U.S. market. This is a writing\u2011first role with a strong SEO backbone \u2013 you need to produce content that ranks, reads well, and moves consumers to action.</p>\n<p>You will write blog posts, web copy, landing pages, and long\u2011form content across Way\u2019s product verticals \u2013 car wash, parking, gas, insurance, and roadside assistance. Every piece of content should be built on keyword research, search intent, and a clear understanding of what U.S. consumers are looking for. You will work closely with the SEO &amp; Content Manager to align on editorial priorities, keyword targets, and content performance.</p>\n<p>If you want to write content that millions of U.S. consumers actually find and read, and you care about the craft of making complex topics simple and useful, this is the role.</p>\n<h2>Key Responsibilities</h2>\n<h3>Blog &amp; Long\u2011Form Content</h3>\n<ul>\n<li>Write original, well\u2011researched blog posts and articles across Way\u2019s product verticals</li>\n<li>Produce content that targets specific keywords and search intent while maintaining a natural, engaging voice</li>\n<li>Research topics thoroughly \u2013 understand the subject matter before writing, not just the keyword</li>\n<li>Maintain a consistent publishing cadence aligned with the editorial calendar</li>\n</ul>\n<h3>Web Copy &amp; Landing Pages</h3>\n<ul>\n<li>Write and refine website copy, product pages, and landing pages that are clear, persuasive, and optimized for search</li>\n<li>Craft meta titles, descriptions, and headers that improve click\u2011through rates from search results</li>\n<li>Support new page creation and site updates with SEO\u2011informed copy</li>\n</ul>\n<h3>SEO Content Execution</h3>\n<ul>\n<li>Collaborate with the SEO &amp; Content Manager on keyword research, topic clustering, and content briefs</li>\n<li>Write content structured for on\u2011page SEO \u2013 proper heading hierarchy, internal linking, schema\u2011friendly formatting</li>\n<li>Update and refresh existing content to improve rankings and maintain relevance</li>\n<li>Monitor content performance and incorporate learnings into future writing</li>\n</ul>\n<h3>Research &amp; Subject Matter Development</h3>\n<ul>\n<li>Develop a working knowledge of Way\u2019s product verticals and the U.S. consumer landscape for each</li>\n<li>Research competitors, industry trends, and consumer questions to identify content opportunities</li>\n<li>Translate complex topics \u2013 insurance, EV charging, parking regulations \u2013 into clear, accessible content for a general audience</li>\n</ul>\n<h3>Editorial Quality &amp; Brand Voice</h3>\n<ul>\n<li>Write in a consistent brand voice that is clear, helpful, and confident \u2013 not generic or overly promotional</li>\n<li>Self\u2011edit rigorously for clarity, grammar, structure, and readability before submission</li>\n<li>Incorporate feedback quickly and use it to improve future output</li>\n</ul>\n<h2>Required Qualifications</h2>\n<ul>\n<li><strong>3-5 years</strong> of experience as a content writer, copywriter, or similar role producing web content</li>\n<li>Strong portfolio of published blog posts, articles, or web copy \u2013 preferably with demonstrable SEO results</li>\n<li>Solid understanding of on\u2011page SEO principles \u2013 keyword placement, heading structure, internal linking, meta tags</li>\n<li>Experience writing for U.S. audiences with a natural command of American English idiom and tone</li>\n<li>Ability to research and write confidently across unfamiliar topics \u2013 you learn fast and write with authority</li>\n<li>Experience working with content management systems (WordPress or similar)</li>\n<li>Familiarity with SEO tools such as Ahrefs, SEMrush, Google Search Console, or similar</li>\n<li>Strong self\u2011editing skills \u2013 your first drafts are clean and your final drafts are publish\u2011ready</li>\n<li>Ability to manage multiple content assignments and meet deadlines consistently</li>\n<li>Comfortable working with a U.S.-based content calendar and cross\u2011timezone collaboration</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "SEO",
+            "Content Writing",
+            "WordPress"
+        ],
+        "summary": "Way.com seeks a Content Writer to create SEO\u2011optimized blog, web copy, and landing pages for U.S. mobility services. 3\u20115 years experience required."
+    },
+    {
+        "job_title": "Key Account Manager \u2013 Enterprise Business",
+        "company": "Exalans & Hunar Corporate Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34832",
+        "location": "Technopark",
+        "closing_date": "30 Dec 2026",
+        "job_description": "<h2>Preferred Candidate Profile</h2>\n<ul>\n<li><strong>Education &amp; Experience</strong>: Graduates, preferably MBAs, with a minimum of <strong>3 years</strong> of relevant experience; candidates with higher experience will be considered for suitable roles. Preference for candidates from the Telecom/ISP industry.</li>\n<li><strong>Key Account Management</strong>: Demonstrated expertise as a Key Account Manager with a proactive approach in a B2B service industry or a similar client\u2011facing role within the technology sector.</li>\n<li><strong>Sales Performance</strong>: Proven sales prowess, consistently meeting or surpassing sales targets.</li>\n<li><strong>Core Skills</strong>: Strong proficiency in key account management, presentation delivery, communication, and relationship\u2011building.</li>\n<li><strong>Technical Tools</strong>: Familiarity with CRM software and adeptness in utilizing data analysis tools.</li>\n<li><strong>Strategic Insight</strong>: Strategic mindset with a thorough comprehension of market trends and industry advancements.</li>\n<li><strong>Work Environment</strong>: Ability to thrive in a dynamic and fast\u2011paced environment.</li>\n</ul>",
+        "tags": [
+            "3+ Years",
+            "Key Account Management",
+            "B2B Sales",
+            "CRM"
+        ],
+        "summary": "Seeking MBA graduates with 3+ years in telecom/ISP B2B account management. Must excel in sales, CRM, and strategic market analysis."
+    },
+    {
+        "job_title": "ENTERPRISE SALES OFFICER",
+        "company": "Exalans & Hunar Corporate Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34831",
+        "location": "Technopark",
+        "closing_date": "30 Dec 2026",
+        "job_description": "<h2>Preferred Candidate Profile</h2>\n<ul>\n<li>Any graduate, preferably <strong>MBA in Marketing</strong></li>\n<li>Minimum <strong>2+ years</strong> experience in <strong>Sales</strong> (preferably from Enterprise Business, Telecom/ISP Sales)</li>\n<li>Strong <strong>communication and interpersonal skills</strong> with the ability to engage and influence clients effectively</li>\n<li>Eagerness to learn and a proactive attitude towards achieving sales targets</li>\n<li>Ability to work collaboratively in a team environment as well as independently when required</li>\n<li>Strong <strong>analytical skills</strong> and attention to detail</li>\n<li>Passion for <strong>enterprise sales</strong> and a desire to build a successful career in the field</li>\n<li>Willingness to adapt to a dynamic work environment and take on new challenges.</li>\n</ul>",
+        "tags": [
+            "2+ Years",
+            "Enterprise Sales",
+            "Telecom/ISP",
+            "Strong Communication"
+        ],
+        "summary": "Seeking a graduate, preferably MBA, with 2+ years enterprise/telecom sales experience and strong communication, analytical, and teamwork skills."
+    },
+    {
+        "job_title": "Graphics and Multimedia Designer",
+        "company": "Hex20Labs India (P) Ltd",
+        "url": "https://technopark.in/job-details/34830",
+        "location": "Technopark",
+        "closing_date": "23 Dec 2026",
+        "job_description": "<h2>Role Overview</h2>\n<p>Create digital and print content for HEX20 across graphic design, video, animation, and photography. Collaborate with Marketing team to deliver brand\u2011consistent visuals aligned with business and communication objectives.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design social media creatives, posters, banners, brochures, presentations, promotional graphics, and thumbnails for Instagram, LinkedIn, YouTube, and other platforms.</li>\n<li>Prepare print\u2011ready brochures, standees, merchandise, exhibition materials, and sales collateral.</li>\n<li>Edit and shoot promotional videos, Instagram Reels, YouTube videos, and event highlights; create motion graphics, basic animations, and visual effects.</li>\n<li>Capture and edit photographs and videos of company events, products, and activities.</li>\n<li>Translate Marketing team ideas, insights, briefs, and creative direction into designs; coordinate with internal teams to accurately represent technical products, concepts, and missions.</li>\n<li>Maintain brand consistency, incorporate feedback, and manage multiple creative requests to meet quality standards and deadlines.</li>\n</ul>",
+        "tags": [
+            "0-2 Years",
+            "Graphic Design",
+            "Video Production",
+            "Photography"
+        ],
+        "summary": "Create and manage digital and print content for HEX20, ensuring brand consistency across social, print, and video media. Collaborate with marketing to meet tight deadlines."
+    },
+    {
+        "job_title": "Fresher Developer - PHP | Freshers",
+        "company": "Smarthms & Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34829",
+        "location": "Technopark",
+        "closing_date": "28 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking fresh CS graduates / post graduates who are eager to start a career in software development and work with the Symfony framework.</p>\n<h2>Job Responsibilities</h2>\n<ul>\n<li>Assist in the design, development, testing, and deployment of software applications.</li>\n<li>Write clean, efficient, and maintainable code.</li>\n<li>Participate in code reviews and contribute to continuous improvement of the codebase.</li>\n<li>Troubleshoot and debug issues as they arise.</li>\n<li>Work closely with team members to understand project requirements and deliver solutions.</li>\n<li>Stay updated with the latest industry trends and technologies.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Symfony",
+            "PHP",
+            "Code Reviews"
+        ],
+        "summary": "Entry-level software developer role focusing on Symfony framework development. Emphasis on code quality and collaborative problem solving."
+    },
+    {
+        "job_title": "Test & Implementation Engineer | Freshers",
+        "company": "Smarthms & Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34828",
+        "location": "Technopark",
+        "closing_date": "28 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a highly motivated and passionate individual to join our team as a <strong>Test and Implementation Engineer</strong>. This role is ideal for a recent graduate eager to learn and grow in the field.</p>\n<h2>Job Responsibilities</h2>\n<ul>\n<li>Configure, implement, and demonstrate software products.</li>\n<li>Manage the implementation cycle: requirements validation, project oversight, internal testing, and guiding clients through user acceptance to go\u2011live.</li>\n<li>Develop and deliver training for administrators and end\u2011users.</li>\n<li>Document all customer interactions in the designated CRM and ensure excellent customer experiences.</li>\n<li>Guide clients toward the best solutions for their business needs.</li>\n<li>Analyze existing systems, interface requirements, and business processes.</li>\n<li>Partner with clients to understand their business and related needs.</li>\n<li>Perform testing and provide final QA/QC before client go\u2011live.</li>\n<li>Test all product/system aspects: functional/component, system, performance, regression, and service.</li>\n<li>Collaborate with the development team to capture test cases, manage versions, set up test environments, design test plans, develop test cases/scenarios/usage cases, and execute them.</li>\n<li>Provide feedback on usability and serviceability, trace results to quality risk, and report to relevant stakeholders.</li>\n<li>Maintain good communication skills and command of English.</li>\n</ul>\n<h2>Required Skills</h2>\n<ul>\n<li>Strong communication and English proficiency.</li>\n<li>Ability to articulate technical concepts clearly.</li>\n<li>Familiarity with CRM documentation.</li>\n<li>Basic understanding of software testing methodologies and QA/QC processes.</li>\n<li>Enthusiasm for learning and client interaction.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Software Implementation",
+            "Testing & QA",
+            "Customer Training"
+        ],
+        "summary": "Entry-level Test and Implementation Engineer role focusing on software configuration, testing, and client training. Supports end-to-end implementation and quality assurance."
+    },
+    {
+        "job_title": "Senior SEO Specialist \u2013 Technical SEO & Search Optimization",
+        "company": "Iboson Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34827",
+        "location": "Technopark",
+        "closing_date": "19 Dec 2026",
+        "job_description": "<h2>Senior SEO Specialist</h2>\n<p>We are looking for a <strong>Senior SEO Specialist</strong> with strong technical and strategic SEO expertise. The candidate will be responsible for managing end-to-end SEO operations, improving website performance, implementing advanced optimization techniques, and enhancing visibility across traditional and AI-powered search platforms.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Lead and execute comprehensive <strong>technical SEO</strong> strategies.</li>\n<li>Conduct detailed website audits and resolve technical SEO issues.</li>\n<li>Optimize website architecture, URL structures, internal linking, and navigation.</li>\n<li>Improve website crawling, indexing, page speed, and <strong>Core Web Vitals</strong>.</li>\n<li>Manage on-page and off-page SEO activities.</li>\n<li>Conduct advanced <strong>keyword research</strong> and competitor benchmarking.</li>\n<li>Implement <strong>schema markup</strong>, structured data, canonical tags, and XML sitemaps.</li>\n<li>Optimize websites for AEO and GEO to improve visibility across AI-powered search platforms.</li>\n<li>Develop strategies for semantic SEO, entity optimization, and topical authority.</li>\n<li>Monitor website rankings, organic traffic, and search performance.</li>\n<li>Identify technical issues affecting organic visibility and coordinate with development teams.</li>\n<li>Develop SEO roadmaps and track performance against defined KPIs.</li>\n<li>Prepare detailed SEO audit reports and performance recommendations.</li>\n<li>Keep up with search engine algorithm updates and emerging optimization techniques.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "Technical SEO",
+            "Keyword Research",
+            "Schema Markup"
+        ],
+        "summary": "Senior SEO Specialist leading technical and strategic initiatives to boost site performance visibility across traditional and AI-driven search platforms, driving audits, optimization, KPI tracking."
+    },
+    {
+        "job_title": "AEO & GEO Specialist \u2013 AI Search Optimization",
+        "company": "Iboson Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34826",
+        "location": "Technopark",
+        "closing_date": "19 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for an experienced <strong>AEO &amp; GEO Specialist</strong> to improve our brand and product visibility across AI\u2011powered search engines and answer platforms. The ideal candidate has a strong background in SEO, content optimization, semantic search, and LLM\u2011based search discovery.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and implement AEO and GEO strategies to improve visibility across AI\u2011powered search platforms.</li>\n<li>Optimize website content for ChatGPT, Google AI Overviews, Gemini, Perplexity, and other AI search experiences.</li>\n<li>Conduct research on conversational queries, user search intent, and AI search trends.</li>\n<li>Develop content strategies that improve the chances of brand mentions and citations in AI\u2011generated answers.</li>\n<li>Optimize website pages, blogs, FAQs, and landing pages for answer engines.</li>\n<li>Implement structured data, schema markup, and entity\u2011based optimization.</li>\n<li>Build topical authority through content clusters and semantic SEO.</li>\n<li>Conduct competitor analysis to identify AI search visibility opportunities.</li>\n<li>Monitor brand mentions, citations, and search visibility across AI platforms using available measurement methods.</li>\n<li>Collaborate with SEO and content teams to improve content quality, relevance, and authority.</li>\n<li>Identify content gaps and recommend improvements for AI search discoverability.</li>\n<li>Track SEO and AI visibility performance and prepare reports.</li>\n<li>Stay updated with developments in LLMs, generative search, and AI\u2011driven discovery.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "AI Search Optimization",
+            "Semantic SEO",
+            "Structured Data"
+        ],
+        "summary": "Seeking an experienced AEO & GEO Specialist to boost brand visibility on AI-powered search platforms. Responsibilities include AI SEO strategy, content optimization, and performance reporting."
+    },
+    {
+        "job_title": "Salesforce Technical Administrator (CRM & Marketing Technology)",
+        "company": "Simplogics Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34825",
+        "location": "Technopark",
+        "closing_date": "28 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a technical <strong>Salesforce professional</strong> with hands\u2011on experience across Core Salesforce CRM and Salesforce Marketing Cloud to administer, optimize, and enhance an enterprise Salesforce environment. The ideal candidate combines strong platform administration, declarative automation, marketing technology, and customer data management skills. This role works closely with U.S.-based technology and business stakeholders to implement solutions within established enterprise architecture and governance standards.</p>\n<h2>Experience Required</h2>\n<ul>\n<li><strong>3+ Years</strong> of relevant experience</li>\n</ul>\n<h2>Responsibilities</h2>\n<ul>\n<li><strong>Core Salesforce Administration</strong>: Manage and optimize Salesforce Sales Cloud (users, roles, permission sets, sharing rules, objects, fields, record types, page layouts, platform configurations).</li>\n<li><strong>Workflow &amp; Automation</strong>: Develop and maintain Salesforce Flows, validation rules, and other declarative solutions to streamline business processes.</li>\n<li><strong>Marketing Cloud</strong>: Configure, administer, and support Marketing Cloud capabilities, including customer journeys, automation, audience segmentation, personalization, and communications.</li>\n<li><strong>Customer Data Platform</strong>: Support configuration, operation, and enhancement of Salesforce Data 360 (formerly Data Cloud) \u2013 data streams, customer profiles, segmentation, activation.</li>\n<li><strong>Integration &amp; Data Management</strong>: Support and troubleshoot integrations and data synchronization across Salesforce products and connected enterprise applications; maintain data quality, integrity, and security.</li>\n<li><strong>Reporting &amp; Analytics</strong>: Create and maintain reports and dashboards for business operations, marketing effectiveness, and platform performance.</li>\n<li><strong>Platform Support &amp; Optimization</strong>: Resolve technical/operational issues, evaluate enhancement requests, identify automation opportunities, and improve platform reliability and usability.</li>\n<li><strong>Release Management</strong>: Support sandbox management, testing, deployments, change management, and technical documentation.</li>\n<li><strong>Business Partnership</strong>: Collaborate with technology and business stakeholders to translate requirements into scalable, maintainable solutions aligned with architectural direction.</li>\n</ul>",
+        "tags": [
+            "3+ Years",
+            "Salesforce Administration",
+            "Marketing Cloud",
+            "Data Integration"
+        ],
+        "summary": "Seeking a Salesforce professional with 3+ years experience to administer, automate, and integrate Core Salesforce and Marketing Cloud solutions. Role involves stakeholder collaboration, platform optimization."
+    },
+    {
+        "job_title": "Academic Counsellor (Trainee)",
+        "company": "Akira Software Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34824",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>About the Role</h2>\n<p><strong>Akira Software Solutions Pvt. Ltd.</strong> is seeking enthusiastic, confident, and career\u2011oriented freshers for the position of <strong>Academic Counsellor Trainee</strong>.</p>\n<p>The role involves interacting with prospective students, understanding their educational and career goals, introducing them to our technical training programmes, generating leads, and converting enquiries into student admissions. Candidates should possess strong communication skills, a positive attitude, interpersonal abilities, and a genuine interest in counselling students while building a career in sales and business development.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Interact with prospective students via phone calls, WhatsApp, and other communication channels.</li>\n<li>Explain the company's technical training programmes, including <strong>Python</strong>, <strong>Python Full Stack</strong>, <strong>Python AI/ML</strong>, <strong>Data Science</strong>, and <strong>Odoo ERP</strong>.</li>\n<li>Understand students' educational backgrounds, career aspirations, and learning requirements.</li>\n<li>Generate and follow up on leads through effective communication and counselling.</li>\n<li>Guide prospective students in selecting suitable technical courses based on their career goals.</li>\n<li>Convert prospective enquiries into confirmed student admissions.</li>\n<li>Handle student enquiries related to course curriculum, duration, fees, and training schedules.</li>\n<li>Maintain and regularly update lead details, follow\u2011up records, and admission status in the CRM or tracking system.</li>\n<li>Work towards individual and team admission targets.</li>\n<li>Coordinate with the academic and training teams to ensure a smooth student enrolment process.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Python",
+            "Data Science",
+            "Sales"
+        ],
+        "summary": "Academic Counsellor Trainee guides prospective students to suitable technical courses, generating leads and converting enquiries into admissions. Freshers with strong communication and sales interest needed."
+    },
+    {
+        "job_title": "Senior DevOps Engineer \u2013 Cloud Infrastructure & Cybersecurity",
+        "company": "Spericorn Technology (P) Ltd",
+        "url": "https://technopark.in/job-details/34823",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a hands\u2011on <strong>Senior DevOps Engineer</strong> to build and operate secure, reliable infrastructure for our applications and internal systems. The role spans <strong>AWS</strong>, Linux servers, containers, deployment pipelines, and monitoring, with a strong focus on <strong>cybersecurity</strong>. You will identify infrastructure risks, strengthen access and deployment controls, investigate security events, and collaborate with engineering teams to reduce exposure.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Design, deploy, and maintain secure, scalable, and highly available <strong>AWS</strong> infrastructure.</li>\n<li>Administer AWS services including EC2, ECS, S3, RDS, IAM, VPC, Route\u00a053, CloudWatch, WAF, load balancers, SES, and SNS.</li>\n<li>Secure and maintain internal infrastructure, including Linux servers, network services, access paths, and deployment environments.</li>\n<li>Apply security hardening, patching, vulnerability management, least\u2011privilege access, MFA, and secure secrets management.</li>\n<li>Audit infrastructure, cloud accounts, user access, SSH keys, tokens, CI/CD workflows, and configuration changes; document and follow up on findings.</li>\n<li>Build and maintain CI/CD pipelines using GitHub Actions, GitLab CI, or Jenkins with appropriate access controls and deployment safeguards.</li>\n<li>Manage Docker\u2011based deployments and containerized applications; support ECS workloads (Kubernetes knowledge is a plus).</li>\n<li>Plan and execute infrastructure upgrades, server migrations, production deployments, and database migrations with minimal downtime.</li>\n<li>Configure and maintain monitoring, logging, alerting, and observability using CloudWatch, Grafana, Prometheus, Sentry, or ELK/OpenSearch.</li>\n<li>Develop infrastructure automation with Terraform, CloudFormation, Bash, or Python.</li>\n<li>Establish and maintain backup, restoration, and disaster\u2011recovery procedures.</li>\n<li>Investigate production and security incidents, perform root\u2011cause analysis, coordinate remediation, and record lessons learned.</li>\n<li>Troubleshoot performance, availability, networking, and deployment issues.</li>\n<li>Support AI workloads when needed, including GPU\u2011enabled environments, model inference services, and vector databases.</li>\n<li>Collaborate with development, QA, and project teams to improve release quality and operational practices.</li>\n<li>Maintain clear infrastructure diagrams, runbooks, access records, and operational documentation.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "AWS",
+            "Terraform",
+            "Docker"
+        ],
+        "summary": "Senior DevOps Engineer responsible for building secure, scalable AWS infrastructure and leading security, automation, and CI/CD initiatives. Must ensure reliability and incident response."
+    },
+    {
+        "job_title": "QA/Test Engineer",
+        "company": "Gnx Digital Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34822",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Job Description \u2013 QA / Test Engineer (PKI &amp; Digital Signing)</h2>\n<p><strong>Company:</strong> GNX Digital Solutions Pvt. Ltd.</p>\n<p><strong>Location:</strong> Technopark, Trivandrum, Kerala</p>\n<p><strong>Position:</strong> QA / Test Engineer</p>\n<p><strong>Experience:</strong> 4+ Years</p>\n<p><strong>Qualification:</strong> Bachelor's Degree in Computer Science / Information Technology</p>\n<p><strong>Certification:</strong> ISTQB Certified (Mandatory)</p>\n<h3>About GNX Digital Solutions</h3>\n<p>GNX Digital Solutions Pvt. Ltd. is looking for an experienced and detail\u2011oriented QA / Test Engineer with strong hands\u2011on experience in PKI (Public Key Infrastructure) and Digital Signing platforms. The ideal candidate should have a solid understanding of software testing methodologies and the ability to ensure the quality, reliability, and security of software applications.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Analyse business and technical requirements to identify testing needs.</li>\n<li>Design, develop, review, and execute test cases and test scenarios.</li>\n<li>Perform functional, integration, regression, and system testing.</li>\n<li>Test PKI and Digital Signing applications, ensuring functionality, reliability, and security.</li>\n<li>Identify, document, track, and manage software defects throughout the testing lifecycle.</li>\n<li>Collaborate with developers, business analysts, and project teams to resolve issues.</li>\n<li>Prepare and maintain test documentation, test reports, and defect reports.</li>\n<li>Ensure software quality standards and testing best practices are followed.</li>\n</ul>\n<h3>Required Skills &amp; Qualifications</h3>\n<ul>\n<li>Minimum 4 years of experience in Quality Assurance / Software Testing.</li>\n<li>Hands\u2011on experience in testing PKI (Public Key Infrastructure) or Digital Signing platforms.</li>\n<li>Experience working on at least 3 relevant PKI / Digital Signing projects.</li>\n<li>Strong knowledge of software testing methodologies and testing life cycles.</li>\n<li>Good understanding of test case design, test execution, defect tracking, and reporting.</li>\n<li>ISTQB certification is mandatory.</li>\n<li>Bachelor's degree in Computer Science, Information Technology, or a related discipline.</li>\n<li>Excellent analytical, problem\u2011solving, and communication skills.</li>\n</ul>\n<h3>How to Apply</h3>\n<p>Interested candidates who meet the above requirements can share their updated resumes at:\n- <strong>Email:</strong> hr@gnxsolutions.in</p>",
+        "tags": [
+            "4+ Years",
+            "PKI",
+            "Digital Signing",
+            "ISTQB"
+        ],
+        "summary": "QA/Test Engineer role focusing on PKI and Digital Signing platforms, ensuring software quality and security. Requires 4+ years QA experience and ISTQB certification."
+    },
+    {
+        "job_title": "RPA Developer",
+        "company": "Gnx Digital Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34821",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Job Title</h2>\n<p>RPA Developer (UiPath &amp; Power Automate)</p>\n<h2>Experience</h2>\n<p>3\u20134 Years</p>\n<h2>Location</h2>\n<p>Trivandrum</p>\n<h2>Job Summary</h2>\n<p>We are seeking a motivated RPA Developer with hands\u2011on experience in <strong>UiPath</strong> and <strong>Microsoft Power Automate</strong> to design, develop, and deploy automation solutions. The ideal candidate should have a strong understanding of business processes and a passion for automation technologies.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design, develop, and implement RPA solutions using UiPath.</li>\n<li>Build and maintain workflows using Power Automate.</li>\n<li>Analyze business processes and identify automation opportunities.</li>\n<li>Collaborate with stakeholders to gather requirements and deliver automation solutions.</li>\n<li>Perform testing, debugging, and optimization of bots.</li>\n<li>Monitor bot performance and provide support for production issues.</li>\n<li>Document automation processes and maintain technical documentation.</li>\n</ul>\n<h2>Required Skills &amp; Qualifications</h2>\n<ul>\n<li>Minimum 3 years of experience in RPA development.</li>\n<li>Hands\u2011on experience with UiPath Studio, Orchestrator, and REFramework.</li>\n<li>Experience in Microsoft Power Automate (Cloud &amp; Desktop flows).</li>\n<li>Basic knowledge of .NET / C# / VB.NET (preferred).</li>\n<li>Understanding of APIs, web services, and data integration.</li>\n<li>Good problem\u2011solving and analytical skills.</li>\n<li>Strong communication and teamwork abilities.</li>\n</ul>\n<h2>Preferred Skills</h2>\n<ul>\n<li>UiPath certification (e.g., UiPath RPA Associate/Developer).</li>\n<li>Experience working with databases (SQL).</li>\n<li>Exposure to other automation tools is a plus.</li>\n</ul>\n<h2>Key Competencies</h2>\n<ul>\n<li>Attention to detail</li>\n<li>Logical thinking</li>\n<li>Time management</li>\n<li>Adaptability</li>\n</ul>\n<h2>Nice to Have</h2>\n<ul>\n<li>Experience with AI/ML integrations in automation.</li>\n<li>Knowledge of OCR tools and document processing.</li>\n</ul>",
+        "tags": [
+            "3-4 Years",
+            "UiPath",
+            "Power Automate",
+            ".NET"
+        ],
+        "summary": "RPA Developer needed to design and implement automation solutions using UiPath and Power Automate. Requires 3\u20134 years experience and .NET knowledge."
+    },
+    {
+        "job_title": "Business Development Executive",
+        "company": "Labgex Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34820",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Business Development Executive \u2013 LabGex</h2>\n<p><strong>Location:</strong> International (USA, Europe, GCC)</p>\n<p><strong>About the Role</strong>\nDo you enjoy connecting with people, discovering business opportunities, and turning conversations into successful deals? LabGex is seeking an ambitious, result\u2011oriented Business Development Executive to expand our international presence.</p>\n<p><strong>Key Responsibilities</strong>\n- Identify and generate qualified international business leads.\n- Connect with potential clients via LinkedIn, cold calls, emails, and networking.\n- Promote IT solutions and services to businesses worldwide.\n- Understand customer requirements and present suitable solutions.\n- Manage the complete sales cycle, from prospecting to deal closure.\n- Build long\u2011term client relationships and drive revenue growth.</p>\n<p><strong>Business Areas</strong>\n- Custom ERP, CRM &amp; HRMS Solutions\n- Skoolzo \u2013 School ERP\n- Web &amp; Mobile Application Development\n- DevOps &amp; SecOps Services\n- Cloud Hosting &amp; Infrastructure Management</p>\n<p><strong>What We\u2019re Looking For</strong>\nWe want people who don\u2019t just generate leads but take ownership of converting opportunities into business.</p>\n<p><strong>How to Apply</strong>\n- \ud83d\udce9 Apply Now: https://www.labgex.com/our-careers/#BDEITS_2602\n- \ud83c\udf10 Company Website: https://labgex.com</p>",
+        "tags": [
+            "0+ Years",
+            "Business Development",
+            "Lead Generation",
+            "IT Solutions Sales"
+        ],
+        "summary": "Drive international sales for LabGex by generating leads and closing deals across ERP, cloud, and development services."
     }
 ]
