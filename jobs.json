@@ -1,18 +1,138 @@
 [
     {
+        "job_title": "Associate Solution Architect \u2013 Java",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/34970",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Role Overview</h2>\n<p>We are looking for an experienced, hands\u2011on Associate Solution Architect \u2013 Java to contribute to the design, development, and implementation of scalable, secure, and high\u2011performance web applications. The ideal candidate will possess strong expertise in Java technologies, microservices architecture, cloud platforms, system integration, and modern front\u2011end frameworks, with a proven track record on high\u2011traffic e\u2011commerce or similar consumer\u2011facing platforms. The role requires a strong technical background, architectural thinking, and the ability to translate complex business requirements into effective technical solutions. The Associate Solution Architect will work closely with engineering teams, product managers, and stakeholders to drive architectural excellence, guide development teams, and ensure the delivery of robust and scalable software solutions.</p>\n<p>This is a hands\u2011on role: the architect will write production code and is expected to use AI\u2011assisted development tools such as Claude Code to accelerate design, development, and code review.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Remain hands\u2011on in designing, coding, and delivering scalable, high\u2011performance Java applications, using AI\u2011assisted tools such as Claude Code for coding, refactoring, code review, and test generation, and setting guidelines for their use across the team.</li>\n<li>Define application architecture, technical roadmaps, and best practices, translating business requirements into technical designs and recommending appropriate technologies and frameworks.</li>\n<li>Architect high\u2011traffic e\u2011commerce workloads, including catalog, search, cart, checkout, pricing, inventory, and order management, built to handle peak\u2011season traffic spikes.</li>\n<li>Design transaction\u2011driven workflows for inventory, booking, reservation, payment, cancellation, and refunds, ensuring concurrency control, idempotency, and data consistency through sound database design, transaction management, and query optimization.</li>\n<li>Design SEO\u2011friendly, high\u2011performance web architectures, covering SSR or static generation, clean URLs, structured data, sitemaps, canonical tags, Core Web Vitals (LCP, INP, CLS), caching, and CDN/edge strategy.</li>\n<li>Design RESTful APIs and resilient integrations with partners, payment providers, and third\u2011party platforms, applying authentication, rate limiting, circuit breakers, timeouts, retries, dead\u2011letter queues, and compensating transactions.</li>\n<li>Build and deploy secure, scalable cloud\u2011native applications through CI/CD and deployment automation, driving modernization and technical debt reduction while ensuring backward compatibility, API versioning, and safe schema evolution.</li>\n<li>Establish production observability through centralized logging, distributed tracing, and monitoring, and lead root\u2011cause analysis of complex production issues.</li>\n<li>Lead architecture, design, and code reviews to ensure alignment with platform architecture, security standards, and engineering guidelines.</li>\n<li>Collaborate with Solution Architects, Engineering Managers, and Product Managers, mentor developers, and produce architecture diagrams, technical documentation, and solution design specifications.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "Java",
+            "Microservices",
+            "Cloud Platforms"
+        ],
+        "summary": "Hands\u2011on Associate Solution Architect designing and building high\u2011performance Java e\u2011commerce systems, leveraging AI\u2011assisted tools and cloud\u2011native practices. Leads architecture, code reviews, and mentorship."
+    },
+    {
+        "job_title": "UI/UX Designer",
+        "company": "Picky Assist (P) Ltd",
+        "url": "https://technopark.in/job-details/34969",
+        "location": "Technopark",
+        "closing_date": "01 Jan 2027",
+        "job_description": "<h2>Key Responsibilities</h2>\n<h3>UI/UX Design</h3>\n<ul>\n<li>Design intuitive, user\u2011friendly, and visually appealing interfaces for web and mobile applications.</li>\n<li>Create user flows, wireframes, prototypes, mockups, and high\u2011fidelity designs.</li>\n<li>Conduct basic user research and usability analysis to understand user needs.</li>\n<li>Develop and maintain design systems, UI components, and visual guidelines.</li>\n<li>Ensure consistency across digital products and platforms.</li>\n<li>Convert business requirements into effective user experiences.</li>\n<li>Collaborate with developers to ensure accurate implementation of designs.</li>\n<li>Review implemented designs and identify opportunities for UI/UX improvements.</li>\n</ul>\n<h3>Development Collaboration</h3>\n<ul>\n<li>Have a good understanding of frameworks like PHP, HTML, CSS, JavaScript, and responsive web design.</li>\n<li>Understand front\u2011end development principles and technical limitations.</li>\n<li>Work closely with developers to ensure designs are practical and technically feasible.</li>\n<li>Assist in implementing or modifying basic UI components when required.</li>\n<li>Understand APIs, responsive layouts, web standards, and cross\u2011browser compatibility at a basic level.</li>\n<li>Be able to inspect and understand front\u2011end code and communicate effectively with development teams.</li>\n</ul>\n<h3>Video Editing &amp; Creative Content</h3>\n<ul>\n<li>Create and edit promotional videos, product demos, tutorials, social media content, and presentations.</li>\n<li>Produce short\u2011form video content for platforms such as Instagram, YouTube, LinkedIn, and other digital channels.</li>\n<li>Add transitions, animations, subtitles, graphics, sound effects, and background music.</li>\n<li>Create motion\u2011based UI demonstrations and product walkthroughs.</li>\n<li>Work with the marketing/product teams to develop visually engaging content.</li>\n<li>Maintain consistency with the organisation's branding and visual identity.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "UI/UX Design",
+            "HTML/CSS/JavaScript",
+            "Video Editing"
+        ],
+        "summary": "Design and deliver intuitive UI/UX for web and mobile applications. Produce video and creative content for marketing and product demos."
+    },
+    {
+        "job_title": "AEO & GEO Specialist \u2013 AI Search Optimization",
+        "company": "Iboson Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34968",
+        "location": "Technopark",
+        "closing_date": "27 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for an experienced <strong>AEO &amp; GEO Specialist</strong> to improve our brand and product visibility across AI\u2011powered search engines and answer platforms. The ideal candidate has a strong background in SEO, content optimization, semantic search, and LLM\u2011based search discovery.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and implement AEO and GEO strategies to improve visibility on AI\u2011powered search platforms.</li>\n<li>Optimize website content for ChatGPT, Google AI Overviews, Gemini, Perplexity, and other AI search experiences.</li>\n<li>Research conversational queries, user search intent, and AI search trends.</li>\n<li>Create content strategies that increase brand mentions and citations in AI\u2011generated answers.</li>\n<li>Optimize website pages, blogs, FAQs, and landing pages for answer engines.</li>\n<li>Implement structured data, schema markup, and entity\u2011based optimization.</li>\n<li>Build topical authority through content clusters and semantic SEO.</li>\n<li>Conduct competitor analysis to uncover AI search visibility opportunities.</li>\n<li>Monitor brand mentions, citations, and search visibility across AI platforms using available measurement methods.</li>\n<li>Collaborate with SEO and content teams to improve content quality, relevance, and authority.</li>\n<li>Identify content gaps and recommend improvements for AI search discoverability.</li>\n<li>Track SEO and AI visibility performance and prepare reports.</li>\n<li>Stay updated with developments in LLMs, generative search, and AI\u2011driven discovery.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "SEO",
+            "AI Search",
+            "Content Optimization"
+        ],
+        "summary": "Seeking an experienced AEO & GEO Specialist to boost brand visibility on AI-powered search platforms. Responsibilities include SEO, content optimization, and AI-driven discovery."
+    },
+    {
+        "job_title": "Senior SEO Specialist \u2013 Technical SEO & Search Optimization",
+        "company": "Iboson Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34967",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Senior SEO Specialist</h2>\n<p>We are looking for a <strong>Senior SEO Specialist</strong> with strong technical and strategic SEO expertise. The candidate will be responsible for managing end\u2011to\u2011end SEO operations, improving website performance, implementing advanced optimization techniques, and enhancing visibility across traditional and AI\u2011powered search platforms.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Lead and execute comprehensive <strong>technical SEO</strong> strategies.</li>\n<li>Conduct detailed website audits and resolve technical SEO issues.</li>\n<li>Optimize website architecture, URL structures, internal linking, and navigation.</li>\n<li>Improve website crawling, indexing, page speed, and <strong>Core Web Vitals</strong>.</li>\n<li>Manage on\u2011page and off\u2011page SEO activities.</li>\n<li>Conduct advanced <strong>keyword research</strong> and competitor benchmarking.</li>\n<li>Implement <strong>schema markup</strong>, structured data, canonical tags, and XML sitemaps.</li>\n<li>Optimize websites for AEO and GEO to improve visibility across AI\u2011powered search platforms.</li>\n<li>Develop strategies for semantic SEO, entity optimization, and topical authority.</li>\n<li>Monitor website rankings, organic traffic, and search performance.</li>\n<li>Identify technical issues affecting organic visibility and coordinate with development teams.</li>\n<li>Develop SEO roadmaps and track performance against defined KPIs.</li>\n<li>Prepare detailed SEO audit reports and performance recommendations.</li>\n<li>Keep up with search engine algorithm updates and emerging optimization techniques.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "Technical SEO",
+            "Keyword Research",
+            "Schema Markup"
+        ],
+        "summary": "Senior SEO Specialist leads end\u2011to\u2011end technical SEO, driving site performance and visibility across traditional and AI\u2011powered search. Manages audits, optimization, and KPI tracking."
+    },
+    {
+        "job_title": "Paid Marketing Specialist",
+        "company": "Iboson Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/34966",
+        "location": "Technopark",
+        "closing_date": "28 Dec 2026",
+        "job_description": "<h2>Paid Marketing Specialist \u2013 iBoson Innovations Pvt. Ltd.</h2>\n<p><strong>Role Overview</strong>\nThe company seeks a results\u2011driven Paid Marketing Specialist to plan, execute, and optimize paid advertising campaigns across multiple digital platforms for its SaaS products.</p>\n<p><strong>Key Responsibilities</strong>\n- Plan, execute, and manage paid campaigns on <strong>Google Ads</strong>, <strong>Meta Ads</strong>, <strong>LinkedIn Ads</strong>, and other relevant platforms.\n- Conduct keyword research, audience targeting, competitor analysis, and develop campaign strategies.\n- Monitor and optimize campaigns to improve metrics such as CTR, CPC, CPL, CPA, conversion rates, and ROAS.\n- Develop lead\u2011generation and remarketing strategies to acquire qualified leads.\n- Set up and monitor conversion tracking using <strong>GA4</strong>, Google Tag Manager, and platform analytics.\n- Perform A/B testing of ad creatives, copy, audience segments, and landing pages.\n- Manage advertising budgets and ensure efficient spend.\n- Analyze performance data, prepare reports, and implement data\u2011driven improvements.\n- Collaborate with content and design teams to create effective ad creatives and marketing campaigns.</p>\n<p><strong>Qualifications &amp; Skills</strong>\n- Hands\u2011on experience with Google Ads, Meta Ads, LinkedIn Ads, and other paid acquisition channels.\n- Strong understanding of performance marketing, lead generation, audience targeting, and conversion optimization.\n- Proficiency in GA4, Google Tag Manager, and analytics tools.\n- Ability to manage budgets, analyze data, and maximize ROAS.</p>\n<p><em>No contact information was provided in the original posting.</em></p>",
+        "tags": [
+            "2-4 Years",
+            "Google Ads",
+            "Meta Ads",
+            "LinkedIn Ads"
+        ],
+        "summary": "Seeking a Paid Marketing Specialist to drive SaaS lead generation via Google, Meta, and LinkedIn ads. Manage budgets, optimize performance, and maximize ROAS."
+    },
+    {
+        "job_title": "Power Platform Developer",
+        "company": "Gnx Digital Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/34965",
+        "location": "Technopark",
+        "closing_date": "04 Jan 2027",
+        "job_description": "<h2>Power Platform Developer (1\u20133 Years Experience)</h2>\n<p>We are looking for a passionate <strong>Power Platform Developer</strong> with 1\u20133 years of hands\u2011on experience in designing, developing, and implementing business applications using Microsoft Power Platform. The ideal candidate should have strong technical skills in Power Apps, Power Automate, and Dataverse, along with the ability to understand business requirements and deliver scalable, high\u2011quality solutions.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li><strong>Design, develop, and maintain Power Apps</strong> (Canvas Apps and Model\u2011Driven Apps).</li>\n<li><strong>Build and automate business processes</strong> using Power Automate (Cloud Flows and Power Automate Desktop).</li>\n<li><strong>Design and manage Microsoft Dataverse</strong>, including tables, relationships, security roles, and data models.</li>\n<li><strong>Develop integrations</strong> with REST APIs, SharePoint, Microsoft\u202f365, and other enterprise applications.</li>\n<li><strong>Manage Power Platform environments</strong>, solutions, deployments, and version control.</li>\n<li><strong>Follow Power Platform best practices</strong>, governance, and Application Lifecycle Management (ALM) processes.</li>\n<li>Analyze business requirements and translate them into scalable, efficient, and user\u2011friendly Power Platform solutions.</li>\n<li>Troubleshoot, optimize, and enhance existing applications and workflows.</li>\n<li>Collaborate with cross\u2011functional teams to deliver projects on time and maintain technical documentation.</li>\n</ul>\n<h3>Required Skills</h3>\n<ul>\n<li>Hands\u2011on experience with <strong>Microsoft Power Apps</strong> (Canvas Apps and Model\u2011Driven Apps).</li>\n<li>Experience in <strong>Power Automate</strong> (Cloud Flows and Power Automate Desktop).</li>\n<li>Strong knowledge of <strong>Microsoft Dataverse</strong>, including data modeling, relationships, security roles, and integrations.</li>\n<li>Experience managing <strong>Power Platform environments</strong> and solution deployment.</li>\n<li>Proficiency in integrating Power Platform with APIs, SharePoint, Microsoft\u202f365, and other enterprise systems.</li>\n<li>Good understanding of Power Platform governance, best practices, and ALM.</li>\n<li>Strong analytical and problem\u2011solving skills with the ability to convert business requirements into technical solutions.</li>\n<li>Good communication and teamwork skills.</li>\n</ul>",
+        "tags": [
+            "1-3 Years",
+            "Power Apps",
+            "Power Automate",
+            "Microsoft Dataverse"
+        ],
+        "summary": "Power Platform Developer (1\u20133 years) needed to build Power Apps, Automate flows, and Dataverse solutions, translating business needs into scalable, high\u2011quality applications."
+    },
+    {
+        "job_title": "Night Shift Office Assistant / Transport & Facility Coordinator",
+        "company": "Life And Opportunity Solutions Llp",
+        "url": "https://technopark.in/job-details/34964",
+        "location": "Technopark",
+        "closing_date": "03 Feb 2027",
+        "job_description": "<h2>Job Overview</h2>\n<p>We are looking for a reliable, responsible, and proactive <strong>Office Assistant (Night Shift)</strong> to manage nighttime facility operations, cafeteria coordination with vendor, and general administrative support.</p>\n<p><strong>Salary:</strong> \u20b98500 per month</p>\n<h2>Key Responsibilities</h2>\n<h3>Food &amp; Refreshment Management</h3>\n<ul>\n<li>Coordinate dinner, late\u2011night snacks, tea/coffee, and water supply for night staff.</li>\n<li>Ensure clean, organized cafeteria and dining spaces.</li>\n</ul>\n<h3>Office Maintenance &amp; Support</h3>\n<ul>\n<li>Supervise and assist with basic housekeeping, office opening/closing checklists, and light maintenance.</li>\n<li>Manage basic inventory (stationery, pantry supplies, toiletries).</li>\n<li>Handle ad\u2011hoc office errand tasks and support floor supervisors as needed.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Night Shift",
+            "Cafeteria Coordination",
+            "Office Maintenance"
+        ],
+        "summary": "Night\u2011shift Office Assistant needed to oversee cafeteria operations, facility upkeep, and administrative tasks. Salary \u20b98500/month."
+    },
+    {
+        "job_title": "IT Business Development Executive ( Immediate Joiners Preferred )",
+        "company": "Rq Technologies Llp ( Relq )",
+        "url": "https://technopark.in/job-details/34963",
+        "location": "Technopark",
+        "closing_date": "25 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for a dynamic <strong>Business Development Executive</strong> with experience in IT Sales and Marketing to drive business growth, generate leads, and build strong client relationships.</p>\n<h2>Employment Details</h2>\n<ul>\n<li><strong>IT Experience:</strong> 1\u20132 Years</li>\n<li><strong>Employment Type:</strong> Full-Time</li>\n<li><strong>Work Environment:</strong> Remote</li>\n</ul>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Identify and pursue new business opportunities in IT services and solutions.</li>\n<li>Build and maintain relationships with prospective and existing clients.</li>\n<li>Develop and execute sales strategies to achieve revenue targets.</li>\n<li>Conduct market research and competitor analysis.</li>\n<li>Prepare proposals, presentations, and marketing materials.</li>\n<li>Collaborate with technical and delivery teams to ensure client satisfaction.</li>\n<li>Support lead generation, digital marketing, and brand promotion initiatives.</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Bachelor's degree in Business, Marketing, IT, or a related field.</li>\n<li>1\u20132 years of experience in IT Sales, Business Development, or Marketing.</li>\n<li>Excellent communication and negotiation skills.</li>\n<li>Self\u2011motivated and able to work independently in a remote environment.</li>\n<li>Experience with CRM tools and digital marketing platforms is an advantage.</li>\n</ul>",
+        "tags": [
+            "1-2 Years",
+            "IT Sales",
+            "Business Development",
+            "CRM"
+        ],
+        "summary": "Seeking a Business Development Executive to drive IT sales growth and client relationships. Must have 1\u20132 years experience in IT sales/marketing."
+    },
+    {
         "job_title": "Sales Counsellor",
         "company": "Exalans & Hunar Corporate Solutions (P) Ltd",
         "url": "https://technopark.in/job-details/34962",
         "location": "Technopark",
         "closing_date": "30 Dec 2026",
-        "job_description": "<h2>Job Title: Sales Counsellor</h2>\n<p><strong>Vacancies:</strong> 2<br />\n<strong>Industry:</strong> Education / EdTech<br />\n<strong>Experience Required:</strong> 1\u20133 Years<br />\n<strong>Employment Type:</strong> Full-Time  </p>\n<h3>About the Role</h3>\n<p>We are looking for motivated and target\u2011oriented Sales Counsellors to connect with prospective students, understand their educational requirements, recommend suitable courses, and convert enquiries into enrolments through effective counselling and follow\u2011ups.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Handle student enquiries and provide counselling on educational programs and courses.  </li>\n<li>Understand students\u2019 career goals and recommend suitable learning opportunities.  </li>\n<li>Follow up with prospective students through calls, WhatsApp, and other communication channels.  </li>\n<li>Convert leads into admissions and achieve assigned sales targets.  </li>\n<li>Maintain lead records, counselling details, and follow\u2011up updates.  </li>\n<li>Build strong relationships with students and parents to ensure a positive counselling experience.</li>\n</ul>",
+        "job_description": "<h2>Designation</h2>\n<p><strong>Sales Counsellor</strong></p>\n<h2>Vacancies</h2>\n<ul>\n<li>2 positions</li>\n</ul>\n<h2>Industry</h2>\n<ul>\n<li>Education / EdTech</li>\n</ul>\n<h2>Experience</h2>\n<ul>\n<li>1\u20133 Years</li>\n</ul>\n<h2>Employment Type</h2>\n<ul>\n<li>Full-Time</li>\n</ul>\n<h2>About the Role</h2>\n<p>We are looking for motivated and target\u2011oriented Sales Counsellors to connect with prospective students, understand their educational requirements, recommend suitable courses, and convert enquiries into enrolments through effective counselling and follow\u2011ups.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Handle student enquiries and provide counselling on educational programs and courses.</li>\n<li>Understand students\u2019 career goals and recommend suitable learning opportunities.</li>\n<li>Follow up with prospective students through calls, WhatsApp, and other communication channels.</li>\n<li>Convert leads into admissions and achieve assigned sales targets.</li>\n<li>Maintain lead records, counselling details, and follow\u2011up updates.</li>\n<li>Build strong relationships with students and parents to ensure a positive counselling experience.</li>\n</ul>",
         "tags": [
             "1-3 Years",
             "Student Counseling",
             "Lead Generation",
             "Sales Targets"
         ],
-        "summary": "Sales Counsellors will guide prospective students to suitable courses and convert enquiries into enrollments. Achieve sales targets through effective communication and relationship building."
+        "summary": "Motivated Sales Counsellors will guide prospective students, recommend courses, and meet enrollment targets. Role involves counseling, lead conversion, and relationship building."
     },
     {
         "job_title": "Charter Sales & Private Jet Sales Executive",
@@ -20,14 +140,14 @@
         "url": "https://technopark.in/job-details/34961",
         "location": "Technopark",
         "closing_date": "30 Dec 2026",
-        "job_description": "<h2>Job Description</h2>\n<p><strong>Department:</strong> Sales &amp; Business Development</p>\n<p><strong>Industry:</strong> Private Aviation</p>\n<p><strong>Employment Type:</strong> Full-time</p>\n<p><strong>Experience Required:</strong> 2\u20135 Years</p>\n<h2>About the Role</h2>\n<p>We are looking for a dynamic and commercially driven <strong>Charter Sales Executive</strong> to develop private jet charter business, acquire premium clients, manage charter enquiries, coordinate aircraft sourcing, negotiate pricing, and convert leads into confirmed bookings.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Generate leads and acquire clients for private jet charter services.</li>\n<li>Develop business relationships with HNIs, UHNWIs, corporate clients, and aviation partners.</li>\n<li>Understand client travel requirements and provide customised charter solutions.</li>\n<li>Coordinate with aircraft operators, owners, and brokers to source suitable aircraft.</li>\n<li>Prepare quotations, negotiate charter rates, and convert enquiries into bookings.</li>\n<li>Manage client relationships, follow\u2011ups, and repeat business.</li>\n<li>Coordinate with flight operations and aviation service providers to ensure smooth charter execution.</li>\n<li>Achieve sales targets and drive revenue growth.</li>\n</ul>",
+        "job_description": "<h2>Department</h2>\n<p>Sales &amp; Business Development</p>\n<h2>Industry</h2>\n<p>Private Aviation</p>\n<h2>Employment Type</h2>\n<p>Full-time</p>\n<h2>Experience</h2>\n<p>2\u20135 Years</p>\n<h2>About the Role</h2>\n<p>We are looking for a dynamic and commercially driven <strong>Charter Sales Executive</strong> to develop private jet charter business, acquire premium clients, manage charter enquiries, coordinate aircraft sourcing, negotiate pricing, and convert leads into confirmed bookings.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Generate leads and acquire clients for private jet charter services.</li>\n<li>Develop business relationships with HNIs, UHNWIs, corporate clients, and aviation partners.</li>\n<li>Understand client travel requirements and provide customised charter solutions.</li>\n<li>Coordinate with aircraft operators, owners, and brokers to source suitable aircraft.</li>\n<li>Prepare quotations, negotiate charter rates, and convert enquiries into bookings.</li>\n<li>Manage client relationships, follow\u2011ups, and repeat business.</li>\n<li>Coordinate with flight operations and aviation service providers to ensure smooth charter execution.</li>\n<li>Achieve sales targets and drive revenue growth.</li>\n</ul>",
         "tags": [
             "2-5 Years",
             "Charter Sales",
             "Client Relationship Management",
             "Negotiation"
         ],
-        "summary": "Seeking a dynamic Charter Sales Executive to drive jet charter revenue by acquiring premium clients and managing end\u2011to\u2011end bookings. Must have 2\u20135 years sales experience."
+        "summary": "Dynamic Charter Sales Executive drives private jet charter revenue by acquiring premium clients and managing end\u2011to\u2011end bookings. Targets sales growth and client satisfaction."
     },
     {
         "job_title": "Business Development Executive \u2013 Sales & Marketing",
@@ -35,14 +155,14 @@
         "url": "https://technopark.in/job-details/34960",
         "location": "Technopark",
         "closing_date": "31 Jan 2027",
-        "job_description": "<h2>Business Development Executive</h2>\n<p><strong>Company:</strong> MEDOWA GLOBAL Pvt. Ltd.</p>\n<p><strong>Location:</strong> Not specified</p>\n<p><strong>Experience Required:</strong> Minimum 1 year in marketing, sales, or business development.</p>\n<p><strong>Role Overview:</strong>\nMotivated and results\u2011oriented Business Development Executive to identify potential clients, generate leads, conduct field visits and meetings, promote digital marketing services, and develop long\u2011term relationships.</p>\n<p><strong>Key Responsibilities:</strong>\n- Identify and approach potential clients through field visits, networking, and direct marketing.\n- Generate and develop new business leads and opportunities.\n- Promote and explain digital marketing and digital solutions to prospective clients.\n- Understand client requirements and recommend suitable services.\n- Conduct client meetings, presentations, and business discussions.\n- Build and maintain strong relationships with potential and existing clients.\n- Follow up with leads via calls, messages, emails, and meetings.\n- Convert qualified leads into clients and contribute to business growth.\n- Conduct market and competitor research to identify new business opportunities.\n- Maintain accurate records of leads, client interactions, follow\u2011ups, and sales activities.\n- Coordinate with the digital marketing team to understand service offerings and communicate them effectively.\n- Support sales and marketing campaigns and business development activities.\n- Achieve assigned lead\u2011generation and sales targets.\n- Prepare and submit regular reports on field activities, leads, follow\u2011ups, and conversions.</p>",
+        "job_description": "<h2>Company Overview</h2>\n<p><strong>MEDOWA GLOBAL Pvt. Ltd.</strong> is looking for a motivated and results\u2011oriented <strong>Business Development Executive</strong> to join our team.</p>\n<h2>Role Summary</h2>\n<p>The ideal candidate should have a minimum of <strong>1+ year</strong> of experience in marketing, sales, or business development and be interested in building business opportunities in the digital marketing and digital solutions industry.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Identify and approach potential clients through field visits, networking, and direct marketing.</li>\n<li>Generate and develop new business leads and opportunities.</li>\n<li>Promote and explain digital marketing and digital solutions to prospective clients.</li>\n<li>Understand client requirements and recommend suitable services.</li>\n<li>Conduct client meetings, presentations, and business discussions.</li>\n<li>Build and maintain strong relationships with potential and existing clients.</li>\n<li>Follow up with leads via calls, messages, emails, and meetings.</li>\n<li>Convert qualified leads into clients and contribute to business growth.</li>\n<li>Conduct market and competitor research to identify new business opportunities.</li>\n<li>Maintain accurate records of leads, client interactions, follow\u2011ups, and sales activities.</li>\n<li>Coordinate with the digital marketing team to understand service offerings and communicate them effectively to clients.</li>\n<li>Support sales and marketing campaigns and business development activities.</li>\n<li>Achieve assigned lead\u2011generation and sales targets.</li>\n<li>Prepare and submit regular reports on field activities, leads, follow\u2011ups, and conversions.</li>\n</ul>",
         "tags": [
             "1+ Years",
             "Digital Marketing",
             "Lead Generation",
             "Client Relationship Management"
         ],
-        "summary": "Drive new business for digital marketing services by generating leads, building client relationships, and meeting sales targets. Requires 1+ year of sales experience."
+        "summary": "Seeking a Business Development Executive to drive lead generation and client acquisition in digital marketing. Must have 1+ year sales/marketing experience."
     },
     {
         "job_title": "DIGITAL MARKETER",
@@ -50,14 +170,14 @@
         "url": "https://technopark.in/job-details/34959",
         "location": "Technopark",
         "closing_date": "23 Dec 2026",
-        "job_description": "<h2>About the Role</h2>\n<p>Trainonex Solutions Pvt. Ltd. is seeking a <strong>creative, performance\u2011driven, and result\u2011oriented Digital Marketer</strong> with a minimum of <strong>1+ year</strong> of experience to join our growing team at Technopark. The ideal candidate will have hands\u2011on experience in digital marketing, social media management, content planning, paid advertising, and lead generation. Responsibilities include developing and executing effective digital marketing strategies to strengthen brand presence, increase audience engagement, and generate measurable business results.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and execute digital marketing strategies aligned with business objectives.</li>\n<li>Plan and manage monthly content calendars, campaigns, and promotional activities.</li>\n<li>Create and coordinate engaging content, including social media posts, reels, campaigns, and other digital creatives.</li>\n<li>Plan, launch, monitor, and optimize Meta Ads and other paid digital campaigns.</li>\n<li>Generate, monitor, and analyze leads from digital marketing campaigns.</li>\n<li>Track campaign performance and prepare regular performance reports.</li>\n<li>Analyze audience behaviour, engagement, reach, conversions, and other key performance metrics.</li>\n<li>Conduct competitor and market research to identify new digital marketing opportunities.</li>\n<li>Work closely with the creative and business development teams to ensure effective campaign execution.</li>\n<li>Stay updated with the latest digital marketing trends, social media algorithms, advertising tools, and industry best practices.</li>\n<li>Continuously test and optimize campaigns to improve reach, engagement, lead quality, and conversions.</li>\n</ul>",
+        "job_description": "<h2>About the Role</h2>\n<p><strong>Company:</strong> Trainonex Solutions Pvt. Ltd.\n<strong>Location:</strong> Technopark</p>\n<p>Trainonex Solutions Pvt. Ltd. is seeking a creative, performance\u2011driven, result\u2011oriented <strong>Digital Marketer</strong> with a minimum of <strong>1 year</strong> of experience. The ideal candidate will have hands\u2011on experience in digital marketing, social media management, content planning, paid advertising, and lead generation. Responsibilities include developing and executing effective digital marketing strategies to strengthen brand presence, increase audience engagement, and generate measurable business results.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and execute digital marketing strategies aligned with business objectives.</li>\n<li>Plan and manage monthly content calendars, campaigns, and promotional activities.</li>\n<li>Create and coordinate engaging content, including social media posts, reels, campaigns, and other digital creatives.</li>\n<li>Plan, launch, monitor, and optimize Meta Ads and other paid digital campaigns.</li>\n<li>Generate, monitor, and analyze leads from digital marketing campaigns.</li>\n<li>Track campaign performance and prepare regular performance reports.</li>\n<li>Analyze audience behaviour, engagement, reach, conversions, and other key performance metrics.</li>\n<li>Conduct competitor and market research to identify new digital marketing opportunities.</li>\n<li>Collaborate closely with creative and business development teams to ensure effective campaign execution.</li>\n<li>Stay updated with the latest digital marketing trends, social media algorithms, advertising tools, and industry best practices.</li>\n<li>Continuously test and optimize campaigns to improve reach, engagement, lead quality, and conversions.</li>\n</ul>",
         "tags": [
             "1+ Years",
             "Digital Marketing",
             "Social Media Management",
             "Paid Advertising"
         ],
-        "summary": "Creative Digital Marketer needed to design and execute strategies, manage content, and run paid campaigns. Must have 1+ year experience."
+        "summary": "Seeking a creative Digital Marketer with 1+ year experience to develop strategies, manage content, and run paid campaigns, driving brand growth, engagement, and leads."
     },
     {
         "job_title": "Graphic Designer",
@@ -65,14 +185,14 @@
         "url": "https://technopark.in/job-details/34958",
         "location": "Technopark",
         "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Job Overview</h2>\n<p>Trainonex Solutions Pvt. Ltd. is seeking a <strong>creative and talented Graphic Designer</strong> with a minimum of <strong>1 year of experience</strong> to join our team. The ideal candidate should have a strong creative mindset, solid design skills, and the ability to produce visually appealing graphics for digital marketing campaigns, social media platforms, and promotional activities.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design creative social media posts, banners, advertisements, and promotional materials.</li>\n<li>Create engaging graphics for digital marketing campaigns across various social media platforms.</li>\n<li>Develop creative concepts and layouts in accordance with company branding guidelines.</li>\n<li>Collaborate with the digital marketing and content teams to understand design requirements.</li>\n<li>Design brochures, flyers, presentations, and other marketing materials.</li>\n<li>Edit and enhance images, illustrations, and other visual assets.</li>\n<li>Maintain consistency in design quality, typography, colour schemes, and visual presentation.</li>\n<li>Incorporate feedback and make necessary revisions to designs.</li>\n<li>Manage multiple design projects and complete assigned tasks within deadlines.</li>\n<li>Stay updated with current graphic design trends, tools, and creative techniques.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Monthly Salary:</strong> \u20b920,000 onwards (based on experience and skills).</li>\n<li>Opportunity to work on real\u2011time digital marketing and branding projects.</li>\n<li>Exposure to diverse creative projects and campaigns.</li>\n<li>Professional growth and skill development.</li>\n<li>Collaborative and creative working environment.</li>\n</ul>",
+        "job_description": "<h2>Job Overview</h2>\n<p><strong>Company:</strong> Trainonex Solutions Pvt. Ltd.\n<strong>Position:</strong> Graphic Designer\n<strong>Experience Required:</strong> Minimum 1 year</p>\n<p>Trainonex Solutions Pvt. Ltd. is looking for a creative and talented Graphic Designer with a strong creative mindset, good design skills, and the ability to create visually appealing graphics for digital marketing campaigns, social media platforms, and promotional activities.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design creative social media posts, banners, advertisements, and promotional materials.</li>\n<li>Create engaging graphics for digital marketing campaigns across various social media platforms.</li>\n<li>Develop creative concepts and layouts in accordance with company branding guidelines.</li>\n<li>Collaborate with the digital marketing and content teams to understand design requirements.</li>\n<li>Design brochures, flyers, presentations, and other marketing materials.</li>\n<li>Edit and enhance images, illustrations, and other visual assets.</li>\n<li>Maintain consistency in design quality, typography, colour schemes, and visual presentation.</li>\n<li>Incorporate feedback and make necessary revisions to designs.</li>\n<li>Manage multiple design projects and complete assigned tasks within deadlines.</li>\n<li>Stay updated with current graphic design trends, tools, and creative techniques.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Monthly Salary:</strong> \u20b920,000 onwards (based on experience and skills).</li>\n<li>Opportunity to work on real-time digital marketing and branding projects.</li>\n<li>Exposure to diverse creative projects and campaigns.</li>\n<li>Professional growth and skill development.</li>\n<li>Collaborative and creative working environment.</li>\n</ul>",
         "tags": [
             "1+ Years",
             "Graphic Design",
-            "Social Media",
-            "Branding"
+            "Adobe Photoshop",
+            "Social Media Marketing"
         ],
-        "summary": "Creative Graphic Designer needed to produce visual assets for digital marketing and branding. Must have 1+ year experience and strong design skills."
+        "summary": "Creative Graphic Designer needed to produce digital marketing visuals and promotional materials. Join Trainonex Solutions for real\u2011time projects and growth."
     },
     {
         "job_title": "Business Development Executive/ Telecaller",
@@ -80,14 +200,14 @@
         "url": "https://technopark.in/job-details/34957",
         "location": "Technopark",
         "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Minimum Qualifications</h2>\n<ul>\n<li>Diploma or Graduate</li>\n<li>1\u20132 years experience in telecalling, telesales, or business development</li>\n<li>Fluency in English and regional languages</li>\n</ul>\n<h2>Responsibilities</h2>\n<ul>\n<li>Make outbound calls to prospective clients and promote company products/services</li>\n<li>Understand customer needs and offer suitable solutions</li>\n<li>Maintain a database of leads and contacts using CRM tools</li>\n<li>Follow up on leads generated through marketing campaigns</li>\n<li>Achieve daily, weekly, and monthly targets</li>\n<li>Schedule meetings or product demos for the field sales team</li>\n<li>Handle customer queries professionally</li>\n<li>Keep records of calls and customer responses</li>\n<li>Build and maintain strong client relationships</li>\n<li>Collaborate with marketing and sales teams to drive conversions</li>\n</ul>",
+        "job_description": "<h2>Position Requirements</h2>\n<ul>\n<li>Minimum: +2 / Diploma / Graduate</li>\n<li>Experience: 1\u20132 years in telecalling, telesales, or business development</li>\n<li>Fluency in English and regional languages</li>\n</ul>\n<h2>Responsibilities</h2>\n<ul>\n<li>Make outbound calls to prospective clients and promote company products/services</li>\n<li>Understand customer needs and offer suitable solutions</li>\n<li>Maintain a database of leads and contacts using CRM tools</li>\n<li>Follow up on leads generated through various marketing campaigns</li>\n<li>Achieve daily, weekly, and monthly targets</li>\n<li>Schedule meetings or product demos for the field sales team</li>\n<li>Handle customer queries professionally</li>\n<li>Keep records of calls and customer responses</li>\n<li>Build and maintain strong client relationships</li>\n<li>Collaborate with marketing and sales teams to drive conversions</li>\n</ul>",
         "tags": [
             "1-2 Years",
             "Telecalling",
             "CRM",
-            "Lead Management"
+            "Lead Generation"
         ],
-        "summary": "Seeking a telecalling/telesales professional with 1\u20132 years experience to generate leads, manage CRM, and support sales targets. Must be fluent in English and regional languages."
+        "summary": "Telecalling & business development role requiring 1-2 years experience. Generate leads, manage CRM, and support sales team to meet targets."
     },
     {
         "job_title": "Senior Angular Developer",
@@ -95,14 +215,14 @@
         "url": "https://technopark.in/job-details/34956",
         "location": "Technopark",
         "closing_date": "02 Feb 2027",
-        "job_description": "<h2>Role Overview</h2>\n<p>We are seeking a software developer to <strong>design, develop, test, maintain, and support custom web and Windows applications</strong> in a .NET environment.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Gather software requirements from customers and develop applications according to those specifications.</li>\n<li>Evaluate and research products and technologies related to software development.</li>\n<li>Design and develop procedures for activities and maintenance.</li>\n<li>Write high\u2011quality code that meets customer requirements.</li>\n<li>Design, develop, and implement theoretical applications for the .NET environment.</li>\n<li>Align project work with client requirements and budget constraints.</li>\n<li>Create technical interfaces, specifications, and architecture.</li>\n<li>Develop client displays and user interfaces.</li>\n<li>Build and test software prototypes and design backend databases for Windows applications.</li>\n<li>Assist software personnel with project\u2011related tasks and other requirements.</li>\n<li>Provide technical support to clients and train end users on the final product.</li>\n<li>Research latest tools and technologies to enhance application features and performance.</li>\n<li>Ensure website and application compatibility with newer software and operating system versions.</li>\n<li>Understand the software lifecycle and determine necessary changes based on feedback and testing observations.</li>\n</ul>\n<h2>Contact Information</h2>\n<p><em>Please contact the hiring manager for application details and submission instructions.</em></p>",
+        "job_description": "<h2>Job Overview</h2>\n<p>We are seeking a software developer to <strong>design, develop, test, maintain, and support custom web and Windows applications</strong> in a .NET environment.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Gather software requirements from customers and develop applications according to those specifications.</li>\n<li>Evaluate and research products and technologies related to software development.</li>\n<li>Design and develop procedures and activities for ongoing maintenance.</li>\n<li>Write high\u2011quality code that meets customer requirements.</li>\n<li>Design, develop, and implement theoretical applications for the .NET environment.</li>\n<li>Align project work with client requirements and budget constraints.</li>\n<li>Develop technical interfaces, specifications, and overall architecture.</li>\n<li>Create client\u2011facing displays and user interfaces.</li>\n<li>Develop and test software prototypes and design backend databases for Windows applications.</li>\n<li>Assist software personnel with project\u2011related tasks and other requirements.</li>\n<li>Provide technical support to clients and train end\u2011users on the final product.</li>\n<li>Research latest tools and technologies to enhance application features and performance.</li>\n<li>Ensure website compatibility with newer software and operating system versions.</li>\n<li>Understand the software lifecycle and determine necessary changes based on feedback and testing observations.</li>\n</ul>\n<p><em>No specific qualifications or contact information were provided in the original posting.</em></p>",
         "tags": [
             "Experience Not Specified",
             ".NET",
             "Windows Application Development",
             "Database Design"
         ],
-        "summary": "Develop, test, and maintain custom .NET web and Windows applications, providing client support and ensuring compatibility with latest technologies."
+        "summary": "Develop, design, test, and maintain custom .NET web and Windows applications, providing client support and technical guidance. Collaborate on requirements, architecture, and UI development."
     },
     {
         "job_title": "Implementation Engineer",
@@ -110,14 +230,14 @@
         "url": "https://technopark.in/job-details/34955",
         "location": "Technopark",
         "closing_date": "02 Feb 2027",
-        "job_description": "<h2>Role Overview\\n- Deploy and configure web applications and APIs in Development, UAT, and Production environments.\\n- Manage and troubleshoot Microsoft IIS web servers and application hosting.\\n- Install, renew, and update SSL certificates for web applications and APIs.\\n- Configure and maintain Windows and Linux servers.\\n- Execute Oracle database release scripts, including table alterations, stored procedures, packages, functions, views, and data migration scripts.\\n- Perform application and database health checks after deployments.\\n- Troubleshoot application, API, database, and infrastructure-related issues.\\n- Monitor application performance and availability using Grafana and other monitoring tools.\\n- Support Kubernetes deployments and troubleshoot containerized applications.\\n- Coordinate production releases and provide implementation support.\\n- Perform root cause analysis (RCA) for production incidents and implement preventive measures.\\n- Prepare deployment documentation, release notes, and implementation reports.</h2>",
+        "job_description": "<h2>Role Overview</h2>\n<ul>\n<li>Deploy and configure web applications and APIs in Development, UAT, and Production environments.</li>\n<li>Manage and troubleshoot Microsoft IIS web servers and application hosting.</li>\n<li>Install, renew, and update SSL certificates for web applications and APIs.</li>\n<li>Configure and maintain Windows and Linux servers.</li>\n<li>Execute Oracle database release scripts (table alterations, stored procedures, packages, functions, views, data migration scripts).</li>\n<li>Perform application and database health checks after deployments.</li>\n<li>Troubleshoot application, API, database, and infrastructure-related issues.</li>\n<li>Monitor application performance and availability using Grafana and other monitoring tools.</li>\n<li>Support Kubernetes deployments and troubleshoot containerized applications.</li>\n<li>Coordinate production releases and provide implementation support.</li>\n<li>Perform root cause analysis (RCA) for production incidents and implement preventive measures.</li>\n<li>Prepare deployment documentation, release notes, and implementation reports.</li>\n</ul>",
         "tags": [
-            "2-4 Years",
+            "3+ Years",
             "Microsoft IIS",
             "Kubernetes",
             "Oracle"
         ],
-        "summary": "Responsible for deploying, configuring, and supporting web applications, APIs, and databases across environments, including IIS, Kubernetes, and Oracle. Handles monitoring, troubleshooting, and release documentation."
+        "summary": "Responsible for deploying, configuring, and supporting web applications, APIs, and databases across environments, including IIS, Kubernetes, and Oracle. Handles monitoring, troubleshooting, and release coordination."
     },
     {
         "job_title": "Senior Dot Net Developer",
@@ -125,14 +245,14 @@
         "url": "https://technopark.in/job-details/34954",
         "location": "Technopark",
         "closing_date": "02 Feb 2027",
-        "job_description": "<h2>Job Responsibilities</h2>\n<ul>\n<li>Develop, design, test, maintain, and support custom web applications.</li>\n<li>Gather software requirements from customers and build applications accordingly.</li>\n<li>Evaluate and research products and technologies related to software development.</li>\n<li>Design and develop procedures for activities and maintenance.</li>\n<li>Write high\u2011quality code to meet customer requirements.</li>\n<li>Design, develop, and implement applications for the <strong>.NET</strong> environment.</li>\n<li>Align project work with client requirements and budget constraints.</li>\n<li>Develop technical interfaces, specifications, and architecture.</li>\n<li>Create client displays and user interfaces.</li>\n<li>Develop and test software prototypes; design backend databases for Windows applications.</li>\n<li>Assist software personnel with project\u2011related tasks and other requirements.</li>\n<li>Provide technical support to clients and train end users on the final product.</li>\n<li>Research latest tools and technologies to enhance application features and performance.</li>\n<li>Ensure website compatibility with newer software and operating system versions.</li>\n<li>Understand the software lifecycle and determine necessary changes based on feedback and testing observations.</li>\n</ul>\n<p><em>No contact information provided.</em></p>",
+        "job_description": "<h2>Role Overview</h2>\n<p>We are seeking a software developer to design, develop, test, maintain, and support custom web and Windows applications.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Gather software requirements from customers and develop applications accordingly.</li>\n<li>Evaluate and research products and technologies related to software.</li>\n<li>Design and develop procedures for activities and maintenance.</li>\n<li>Write high\u2011quality code to meet customer requirements.</li>\n<li>Design, develop, and implement applications for the .NET environment.</li>\n<li>Align project work with client requirements and budget.</li>\n<li>Develop technical interfaces, specifications, and architecture.</li>\n<li>Create client displays and user interfaces.</li>\n<li>Develop and test software prototypes and design backend databases for Windows applications.</li>\n<li>Assist software personnel with project\u2011related tasks and other requirements.</li>\n<li>Provide technical support to clients and train end users on the final product.</li>\n<li>Research latest tools and technologies to enhance application features and performance.</li>\n<li>Ensure website compatibility with newer software and operating system versions.</li>\n<li>Understand the software lifecycle and determine changes based on feedback and testing observations.</li>\n</ul>\n<h2>Contact Information</h2>\n<p><em>No contact information provided.</em></p>",
         "tags": [
             "0-1 Years",
             ".NET",
             "UI Development",
             "Database Design"
         ],
-        "summary": "Develop and maintain custom .NET web and Windows applications, handling requirements, design, testing, and client support. Collaborate on architecture, UI, and database design."
+        "summary": "Develop and maintain custom .NET web and Windows applications, handling full lifecycle from requirements gathering to user training. Provide technical support and ensure compatibility."
     },
     {
         "job_title": "Trainee Medical Coder (Certified Freshers \u2013 Surgery Coding)",
@@ -140,14 +260,14 @@
         "url": "https://technopark.in/job-details/34953",
         "location": "Technopark",
         "closing_date": "02 Feb 2027",
-        "job_description": "<h2>About the Role</h2>\n<p>Medvance Health is hiring <strong>certified fresher medical coders</strong> to join our team at <strong>Technopark, Thiruvananthapuram</strong>. Selected candidates will receive specialized training in <strong>Surgery Coding</strong> before transitioning to live Surgery accounts. This role offers a strong launchpad to build hands\u2011on experience in a high\u2011demand coding specialty.</p>\n<h2>Shift</h2>\n<ul>\n<li><strong>Day Shift</strong></li>\n</ul>\n<h2>Vacancies</h2>\n<ul>\n<li>Full\u2011time, Work from Office (Technopark, Trivandrum)</li>\n</ul>\n<h2>Salary</h2>\n<ul>\n<li>Up to <strong>\u20b915,000 per month</strong></li>\n</ul>\n<h2>Joining</h2>\n<ul>\n<li>Immediate joiners highly preferred</li>\n</ul>",
+        "job_description": "<h2>About the Role</h2>\n<p>Medvance Health is hiring <strong>certified fresher medical coders</strong> to join our team at <strong>Technopark, Thiruvananthapuram</strong>. Selected candidates will receive specialized training in <strong>Surgery Coding</strong> before transitioning to live Surgery accounts. This role offers a strong launchpad to build hands\u2011on experience in a high\u2011demand coding specialty.</p>\n<p><strong>Shift:</strong> Day Shift\n<strong>Vacancies:</strong> Full-time, Work from Office (Technopark, Trivandrum)\n<strong>Salary:</strong> Up to \u20b915,000 per month\n<strong>Joining:</strong> Immediate joiners highly preferred</p>",
         "tags": [
-            "0 Years",
+            "0-1 Years",
             "Medical Coding",
             "Surgery Coding",
-            "Certified"
+            "Certified Coder"
         ],
-        "summary": "Medvance Health seeks certified fresher medical coders for day\u2011shift, office\u2011based role in Technopark. Training in surgery coding provided, salary up to \u20b915,000."
+        "summary": "Medvance Health seeks certified fresher medical coders for a full-time on-site role in Technopark, offering surgery coding training and up to \u20b915k monthly."
     },
     {
         "job_title": "Senior Magento developer",
@@ -155,7 +275,7 @@
         "url": "https://technopark.in/job-details/34952",
         "location": "Technopark",
         "closing_date": "23 Dec 2026",
-        "job_description": "<h2>PHP Laravel Magento Developer (3-6 Years Experience)</h2>\n<p>We are seeking a skilled <strong>PHP Laravel Magento Developer</strong> to join our team. The ideal candidate will have expertise in PHP, Laravel, and Magento, with a strong background in developing and maintaining web applications and eCommerce platforms. You will work on building high\u2011performance, scalable solutions while ensuring security, reliability, and maintainability. Immediate joiners preferred.</p>\n<h3>Key Responsibilities</h3>\n<p><strong>Magento Development</strong>\n- Develop and customize Magento themes and extensions.\n- Configure and maintain Magento e\u2011commerce websites.\n- Implement new features and functionalities based on business requirements.</p>\n<p><strong>Backend Development</strong>\n- Build and maintain PHP\u2011based applications.\n- Optimize application performance and database queries.\n- Integrate third\u2011party APIs and services with Magento.</p>\n<p><strong>Code Quality</strong>\n- Write clean, scalable, and well\u2011documented code.\n- Conduct code reviews and optimize legacy code.</p>\n<p><strong>Collaboration</strong>\n- Work closely with UI/UX designers, front\u2011end developers, and stakeholders.\n- Provide technical solutions and recommendations.</p>\n<p><strong>Testing and Maintenance</strong>\n- Perform unit and integration testing.\n- Troubleshoot and resolve technical issues in a timely manner.</p>",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a skilled <strong>PHP Laravel Magento Developer</strong> with <strong>3-6 years</strong> of experience. The ideal candidate will have expertise in PHP, Laravel, and Magento, with a strong background in developing and maintaining web applications and eCommerce platforms. You will work on building high\u2011performance, scalable solutions while ensuring security, reliability, and maintainability. Immediate joiners preferred.</p>\n<h2>Key Responsibilities</h2>\n<h3>Magento Development</h3>\n<ul>\n<li>Develop and customize Magento themes and extensions.</li>\n<li>Configure and maintain Magento e\u2011commerce websites.</li>\n<li>Implement new features and functionalities based on business requirements.</li>\n</ul>\n<h3>Backend Development</h3>\n<ul>\n<li>Build and maintain PHP\u2011based applications.</li>\n<li>Optimize application performance and database queries.</li>\n<li>Integrate third\u2011party APIs and services with Magento.</li>\n</ul>\n<h3>Code Quality</h3>\n<ul>\n<li>Write clean, scalable, and well\u2011documented code.</li>\n<li>Conduct code reviews and optimize legacy code.</li>\n</ul>\n<h3>Collaboration</h3>\n<ul>\n<li>Work closely with UI/UX designers, front\u2011end developers, and stakeholders.</li>\n<li>Provide technical solutions and recommendations.</li>\n</ul>\n<h3>Testing and Maintenance</h3>\n<ul>\n<li>Perform unit and integration testing.</li>\n<li>Troubleshoot and resolve technical issues in a timely manner.</li>\n</ul>",
         "tags": [
             "3-6 Years",
             "PHP",
@@ -170,658 +290,13 @@
         "url": "https://technopark.in/job-details/34951",
         "location": "Technopark",
         "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Senior Business Analyst</h2>\n<p>We are seeking a skilled and detail\u2011oriented Senior Business Analyst with a minimum of <strong>4+ years</strong> of experience in IT or software development environments. The ideal candidate will be responsible for gathering and analyzing business requirements, facilitating communication between stakeholders and technical teams, and ensuring that project deliverables meet business needs. This key role directly contributes to project success by enabling effective planning, development, and execution.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Conduct requirement gathering sessions with clients and stakeholders via calls and meetings.</li>\n<li>Translate business needs into clear, concise, and detailed functional and non\u2011functional requirements.</li>\n<li>Create use case diagrams, flowcharts, and wireframes (if applicable).</li>\n<li>Act as the liaison between the client and the technical team, ensuring clarity and consistency.</li>\n<li>Participate in daily stand\u2011ups, sprint planning, and project status meetings.</li>\n<li>Assist in backlog grooming and creation of user stories in Agile environments.</li>\n<li>Ensure timely and accurate communication with internal teams and external stakeholders.</li>\n<li>Manage requirement changes using structured change control processes.</li>\n<li>Contribute to product vision, roadmap discussions, and process improvements.</li>\n</ul>",
+        "job_description": "<h2>Position Overview</h2>\n<p><strong>Title:</strong> Senior Business Analyst\n<strong>Experience Required:</strong> 4+ years in IT or software development environments</p>\n<p>The ideal candidate will gather and analyze business requirements, facilitate communication between stakeholders and technical teams, and ensure project deliverables meet business needs. This key role directly contributes to project success by enabling effective planning, development, and execution.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Conduct requirement gathering sessions with clients and stakeholders via calls and meetings.</li>\n<li>Translate business needs into clear, concise, and detailed functional and non\u2011functional requirements.</li>\n<li>Create use case diagrams, flowcharts, and wireframes where applicable.</li>\n<li>Act as the liaison between the client and the technical team, ensuring clarity and consistency.</li>\n<li>Participate in daily stand\u2011ups, sprint planning, and project status meetings.</li>\n<li>Assist in backlog grooming and creation of user stories in Agile environments.</li>\n<li>Ensure timely and accurate communication with internal teams and external stakeholders.</li>\n<li>Manage requirement changes using structured change control processes.</li>\n<li>Contribute to product vision, roadmap discussions, and process improvements.</li>\n</ul>",
         "tags": [
             "4+ Years",
             "Agile",
-            "Requirement Gathering",
+            "Requirements Gathering",
             "Stakeholder Management"
         ],
-        "summary": "Senior Business Analyst with 4+ years experience leading requirement gathering and stakeholder communication in Agile software projects. Drives clear specifications and project success."
-    },
-    {
-        "job_title": "Full Stack Dev Lead",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34950",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Introduction</h2>\n<p>We are hiring a <strong>Full Stack Dev Lead</strong> to lead a team of full\u2011stack developers and set the technical standard for how we build, review, document, and support software. You will be hands\u2011on, and you will enjoy teaching and mentoring as much as building.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Lead and mentor a team of full\u2011stack developers: plan work, set technical direction, and unblock the team day\u2011to\u2011day.</li>\n<li>Own the front end: design and review <strong>React</strong> components, routing, state management, and server\u2011side rendering in <strong>Next.js</strong> with <strong>TypeScript</strong>.</li>\n<li>Own the back end: design and review <strong>Python</strong> (<strong>Flask</strong>) REST APIs, database schemas and migrations, and scheduled or background processing.</li>\n<li>Build and run applications on <strong>Microsoft Azure</strong>, with secure sign\u2011in through <strong>Entra ID</strong>, containers, and CI/CD pipelines.</li>\n<li>Set standards for code review, security, maintainability, and automated testing\u2014from unit tests to end\u2011to\u2011end.</li>\n<li>Conduct walk\u2011throughs and hands\u2011on sessions to build team knowledge, then verify understanding by having engineers explain concepts back.</li>\n<li>Produce clear design documentation: screens, APIs, data models, background jobs, and integrations.</li>\n<li>Serve as the senior escalation point for production issues; lead root\u2011cause analysis, fixes, and upgrades of out\u2011of\u2011date components.</li>\n<li>Collaborate with architects, quality engineers, business analysts, and product owners to keep delivery on track.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "React",
-            "Python",
-            "Azure"
-        ],
-        "summary": "Lead and mentor a full\u2011stack team, overseeing React/Next.js front\u2011end and Python/Flask back\u2011end development on Azure. Drive standards, documentation, and production support."
-    },
-    {
-        "job_title": "Director\u2013 Data & AI Business Growth",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34949",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Introduction</h2>\n<p>We are looking for a Data &amp; AI business leader with an entrepreneurial mindset to build and scale Reflections' Data &amp; AI business into a differentiated and profitable growth engine. The individual will own the business growth strategy, revenue and bookings targets, go\u2011to\u2011market execution, new customer acquisition, strategic account expansion and technology partnerships.</p>\n<p>The role requires a proven ability to identify market opportunities, develop compelling service propositions, establish executive\u2011level customer relationships, originate strategic opportunities and convert them into profitable business. The successful candidate will combine strong commercial and business leadership with deep technical acumen across enterprise data platforms, classical AI and data science, and modern generative and agentic AI. This is primarily a business growth leadership role, ideally suited to a former architect, technologist or consulting leader who has evolved into owning revenue and growth, rather than a hands\u2011on delivery management position.</p>\n<h2>Responsibilities</h2>\n<h3>Business Strategy and Revenue Growth</h3>\n<ul>\n<li>Define and execute the growth strategy for Reflections' Data &amp; AI business with clear revenue, bookings and profitability objectives.</li>\n<li>Identify priority industries, customer segments, target accounts and market opportunities across data modernisation, predictive AI, GenAI and agentic AI where Reflections has a credible right to win.</li>\n<li>Own the business pipeline, revenue forecast, bookings performance and overall commercial outcomes.</li>\n<li>Build a balanced portfolio of opportunities across data platforms, data science, generative AI and agentic solutions, prioritising measurable customer value and repeatable revenue.</li>\n<li>Build a predictable growth engine balancing existing\u2011account expansion with new customer acquisition.</li>\n</ul>\n<h3>New Customer Acquisition and Account Expansion</h3>\n<ul>\n<li>Personally drive new customer acquisition through executive relationships, industry networks, referrals, strategic prospecting and partnerships.</li>\n<li>Build relationships with CIOs, CTOs, CDOs, CAIOs and senior business decision\u2011makers.</li>\n<li>Lead strategic pursuits and complex consultative sales cycles from opportunity identification through negotiation and closure.</li>\n<li>Develop account expansion strategies in collaboration with sales and account management teams.</li>\n<li>Identify opportunities to deepen Reflections' presence within strategic customers.</li>\n</ul>\n<h3>Go\u2011to\u2011Market and Service Proposition Development</h3>\n<ul>\n<li>Develop and execute a focused go\u2011to\u2011market strategy for the Data &amp; AI business.</li>\n<li>Create differentiated service propositions aligned with customer needs, market demand and Reflections' capabilities.</li>\n<li>Identify opportunities for industry\u2011led Data &amp; AI offerings across BFSI, Retail, Manufacturing and Engineering.</li>\n<li>Develop technology\u2011led propositions around data engineering, cloud data modernisation, analytics, governance, data science, predictive modelling, machine learning, GenAI, enterprise knowledge AI and agentic automation.</li>\n<li>Package AI\u2011led offerings spanning statistical modelling, regression, classification, forecasting, optimisation, recommendation systems and MLOps/model lifecycle services.</li>\n<li>Shape customer propositions for modern AI applications, retrieval\u2011augmented generation, enterprise search, copilots, AI agents, multi\u2011agent workflows and LLMOps/agent observability, with responsible AI, security and governance embedded.</li>\n<li>Lead market\u2011facing initiatives such as customer workshops, executive briefings, industry events and targeted campaigns.</li>\n</ul>\n<h3>Technology Alliances and Ecosystem Development</h3>\n<ul>\n<li>Build strategic relationships with technology partners such as Microsoft, Snowflake, Databricks, AWS, Google Cloud, Anthropic, OpenAI and other relevant data and AI ecosystem providers.</li>\n<li>Develop joint go\u2011to\u2011market plans, co\u2011selling initiatives and partner\u2011led opportunities.</li>\n<li>Leverage partner programmes, investments and capabilities to generate qualified pipeline and business.</li>\n<li>Develop co\u2011innovation and co\u2011sell motions with AI model providers, AI engineering platforms and specialist ecosystem partners.</li>\n</ul>\n<h3>Commercial, Pre\u2011Sales and Organisation Leadership</h3>\n<ul>\n<li>Own commercial performance, including revenue, bookings, gross margins, pricing and profitability.</li>\n<li>Lead strategic pre\u2011sales engagements, proposals, AI use\u2011case discovery, solution positioning and commercial negotiations, working with data scientists, AI architects, solution architects and delivery teams.</li>\n<li>Ensure customer commitments are commercially viable and aligned with delivery capabilities.</li>\n<li>Translate AI opportunities into credible value cases, feasibility assessments, build\u2011versus\u2011buy decisions, delivery models and outcome\u2011led commercial proposals.</li>\n<li>Build the Data &amp; AI capabilities, leadership depth, specialist talent and reusable accelerators required to support the business growth strategy. Foster a culture of customer focus, commercial ownership, collaboration and accountability.</li>\n</ul>",
-        "tags": [
-            "10+ Years",
-            "Data Platforms",
-            "Generative AI",
-            "Cloud"
-        ],
-        "summary": "Lead Reflections' Data & AI business, driving growth, strategy, and partnerships across data platforms and generative AI. Own revenue, go\u2011to\u2011market and ecosystem development."
-    },
-    {
-        "job_title": "SAP S/4HANA \u2013 EWM Functional Lead",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34948",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Brief Description</h2>\n<h2>Introduction</h2>\n<p>We are looking for <strong>8+ years</strong> experienced candidates for this role.</p>",
-        "tags": [
-            "8+ Years",
-            "N/A",
-            "N/A",
-            "N/A"
-        ],
-        "summary": "Seeking candidates with over 8 years of experience. Role details to be discussed with qualified applicants."
-    },
-    {
-        "job_title": "SAP S/4HANA \u2013 ABAP Developer",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34947",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Introduction</h2>\n<p>We are looking for <strong>5+ years</strong> experienced candidates for this role.</p>\n<ul>\n<li><strong>Experience Required:</strong> 5+ years in a relevant field</li>\n<li><strong>Role Overview:</strong> Seeking qualified professionals to join our team</li>\n<li><strong>Contact:</strong> (if provided, include here)</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Leadership",
-            "Collaboration",
-            "Adaptability"
-        ],
-        "summary": "Seeking candidates with 5+ years of experience to fill a key role. Ideal applicants demonstrate strong leadership, teamwork, and adaptability."
-    },
-    {
-        "job_title": "SAP S/4HANA \u2013 SD and MM Analyst",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34946",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Introduction</h2>\n<p>We are looking for <strong>5+ years</strong> experienced candidates for this role.</p>",
-        "tags": [
-            "5+ Years",
-            "N/A",
-            "N/A",
-            "N/A"
-        ],
-        "summary": "Seeking candidates with over five years of experience. Role details to be discussed."
-    },
-    {
-        "job_title": "Company Secretary ( 2 - 5 Years)",
-        "company": "Genrobotic Innovations (P) Ltd",
-        "url": "https://technopark.in/job-details/34945",
-        "location": "Technopark",
-        "closing_date": "31 Dec 2026",
-        "job_description": "<h2>Company Secretary</h2>\n<p>The Company Secretary will oversee statutory, regulatory and secretarial compliances of the Company and support the Board and management on corporate governance, company law matters and corporate transactions.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Ensure compliance with the Companies Act, 2013, rules and applicable MCA/ROC requirements; maintain the statutory compliance calendar.</li>\n<li>Organise Board, committee and general meetings; prepare notices, agendas, explanatory statements, resolutions and minutes.</li>\n<li>Prepare and file statutory forms and returns with the ROC/MCA; maintain statutory registers, minutes books and other records.</li>\n<li>Support share capital actions, allotments, transfers, corporate restructuring and investment/fundraising transactions, including related filings and records.</li>\n<li>Coordinate with directors, shareholders, auditors, legal counsel and internal teams; support due diligence, annual filings and secretarial audits.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Corporate Governance",
-            "Statutory Compliance",
-            "Company Law"
-        ],
-        "summary": "Senior role ensuring statutory compliance and corporate governance, handling board meetings, filings, and supporting capital and restructuring transactions."
-    },
-    {
-        "job_title": "Data Engineering Lead",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34944",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Introduction</h2>\n<ul>\n<li>Minimum <strong>10+ years</strong> of experience in data engineering, focusing on development and scaling of data warehouse and data lake platforms.</li>\n<li>Must act as a technical leader and be able to contribute to new proposals when required.</li>\n<li>Working hours: <strong>12\u202fPM \u2013 9\u202fPM IST</strong> with mandatory overlap with EST for customer meetings.</li>\n</ul>\n<h2>Job Description</h2>\n<ul>\n<li><strong>Experience:</strong> 10 to 16 years in data engineering, building and scaling data warehouse and data lake platforms.</li>\n<li><strong>Core Skills:</strong></li>\n<li>Strong hands\u2011on experience with <strong>Snowflake</strong>.</li>\n<li>Good understanding of <strong>SAP BW/ECC</strong> data landscapes, including extraction, transformation, and loading.</li>\n<li>Familiarity with <strong>SAP ABAP</strong> objects, reports, interfaces, and extraction logic.</li>\n<li>This is a <strong>hands\u2011on Data Engineering Lead</strong> role responsible for:</li>\n<li>Building and leading data pipelines.</li>\n<li>Guiding a team of 6\u20118 data engineers.</li>\n<li>Taking technical ownership of data solutions.</li>\n<li>Designing data solution architecture and supporting new proposals.</li>\n</ul>\n<h3>Responsibilities</h3>\n<ul>\n<li>Lead hands\u2011on delivery of data pipelines using <strong>Fivetran</strong>, ETL/ELT processes, and data models on Snowflake, emphasizing scalability, performance, and reliability.</li>\n<li>Design and document the data solution architecture.</li>\n<li>Extract and transform data from SAP BW/ECC, working with standard SAP objects and BW transformations.</li>\n<li>Mentor and guide a team of 6\u20118 data engineers; foster skill growth through knowledge sharing and code reviews.</li>\n<li>Collaborate with stakeholders to translate business needs into technical specifications and data models.</li>\n<li>Own technical governance, including standards, data governance, DataOps practices, and quality checks.</li>\n<li>Perform performance tuning and optimization of Snowflake databases and queries.</li>\n<li>Track technology announcements in Snowflake, cloud data, governance, and DataOps.</li>\n<li>Identify opportunities to extend data and analytics solutions, discussing options with technical teams.</li>\n<li>Support practice activities and new proposals, including reusable accelerators and customer use cases.</li>\n</ul>",
-        "tags": [
-            "10-16 Years",
-            "Snowflake",
-            "SAP BW/ECC",
-            "Fivetran"
-        ],
-        "summary": "Data Engineering Lead role requiring 10\u201116 years experience, focusing on Snowflake, SAP BW/ECC, and Fivetran pipelines. Leads a team, designs architecture, and supports proposals."
-    },
-    {
-        "job_title": "Structural Engineer/QC Checker",
-        "company": "Grid Engineering Services",
-        "url": "https://technopark.in/job-details/34943",
-        "location": "Technopark",
-        "closing_date": "18 Jan 2027",
-        "job_description": "<h2>Position Overview</h2>\n<ul>\n<li>Title: Structural Engineer/Checker (Rebar Detailing Lead)</li>\n</ul>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Lead and oversee the rebar detailing team.</li>\n<li>Ensure accurate, efficient, and timely production of rebar shop drawings and schedules.</li>\n<li>Perform detailed checking of drawings to guarantee compliance with industry standards and project requirements.</li>\n<li>Optimize workflows and manage team performance.</li>\n<li>Deliver high\u2011quality drawing packages.</li>\n</ul>\n<h2>Required Qualifications &amp; Skills</h2>\n<ul>\n<li>Deep understanding of rebar detailing practices and industry standards.</li>\n<li>Strong ability to review and check drawings.</li>\n<li>Proven team management and leadership capabilities.</li>\n<li>Excellent attention to detail and commitment to quality.</li>\n</ul>",
-        "tags": [
-            "0+ Years",
-            "Rebar Detailing",
-            "Shop Drawings",
-            "Team Leadership"
-        ],
-        "summary": "Lead the rebar detailing team to produce accurate shop drawings and schedules. Ensure quality, efficiency, and compliance with industry standards."
-    },
-    {
-        "job_title": "Technical Manager",
-        "company": "Grid Engineering Services",
-        "url": "https://technopark.in/job-details/34942",
-        "location": "Technopark",
-        "closing_date": "18 Jan 2027",
-        "job_description": "<h2>Key Responsibilities</h2>\n<ul>\n<li>Lead the team towards project planning, execution and delivery.</li>\n<li>Evaluate technical and commercial feasibility during project bidding.</li>\n<li>Ensure projects are completed on time, within budget, and with high quality.</li>\n<li>Monitor resource utilization and operational performance.</li>\n<li>Manage and mentor engineering teams, ensuring productivity and employee development.</li>\n<li>Review and approve technical deliverables, quality procedures, and project documentation.</li>\n<li>Attend client meetings as a representative of top management.</li>\n<li>Drive process improvements, automation initiatives, and technical innovation.</li>\n<li>Ensure compliance with company policies, industry standards, and client requirements.</li>\n<li>Track project KPIs and provide performance updates.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Project Management",
-            "Team Leadership",
-            "Process Improvement"
-        ],
-        "summary": "Lead engineering teams to plan, execute, and deliver projects on time and within budget. Drive process improvements, automation, and client engagement."
-    },
-    {
-        "job_title": "Support Engineer \u2013 SQL",
-        "company": "Acrocede Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34941",
-        "location": "Technopark",
-        "closing_date": "09 Jan 2027",
-        "job_description": "<h2>Position: Support Engineer \u2013 SQL</h2>\n<p><strong>Work Mode:</strong> Hybrid (2\u20133 days per week in office), Bangalore<br />\n<strong>Company:</strong> Acrocede Technologies Pvt. Ltd.</p>\n<h3>About the Opportunity</h3>\n<ul>\n<li>Support Engineer with strong SQL expertise for a reputed client in Bangalore.</li>\n<li>Ideal candidate: excellent SQL skills, good understanding of data models, experience in application/production support, log analysis, and command\u2011line tools.</li>\n</ul>\n<h3>Mandatory Domain Experience</h3>\n<ul>\n<li>FinTech / Payments</li>\n</ul>",
-        "tags": [
-            "0+ Years",
-            "SQL",
-            "FinTech",
-            "Application Support"
-        ],
-        "summary": "Support Engineer role focused on SQL, data modeling, and production support in the FinTech/payments domain. Hybrid work in Bangalore."
-    },
-    {
-        "job_title": "AI Video Content Creator & Motion Graphics Editor",
-        "company": "Acharya Panchakarma & Traditional Kerala Ayurveda (P) Ltd",
-        "url": "https://technopark.in/job-details/34940",
-        "location": "Technopark",
-        "closing_date": "10 Jan 2027",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for a highly creative <strong>AI Video Content Creator and Motion Graphics Editor</strong> who can produce engaging, innovative, and professional digital video content using modern AI technologies. The candidate will be responsible for creating promotional videos, marketing advertisements, social media content, animations, motion graphics, and corporate videos. The ideal candidate must combine strong video editing abilities with AI\u2011powered content creation skills.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Create engaging promotional videos and marketing advertisements.</li>\n<li>Produce Instagram Reels, YouTube videos, short\u2011form videos, and digital campaigns.</li>\n<li>Create AI\u2011generated video advertisements and creative brand content.</li>\n<li>Develop animated videos, motion graphics, titles, and visual effects.</li>\n<li>Create professional explainer videos, product presentations, and corporate videos.</li>\n<li>Use AI tools to generate scripts, storyboards, images, animations, and video scenes.</li>\n<li>Develop attractive video content using AI avatars and AI voiceovers.</li>\n<li>Edit videos for different social media platforms and screen formats.</li>\n<li>Perform sound editing, colour correction, transitions, and final video enhancement.</li>\n<li>Create multiple creative versions of advertisements for marketing campaigns.</li>\n<li>Follow current social media video trends and AI content creation developments.</li>\n</ul>\n<h2>Required AI Tools and Software</h2>\n<p><strong>AI Video Creation</strong>\n- HeyGen\n- Kling AI\n- Google Gemini video tools\n- Adobe Firefly\n- Other AI video\u2011generation tools</p>\n<p><strong>Video Editing and Animation</strong>\n- Adobe Premiere Pro\n- Adobe After Effects\n- DaVinci Resolve\n- CapCut</p>\n<p><strong>Creative AI Tools</strong>\n- Canva AI\n- Midjourney\n- AI image and animation tools\n- AI voiceover and text\u2011to\u2011speech platforms\n- AI avatar and lip\u2011sync tools</p>",
-        "tags": [
-            "2+ Years",
-            "HeyGen",
-            "Adobe Premiere Pro",
-            "Motion Graphics"
-        ],
-        "summary": "Create AI-driven video content and motion graphics for marketing and corporate needs. Produce reels, ads, explainer videos using tools like HeyGen and Adobe Suite."
-    },
-    {
-        "job_title": "UI/UX Designer (with HTML & CSS Skills)",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34939",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>UI/UX Designer (1+ Years Experience)</h2>\n<p>We are looking for a <strong>creative and detail\u2011oriented UI/UX Designer</strong> with at least <strong>1+ years</strong> of hands\u2011on experience to join our team. The ideal candidate should have a strong understanding of user\u2011centered design principles and practical knowledge of <strong>HTML</strong> and <strong>CSS</strong>.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Design visually appealing and user\u2011friendly UI/UX for web and mobile applications.</li>\n<li>Translate user requirements and business needs into wireframes, mockups, and prototypes.</li>\n<li>Create responsive designs and ensure consistency across platforms.</li>\n<li>Collaborate with developers to implement designs using HTML and CSS.</li>\n<li>Convert UI designs into responsive web pages using <strong>HTML</strong>, <strong>CSS</strong>, and <strong>Bootstrap</strong>.</li>\n<li>Conduct basic user research and usability testing to improve user experience.</li>\n<li>Design marketing creatives such as banners, brochures, posters, and digital assets.</li>\n<li>Maintain and update design systems, style guides, and UI components.</li>\n<li>Stay updated with the latest UI/UX trends, tools, and best practices.</li>\n</ul>",
-        "tags": [
-            "1+ Years",
-            "UI/UX Design",
-            "HTML/CSS",
-            "Bootstrap"
-        ],
-        "summary": "Creative UI/UX Designer needed to craft intuitive web and mobile interfaces, leveraging HTML, CSS, and Bootstrap. Must have 1+ year hands\u2011on experience."
-    },
-    {
-        "job_title": "Business Development Executive (IT Sales)",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34938",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Key Responsibilities</h2>\n<ul>\n<li>Identify potential clients and generate new leads through calls, emails, LinkedIn, and networking.</li>\n<li>Understand client requirements and present suitable IT services/solutions.</li>\n<li>Build and maintain strong, long\u2011term client relationships.</li>\n<li>Assist in preparing business proposals, presentations, and sales pitches.</li>\n<li>Collaborate with the technical and pre\u2011sales team to align solutions with client needs.</li>\n<li>Meet business development targets and contribute to organizational growth.</li>\n</ul>",
-        "tags": [
-            "0-2 Years",
-            "Lead Generation",
-            "Client Relationship Management",
-            "Business Development"
-        ],
-        "summary": "Drive new client acquisition and nurture relationships to meet business development targets. Collaborate with technical teams to deliver tailored IT solutions."
-    },
-    {
-        "job_title": "WE ARE HIRING \u2013 GRAPHIC DESIGNER",
-        "company": "Ignosi Enterprises",
-        "url": "https://technopark.in/job-details/34937",
-        "location": "Technopark",
-        "closing_date": "03 Jan 2027",
-        "job_description": "<h2>Position: Graphic Designer</h2>\n<p><strong>Company:</strong> IGNOSI Enterprises LLP\n<strong>Location:</strong> Technopark, Thiruvananthapuram\n<strong>Job Type:</strong> Full-Time\n<strong>Salary:</strong> \u20b915,000 \u2013 \u20b918,000 per month</p>\n<h3>Overview</h3>\n<p>We are seeking a talented, creative, and energetic Graphic Designer with strong practical experience in designing professional, corporate\u2011standard marketing materials. The ideal candidate brings original design ideas, excellent visual sense, and the ability to transform concepts into attractive, modern, and impactful designs.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Design professional flyers, brochures, posters, catalogues, and corporate marketing materials.</li>\n<li>Develop attractive and energetic design themes for promotional campaigns.</li>\n<li>Create high\u2011quality social media creatives, banners, and advertisements.</li>\n<li>Design corporate presentations, business cards, standees, and branding materials.</li>\n<li>Prepare high\u2011resolution, print\u2011ready artwork with proper colour combinations, layouts, and dimensions.</li>\n<li>Develop original creative concepts rather than relying solely on ready\u2011made templates.</li>\n<li>Maintain professional design standards and consistent brand identity.</li>\n<li>Coordinate with the marketing and sales teams to understand design requirements.</li>\n</ul>",
-        "tags": [
-            "0-1 Years",
-            "Adobe Photoshop",
-            "Adobe Illustrator",
-            "Brand Identity"
-        ],
-        "summary": "Creative Graphic Designer needed to produce corporate marketing materials and digital assets. Full-time role in Technopark, Thiruvananthapuram with \u20b915k\u2011\u20b918k salary."
-    },
-    {
-        "job_title": "Solution Architect",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34936",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Role Overview</h2>\n<p>We are looking for a <strong>Solution Architect</strong> to support the design and delivery of scalable, secure, and high\u2011performing technology solutions for our clients. This role blends hands\u2011on technical expertise with strong architectural thinking. You will work closely with senior architects, delivery teams, and stakeholders to understand business needs, create robust solution designs, and ensure successful implementation across multiple projects.</p>\n<h2>Architecture &amp; Design</h2>\n<ul>\n<li>Assist in creating solution architectures, high\u2011level designs, and technical diagrams.</li>\n<li>Contribute to the development and evolution of technical strategies for assigned services or projects.</li>\n<li>Evaluate new technologies, tools, and frameworks for potential use in client solutions.</li>\n<li>Support and contribute to proof\u2011of\u2011concepts, prototypes, and feasibility assessments.</li>\n<li>Work alongside the presales team to support new solution creation, write technical proposals, and ideate strategies.</li>\n</ul>\n<h2>Collaboration &amp; Delivery</h2>\n<ul>\n<li>Work closely with development teams to ensure adherence to architectural standards and design principles.</li>\n<li>Participate in code reviews, technical design sessions, and agile ceremonies.</li>\n<li>Collaborate with multidisciplinary teams (policy, product, engineering, QA) to ensure user\u2011centric designs.</li>\n<li>Assist in defining how we build and operate open\u2011source, cloud\u2011first solutions at scale.</li>\n</ul>\n<h2>Governance &amp; Stakeholder Engagement</h2>\n<ul>\n<li>Engage with both technical and non\u2011technical stakeholders to clarify requirements and support technology decisions.</li>\n<li>Communicate architectural vision and solution rationale clearly across teams.</li>\n<li>Identify deeper underlying problems and contribute to broader digital transformation initiatives.</li>\n<li>Support profession\u2011based activities such as defining architecture standards, guidelines, and best practices.</li>\n<li>Contribute actively to communities of practice to strengthen awareness, inclusivity, and technical excellence.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Solution Architecture",
-            "Cloud",
-            "Technical Design"
-        ],
-        "summary": "Solution Architect role driving scalable, secure designs and collaborating across teams to deliver cloud\u2011first solutions and guide digital transformation."
-    },
-    {
-        "job_title": "SAP ECC FI Functional Analyst",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34935",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for an <strong>SAP ECC FI Functional Analyst</strong> with experience in Financial Accounting, configuration, and production support.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Support General Ledger, Accounts Payable, Accounts Receivable, and Asset Accounting.</li>\n<li>Configure and maintain SAP ECC FI functionalities.</li>\n<li>Troubleshoot financial posting and reconciliation issues.</li>\n<li>Support month\u2011end and year\u2011end closing activities.</li>\n<li>Coordinate with MM, SD, and other teams for integration, testing, and deployments.</li>\n</ul>",
-        "tags": [
-            "0+ Years",
-            "SAP ECC FI",
-            "Financial Accounting",
-            "Month-End Closing"
-        ],
-        "summary": "Seeking an SAP ECC FI Functional Analyst to configure, support, and troubleshoot financial accounting processes. Must handle month-end closings and cross\u2011module integration."
-    },
-    {
-        "job_title": "SAP ECC SD Functional Analyst",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34934",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>SAP ECC SD Functional Analyst</h2>\n<p>We are looking for an <strong>SAP ECC SD Functional Analyst</strong> with experience in Sales and Distribution processes, configuration, and production support.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Support SAP SD processes, including sales orders, pricing, delivery, billing, and returns.</li>\n<li>Configure and maintain SAP ECC SD modules.</li>\n<li>Troubleshoot issues, perform root cause analysis, and support enhancements.</li>\n<li>Collaborate with MM, FI, and other teams for cross\u2011functional integration.</li>\n<li>Prepare functional specifications and support testing and deployments.</li>\n</ul>",
-        "tags": [
-            "0+ Years",
-            "SAP ECC SD",
-            "Sales & Distribution",
-            "MM Integration"
-        ],
-        "summary": "Seeking an SAP ECC SD Functional Analyst to manage SD processes, configuration, and support. Must collaborate across MM and FI teams."
-    },
-    {
-        "job_title": "Technical Project Manager",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34933",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for a <strong>Technical Project Manager</strong> to take end\u2011to\u2011end ownership of project delivery, especially under fixed\u2011bid and time\u2011bound engagements. The ideal candidate must have strong technical acumen, proven experience managing complex software projects, and excellent stakeholder engagement skills.</p>\n<h2>Responsibilities</h2>\n<h3>Project Delivery &amp; Execution</h3>\n<ul>\n<li>Lead end\u2011to\u2011end execution of fixed\u2011bid and time &amp; material projects.</li>\n<li>Own delivery from initiation to closure, ensuring scope, timelines, budget, and quality goals are met.</li>\n<li>Manage day\u2011to\u2011day activities: planning, tracking, risk management, and reporting.</li>\n</ul>\n<h3>Stakeholder Management</h3>\n<ul>\n<li>Serve as single point of contact for all customer interactions and escalations.</li>\n<li>Build and maintain strong relationships with business, IT, and product stakeholders.</li>\n<li>Facilitate requirement workshops, reviews, and regular cadence meetings with clients.</li>\n</ul>\n<h3>Team Management</h3>\n<ul>\n<li>Lead cross\u2011functional teams (onsite/offshore) including developers, testers, business analysts, and support staff.</li>\n<li>Drive resource planning, effort estimation, and allocation.</li>\n<li>Ensure high team performance through mentoring, motivation, and timely feedback.</li>\n</ul>\n<h3>Governance &amp; Reporting</h3>\n<ul>\n<li>Establish and manage project governance (status reporting, issue logs, risk registers).</li>\n<li>Conduct project health assessments and implement corrective actions.</li>\n<li>Present dashboards and reports to internal leadership and client stakeholders.</li>\n</ul>\n<h3>Technical Understanding</h3>\n<ul>\n<li>Understand solution architecture, technical dependencies, and constraints.</li>\n<li>Facilitate technical discussions and decision\u2011making with architects and development leads.</li>\n<li>Provide value\u2011added input during design and implementation phases.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Project Management",
-            "Stakeholder Management",
-            "Technical Architecture"
-        ],
-        "summary": "Technical Project Manager leads end\u2011to\u2011end delivery of fixed\u2011bid and time\u2011bound software projects, handling stakeholder engagement and technical coordination. Ensures scope, schedule, budget, and quality."
-    },
-    {
-        "job_title": "Lead/Senior Performance Engineer",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34932",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Lead Performance Engineer</h2>\n<p><strong>Experience Required:</strong> 8+ years in IT, with significant focus on Performance Engineering / Application Performance Management.</p>\n<p><strong>Key Responsibilities:</strong>\n- Lead end\u2011to\u2011end application performance engineering and troubleshooting activities.\n- Analyze application and server performance issues across development, test, and production environments.\n- Perform detailed Linux system\u2011level performance analysis (CPU, memory, disk I/O, network, processes, resource utilization).\n- Analyze JVM heap dumps to identify memory leaks, excessive object creation, and memory\u2011related bottlenecks.\n- Analyze thread dumps to detect deadlocks, thread contention, blocked/waiting threads, thread\u2011pool issues, and CPU\u2011consuming threads.\n- Conduct Garbage Collection (GC) analysis, including logs, pause times, heap utilization, allocation patterns, and JVM tuning opportunities.\n- Perform database performance analysis (slow queries, execution plans, connection pools, locks, waits, indexing, resource utilization).\n- Generate and analyze flame graphs to pinpoint CPU hotspots and application\u2011level bottlenecks.\n- Use application and server\u2011side monitoring/observability tools to correlate performance degradation across application, infrastructure, and database metrics.\n- Conduct root\u2011cause analysis of performance incidents and provide actionable recommendations.\n- Collaborate with development, DevOps, infrastructure, and database teams to address inefficient code paths, resource utilization issues, memory problems, and concurrency bottlenecks.\n- Define performance baselines and monitor against agreed SLAs/SLOs.\n- Lead performance optimization initiatives and validate improvements through benchmarking and load testing.\n- Prepare technical performance reports, bottleneck analyses, and optimization recommendations.\n- Mentor junior performance engineers and provide technical leadership.</p>\n<p><strong>Required Skills &amp; Qualifications:</strong>\n- 8+ years overall IT experience, with strong background in Performance Engineering.\n- Proven experience troubleshooting complex performance issues in enterprise applications.\n- Deep understanding of JVM internals, memory management, threading, GC, CPU and I/O behavior.\n- Strong Linux troubleshooting skills.\n- Ability to independently perform performance analysis and identify root causes.\n- Experience collaborating with development, DevOps, infrastructure, and database teams.</p>\n<p><strong>Preferred Tools &amp; Techniques:</strong>\n- Heap dumps, thread dumps, GC analysis, flame graphs.\n- Linux performance tools (e.g., perf, top, iostat, vmstat).\n- Monitoring/observability platforms (e.g., Prometheus, Grafana, New Relic, AppDynamics).\n- Database profiling tools.</p>",
-        "tags": [
-            "8+ Years",
-            "JVM",
-            "Linux",
-            "Performance Engineering"
-        ],
-        "summary": "Lead Performance Engineer responsible for end\u2011to\u2011end performance analysis, troubleshooting, and optimization of enterprise applications. Guides teams, mentors staff, and drives performance improvements."
-    },
-    {
-        "job_title": "Enterprise Architect",
-        "company": "Reflections Info Systems (P) Ltd",
-        "url": "https://technopark.in/job-details/34931",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p><strong>Enterprise Architect \u2013 BFSI Domain</strong>\nWe are looking for candidates with <strong>10+ years</strong> of experience. The Enterprise Architect will design, develop, and manage the organization\u2019s technology infrastructure, align IT strategies with business goals, ensure effective system integration, and create a robust, scalable IT landscape for future needs.</p>\n<h2>Responsibilities</h2>\n<h3>Strategic Planning</h3>\n<ul>\n<li>Collaborate with senior management to understand business objectives and formulate a comprehensive IT strategy.</li>\n<li>Define and articulate the enterprise architecture vision, roadmap, and standards to guide technology decisions.</li>\n<li>Assess the current IT landscape, identifying gaps, risks, and opportunities for improvement.</li>\n<li>Conduct feasibility studies and evaluate the risks and benefits of new technology initiatives.</li>\n</ul>\n<h3>Architecture Design</h3>\n<ul>\n<li>Design and document enterprise architecture blueprints, encompassing application, data, infrastructure, and security components.</li>\n<li>Develop and oversee solution architectures for new projects to ensure alignment with enterprise architecture.</li>\n<li>Define technology standards, guidelines, and best practices for system development and integration.</li>\n<li>Ensure the adoption of architectural principles across all IT projects.</li>\n</ul>\n<h3>Technical Leadership</h3>\n<ul>\n<li>Provide technical expertise and guidance to project teams on architecture design, patterns, and technology choices.</li>\n<li>Lead architecture review boards to ensure solutions meet quality, scalability, and compliance standards.</li>\n<li>Stay updated on emerging technologies and industry trends to identify opportunities for innovation.</li>\n<li>Evaluate and recommend new technologies to enhance system capabilities and organizational efficiency.</li>\n</ul>\n<h3>Communication and Collaboration</h3>\n<ul>\n<li>Act as a bridge between business stakeholders, IT teams, and vendors to ensure alignment on technology strategies.</li>\n<li>Present complex technical concepts to non\u2011technical audiences, advocating for architectural decisions.</li>\n<li>Collaborate with architects across data, security, and cloud disciplines to create holistic solutions.</li>\n<li>Advise senior management on the business impact of technology decisions.</li>\n</ul>\n<h3>Governance and Compliance</h3>\n<ul>\n<li>Ensure the enterprise architecture complies with industry regulations, security standards, and compliance requirements.</li>\n<li>Monitor the implementation of architectural standards and enforce governance policies.</li>\n<li>Conduct regular architecture reviews to identify risks and recommend mitigation strategies.</li>\n</ul>",
-        "tags": [
-            "10+ Years",
-            "Enterprise Architecture",
-            "BFSI",
-            "Cloud"
-        ],
-        "summary": "Enterprise Architect role leading IT strategy and architecture for BFSI domain, ensuring alignment, scalability, and compliance. Requires 10+ years experience."
-    },
-    {
-        "job_title": "Creative Designer Trainee",
-        "company": "Medowa Global (P) Ltd",
-        "url": "https://technopark.in/job-details/34930",
-        "location": "Technopark",
-        "closing_date": "18 Jan 2027",
-        "job_description": "<h2>Creative Designer Trainee</h2>\n<p>We are looking for a <strong>creative and enthusiastic</strong> individual who can transform marketing briefs and ideas into eye\u2011catching, engaging, scroll\u2011stopping visual content. The ideal candidate has a strong creative mindset and an interest in <strong>branding, graphic design, motion graphics, and video editing</strong>. You will work on creating engaging visual content for digital marketing campaigns, social media, advertisements, and print materials.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Create creative and engaging graphics for social media, digital campaigns, and marketing promotions.</li>\n<li>Design branding materials, advertisements, brochures, banners, and other print and digital creatives.</li>\n<li>Develop motion graphics, animations, and short\u2011form video content.</li>\n<li>Edit promotional videos, reels, and marketing videos.</li>\n<li>Convert marketing briefs into visually appealing designs that align with brand guidelines.</li>\n<li>Explore and implement the latest AI tools to improve creative workflows and productivity.</li>\n<li>Collaborate with the marketing team to develop fresh creative concepts.</li>\n</ul>",
-        "tags": [
-            "0-1 Years",
-            "Graphic Design",
-            "Motion Graphics",
-            "Video Editing"
-        ],
-        "summary": "Creative Designer Trainee will craft visual content for digital and print marketing, including graphics, motion, and video. Collaborates with marketing to execute brand\u2011aligned designs."
-    },
-    {
-        "job_title": "Business Development Executive",
-        "company": "Onbyz",
-        "url": "https://technopark.in/job-details/34929",
-        "location": "Technopark",
-        "closing_date": "31 Dec 2026",
-        "job_description": "<h2>Business Development Executive</h2>\n<p><strong>Experience:</strong> 1 - 2 years</p>\n<p><strong>Job Type:</strong> Full-time</p>\n<p><strong>Location:</strong> Technopark, Trivandrum (Travel Required)</p>\n<h3>Role Overview</h3>\n<p>We are looking for a confident, articulate, and business\u2011minded Business Development Executive to represent our company and drive new business opportunities in software development, web solutions, and digital transformation services. As the first point of contact for prospective clients, you will be the face of the organisation. Beyond achieving sales targets, you will be expected to represent the company with professionalism, confidence, and credibility in every client interaction. The ideal candidate should possess excellent interpersonal skills, a polished and professional appearance, outstanding communication abilities, and the confidence to conduct business presentations, understand client challenges, and position our solutions effectively. The candidate must be willing to travel for client meetings, networking events, presentations, and business development activities whenever required.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Bachelor\u2019s degree in Business Administration, Marketing, Information Technology, or a related discipline.</li>\n<li>1\u20132 years of proven experience in Software Sales, Web Development Sales, IT Services Sales, SaaS, or Digital Solutions.</li>\n<li>Excellent verbal and written communication skills in English and strong command of the local/native language.</li>\n<li>Exceptional presentation, negotiation, and relationship\u2011building skills.</li>\n<li>Ability to confidently conduct business presentations and communicate complex technical solutions in a simple and compelling manner.</li>\n<li>Maintain regular communication with prospective clients throughout the sales cycle and ensure timely follow\u2011ups.</li>\n<li>Professional, well\u2011groomed, and presentable personality with strong business etiquette.</li>\n<li>Strong listening skills with the ability to understand client requirements and recommend appropriate solutions.</li>\n<li>Self\u2011driven, ambitious, target\u2011oriented, and capable of working independently.</li>\n<li>Experience using CRM platforms, Microsoft Office, and digital prospecting tools.</li>\n<li>Willingness to travel extensively for business meetings and client engagements whenever required.</li>\n<li>Comfortable working in a fast\u2011paced environment with ambitious growth targets.</li>\n</ul>",
-        "tags": [
-            "1-2 Years",
-            "Software Sales",
-            "SaaS",
-            "CRM"
-        ],
-        "summary": "Drive new business opportunities in software, web, and digital transformation services, managing the full sales cycle. Requires 1-2 years experience and strong client-facing skills."
-    },
-    {
-        "job_title": "Technical Lead - Java",
-        "company": "Techversant Infotech (P) Ltd",
-        "url": "https://technopark.in/job-details/34928",
-        "location": "Technopark",
-        "closing_date": "29 Dec 2026",
-        "job_description": "<h2>About Techversant</h2>\n<p>Techversant is a global technology services and solutions company providing high\u2011quality end\u2011to\u2011end IT solutions and services to clients worldwide for more than 17 years. It focuses on Digital Transformation, evolving industrial scenarios, investment priorities, and technology disruption. Expertise spans ColdFusion, Python, Java, .NET, Node.js, Ruby on Rails, Golang, PHP, AI, Blockchain, iOS, Android, Flutter, React Native, Angular, React, Vue, etc., serving various industry verticals globally.</p>\n<h2>What\u2019s Important to Us</h2>\n<p>We are seeking a strong technical leader who can drive architecture, solve complex engineering challenges, mentor teams, and ensure high\u2011quality delivery.</p>\n<h2>Role: Java Team Lead</h2>\n<ul>\n<li>Own design, architecture, and delivery of scalable enterprise applications and cloud\u2011native solutions.</li>\n<li>Lead technical initiatives and drive engineering best practices.</li>\n<li>Mentor developers and ensure delivery excellence across projects.</li>\n</ul>\n<h2>Experience &amp; Qualifications</h2>\n<ul>\n<li><strong>7+ years</strong> of software engineering experience with strong hands\u2011on Java development.</li>\n<li>Proven experience leading technical teams and large\u2011scale software initiatives.</li>\n<li>Strong background in architecture, system design, scalability, performance optimization, and security.</li>\n<li>Experience building enterprise\u2011grade cloud\u2011native applications.</li>\n<li>Bachelor\u2019s degree in Computer Science, Engineering, or related field.</li>\n</ul>",
-        "tags": [
-            "7+ Years",
-            "Java",
-            "Cloud-Native",
-            "Architecture"
-        ],
-        "summary": "Lead design, architecture, and delivery of scalable Java enterprise and cloud-native applications. Mentor teams, drive best practices, and ensure high-quality delivery."
-    },
-    {
-        "job_title": "Senior Solution Architect / Principal Solution Architect",
-        "company": "Techversant Infotech (P) Ltd",
-        "url": "https://technopark.in/job-details/34927",
-        "location": "Technopark",
-        "closing_date": "29 Dec 2026",
-        "job_description": "<h2>About Techversant</h2>\n<p>Techversant is a global technology services and solutions company providing high\u2011quality end\u2011to\u2011end IT solutions for over 17 years. It serves clients worldwide in digital transformation, industrial scenarios, investment priorities and technology disruption. Expertise spans ColdFusion, Python, Java, .NET, Node.js, Ruby on Rails, Golang, PHP, AI, Blockchain, iOS, Android, Flutter, React Native, Angular, React, Vue, etc.</p>\n<h2>What\u2019s Important to Us</h2>\n<p>We are seeking a highly experienced <strong>Solution Architect</strong> who will serve as the technical authority and go\u2011to person for complex engineering challenges. This role requires deep expertise across multiple programming languages, architecture styles, cloud platforms, and AI\u2011driven solutions. The ideal candidate will work closely with engineering and leadership teams to design scalable, secure, and future\u2011ready systems.</p>\n<h2>Key Responsibilities</h2>\n<h3>Architecture &amp; Design</h3>\n<ul>\n<li>Define and own end\u2011to\u2011end solution architecture for large\u2011scale, mission\u2011critical systems.</li>\n<li>Design systems using multiple architectural styles, including:</li>\n<li>Microservices</li>\n<li>Event\u2011driven architecture</li>\n<li>Serverless</li>\n<li>Monolithic\u2011to\u2011modernization patterns</li>\n<li>Apply design patterns and enterprise integration patterns to solve complex technical problems.</li>\n<li>Ensure architectural decisions align with scalability, security, performance, and cost\u2011optimization goals.</li>\n</ul>\n<h3>Technical Leadership</h3>\n<ul>\n<li>Act as the primary technical point for engineering teams.</li>\n<li>Mentor senior engineers and associate architects on architecture best practices.</li>\n<li>Review and approve solution designs, high\u2011level designs (HLD), and low\u2011level designs (LLD).</li>\n<li>Drive architectural governance, standards, and best practices across teams.</li>\n</ul>\n<h3>Cloud &amp; Platform Engineering</h3>\n<ul>\n<li>Design and implement solutions on major cloud platforms (AWS, Azure, GCP).</li>\n<li>Guide teams on containerization, orchestration, and CI/CD strategies.</li>\n</ul>\n<h3>Emerging Technologies</h3>\n<ul>\n<li>Evaluate emerging technologies and recommend adoption where they add business value.</li>\n</ul>\n<h3>Collaboration &amp; Stakeholder Engagement</h3>\n<ul>\n<li>Work closely with managers, engineering leaders, security teams, and business stakeholders.</li>\n<li>Translate business requirements into scalable and secure technical solutions.</li>\n<li>Communicate complex technical concepts clearly to both technical and non\u2011technical audiences.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "AWS",
-            "Microservices",
-            "Solution Architecture"
-        ],
-        "summary": "Lead solution architecture for large\u2011scale systems, guiding engineering teams and stakeholders. Drive cloud, microservices, and emerging tech adoption."
-    },
-    {
-        "job_title": "Engagement Manager (Cloud & AI/ML Operations)",
-        "company": "Quantiphi Analytics Solutions Private Limited",
-        "url": "https://technopark.in/job-details/34926",
-        "location": "Technopark",
-        "closing_date": "31 Jan 2027",
-        "job_description": "<h2>Key Responsibilities</h2>\n<ul>\n<li><strong>Client Engagement</strong>: Act as the primary point of contact and trusted advisor for client stakeholders. Lead discovery, onboarding, and transition sessions, translating client operational needs into clear service requirements and user stories while proactively identifying opportunities for value addition and service expansion.</li>\n<li><strong>Service Delivery &amp; Incident Governance</strong>: Plan, run, and oversee support engagements from initiation to steady\u2011state operations. Define scope, SLAs/OLAs, deliverables, and success criteria. Oversee daily ticketing workflows, incident triage, Sev\u20111/Sev\u20112 escalation management, and SLA tracking to ensure contractual commitments are met.</li>\n<li><strong>Solutioning &amp; Technical Direction</strong>: Collaborate with architects and SMEs on operational solution approaches. Provide functional guidance and feasibility analysis across AI/ML solutions, modern cloud services, software development, and data pipelines.</li>\n<li><strong>Team Leadership &amp; Capacity Planning</strong>: Lead, mentor, and inspire the Support Engineer team, driving cross\u2011training enablement plans across domains. Manage shift/on\u2011call rosters, capacity allocations, and team utilization. Partner with Talent Acquisition and Resource Management on hiring, interviewing, and onboarding talent.</li>\n<li><strong>Reporting &amp; Operational Governance</strong>: Monitor and present SLA adherence metrics, incident volume trends, MTTA/MTTR performance, and client satisfaction (CSAT) scores. Facilitate regular operational status updates, quarterly business reviews (QBRs), and comprehensive post\u2011incident reviews (RCAs).</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Client Engagement",
-            "Incident Management",
-            "AI/ML Solutions"
-        ],
-        "summary": "Senior Support Engineer leads client engagement, incident governance, and AI/ML solutioning while mentoring teams and ensuring SLA compliance."
-    },
-    {
-        "job_title": "Senior Operations Executive - Airport Parking",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34925",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Senior Operations Executive \u2013 Airport Operations</h2>\n<p><strong>Location:</strong> Trivandrum, Kerala\n<strong>Employment Type:</strong> Full-time, On-site</p>\n<h3>Role Overview</h3>\n<p>Way.com is seeking a detail\u2011oriented and analytical Senior Operations Executive to support and strengthen its Airport Parking Operations team. The role combines operational execution, advanced data analysis, dashboard development, reporting, process improvement, and stakeholder management. The successful candidate will manage assigned operational workflows independently while identifying opportunities to improve efficiency, automate repetitive tasks, strengthen reporting mechanisms, and build scalable processes.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Manage daily Airport Parking operations, including vendor coordination, listing management, reservations, pricing, inventory, and operational compliance.</li>\n<li>Develop and maintain dynamic dashboards, KPI trackers, and performance reports to support data\u2011driven decision\u2011making.</li>\n<li>Analyze operational datasets, identify trends and root causes, and recommend actionable improvements.</li>\n<li>Build, document, and optimize operational workflows, SOPs, and reporting mechanisms.</li>\n<li>Identify automation opportunities to reduce manual effort and improve accuracy and turnaround time.</li>\n<li>Coordinate with internal teams and external partners to resolve operational issues and meet business objectives.</li>\n<li>Monitor vendor health, listing quality, reservation exceptions, and operational performance.</li>\n<li>Maintain accurate documentation, reporting records, and process controls.</li>\n<li>Drive assigned initiatives independently and ensure timely completion with clear ownership and accountability.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Data Analysis",
-            "Dashboard Development",
-            "Process Improvement"
-        ],
-        "summary": "Senior Operations Executive leads airport parking operations, leveraging data analysis and dashboards to drive efficiency and automation."
-    },
-    {
-        "job_title": "Product Manager",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34924",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>About Way.com</h2>\n<p>Way.com is building the super app for car owners: one place to park, insure, wash, fuel, charge, finance, repair and get roadside help for your car. We have been featured for two consecutive years (2022 and 2023) in a16z's Marketplace 100, the list of the largest consumer\u2011facing marketplace startups and private companies (https://a16z.com/marketplace-100/). Way Repair Tech, our AI\u2011powered shop management and growth platform for independent repair shops, is a recipient of the 2026 MOTOR Top 20 Award from MOTOR Information Systems, which recognizes innovative solutions advancing the automotive aftermarket.</p>\n<p>What makes Way unusual is the breadth of the problem space. We run eight consumer verticals on the Way app and web, a growing portfolio of B2B SaaS products that help parking operators, car washes, repair shops, insurance agencies and roadside providers run their businesses, and B2B2C experiences that connect the two, where the tools we give our partners power the experience their customers get. Very few product teams get to work across all three models at once.</p>\n<h2>About the Role</h2>\n<p>As a Product Manager at Way, you will own a product area end\u2011to\u2011end: the strategy, the roadmap, the launches and the numbers. You will work closely with engineering, design, data, marketing and operations, and you will have real influence on how the business grows.</p>\n<p>We are also becoming an AI\u2011native product organization. That means two things: the products we build increasingly use AI and LLMs at their core, from intelligent pricing and personalization to agentic workflows for our partners; and our PMs use AI every day to research, prototype, analyze data and ship faster. You will help shape both.</p>\n<p>This role is for someone who wants their work visible in the business, not buried in a backlog.</p>\n<h2>What You\u2019ll Do</h2>\n<ul>\n<li>Own a product area end\u2011to\u2011end: define vision, long\u2011term roadmap, success metrics, and be accountable for growth, conversion, retention, revenue and partner adoption.</li>\n<li>Build across B2C, B2B and B2B2C: design consumer experiences, SaaS workflows for business customers, and the connected experiences between them.</li>\n<li>Ship AI\u2011powered features: identify AI/LLM opportunities, define use cases and quality bar, work with engineering on evaluation, iterate based on production performance.</li>\n<li>Use AI in how you work: accelerate discovery, competitive research, PRDs, prototypes and data analysis with AI tools, raising the bar for the team.</li>\n<li>Discover and validate: collaborate with data and user research to understand behavior, turn insights into hypotheses, run experiments (including A/B tests).</li>\n<li>Drive execution: own and prioritize the backlog, write clear requirements, and deliver high\u2011quality releases on time with engineering and design.</li>\n<li>Take it to market: partner with marketing, sales and operations on launches, adoption, enablement, product documentation and training for internal teams and partners.</li>\n<li>Know the market: track competitors and best\u2011in\u2011class products across mobility, marketplaces and vertical SaaS, and feed lessons into the roadmap.</li>\n<li>Align stakeholders: build shared understanding of priorities with leadership, internal teams and external partners, communicating trade\u2011offs and progress clearly.</li>\n</ul>\n<h2>What You\u2019ll Bring</h2>\n<ul>\n<li><strong>5+ years</strong> of product management experience with a track record of shipping products that moved business metrics.</li>\n<li>Experience building consumer (B2C) products and curiosity to work across B2B and B2B2C.</li>\n<li>Hands\u2011on use of AI tools daily and practical understanding of how AI/LLM features are built, evaluated and improved.</li>\n<li>Strong analytical skills: comfortable with funnels, cohorts, experiment results; able to query and interpret data yourself (SQL or analytics tools).</li>\n<li>Experience defining roadmaps, running experiments and turning learnings into product decisions.</li>\n<li>Good product instincts balanced with data, and ability to make sound calls in ambiguous situations.</li>\n<li>Working knowledge of Agile development and enough technical understanding to have credible conversations with engineers about systems, APIs and trade\u2011offs.</li>\n<li>Excellent written and verbal communication, including clear specs and crisp presentations.</li>\n<li>Bachelor\u2019s degree in Engineering; an MBA from a reputed institution is preferred.</li>\n</ul>\n<h2>How to Apply</h2>\n<p>Apply Now: https://waydot.greythr.com/hire/jobs/product-manager</p>",
-        "tags": [
-            "5+ Years",
-            "AI/LLM",
-            "Product Management",
-            "SQL"
-        ],
-        "summary": "Product Manager leads AI\u2011driven B2C/B2B/B2B2C products at Way, shaping strategy, roadmap, and launches. Requires 5+ years experience and AI/SQL expertise."
-    },
-    {
-        "job_title": "JAVA Solution Architect",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34923",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Apply Now</h2>\n<p><a href=\"https://waydot.greythr.com/hire/jobs/solution-architect\">https://waydot.greythr.com/hire/jobs/solution-architect</a></p>\n<h2>About Us</h2>\n<p>Way.com \u2014 America\u2019s dominant automotive super app, powering every mile for over 10 million customers\u2014from auto insurance and parking to EV charging and more. Leveraging cutting\u2011edge AI, machine learning, and advanced data analytics, we deliver innovative, personalized solutions that transform car ownership. Featured by Bloomberg and ranked 48th on Andreessen Horowitz\u2019s Marketplace list of fastest\u2011growing companies worldwide and recognized as the top Product in Insurance by UnitQ, we\u2019re making car ownership easier, more affordable, and more rewarding.</p>\n<h2>Job Title</h2>\n<p><strong>Java Solutions Architect</strong></p>\n<h2>Experience</h2>\n<p><strong>10+ years</strong></p>\n<h2>Work Arrangement</h2>\n<p><strong>On\u2011site</strong></p>\n<h2>Employment Type</h2>\n<p><strong>Full\u2011time</strong></p>\n<h2>Role Overview</h2>\n<p>We are looking for an experienced Java Solution Architect who will be responsible for designing scalable, high\u2011performance enterprise applications. The ideal candidate should have strong expertise in Java\u2011based architectures, microservices, cloud platforms, and system integration, along with the ability to translate business requirements into technical solutions.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design and architect enterprise\u2011grade applications using Java technologies.</li>\n<li>Define system architecture, technical roadmap, and best practices for development teams.</li>\n<li>Lead the design and implementation of microservices\u2011based architectures.</li>\n<li>Collaborate with product managers, engineering teams, and stakeholders to understand requirements and design solutions.</li>\n<li>Ensure scalability, security, performance, and reliability of applications.</li>\n<li>Review code, provide technical guidance, and mentor development teams.</li>\n<li>Evaluate and recommend new technologies, frameworks, and tools.</li>\n<li>Ensure proper API design, system integrations, and data architecture.</li>\n<li>Participate in technical decision\u2011making and architecture governance.</li>\n<li>Troubleshoot complex production issues and provide architectural solutions.</li>\n</ul>",
-        "tags": [
-            "10+ Years",
-            "Java",
-            "Microservices",
-            "Cloud Platforms"
-        ],
-        "summary": "Seeking a Java Solutions Architect with 10+ years experience to design scalable, high\u2011performance enterprise applications. Lead microservices, cloud, and integration initiatives."
-    },
-    {
-        "job_title": "Manager - Social Media Marketing",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34922",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking an experienced and passionate Social Media Marketing manager to lead and execute Way.com\u2019s social media strategy. This individual will be responsible for overseeing all social media initiatives, building brand awareness, growing a loyal community, and driving user engagement across various platforms. As the Manager for Social Media Marketing, you will work closely with the content, design, and digital marketing teams to ensure cohesive brand messaging and maximize the effectiveness of Way.com\u2019s social media presence.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li><strong>Strategy Development</strong>: Create and implement a comprehensive social media strategy that aligns with Way.com\u2019s business goals and brand voice.</li>\n<li><strong>Content Creation &amp; Curation</strong>: Drive content development for social media, ensuring it is engaging, on-brand, and optimized for each platform (Facebook, Instagram, X, LinkedIn, TikTok, etc.).</li>\n<li><strong>Community Engagement</strong>: Foster positive relationships with our online community, engaging with followers, responding to inquiries, and managing online conversations.</li>\n<li><strong>Brand Building</strong>: Increase brand awareness, engagement, and advocacy through social media channels.</li>\n<li><strong>Analytics &amp; Reporting</strong>: Monitor and analyze social media metrics and performance to refine strategies and report on KPIs.</li>\n<li><strong>Collaborations &amp; Partnerships</strong>: Identify and develop strategic partnerships with influencers, brands, and other third\u2011party collaborators to enhance our social media reach and engagement.</li>\n<li><strong>Trend Spotting</strong>: Stay ahead of social media trends, emerging platforms, and new technologies to maintain a competitive edge in the industry.</li>\n<li><strong>Cross\u2011functional Collaboration</strong>: Work with the content, design, product, and customer service teams to ensure seamless integration of social media efforts with broader marketing and business initiatives.</li>\n<li><strong>Budget Management</strong>: Manage the social media marketing budget, ensuring that resources are allocated efficiently to meet goals.</li>\n<li><strong>Crisis Management</strong>: Address any potential issues, negative feedback, or crises on social media in a timely and professional manner.</li>\n</ul>\n<p><strong>Apply Here:</strong> https://waydot.greythr.com/hire/jobs/manager-social-media-marketing-070</p>",
-        "tags": [
-            "0+ Years",
-            "Social Media Strategy",
-            "Content Creation",
-            "Analytics & Reporting"
-        ],
-        "summary": "Lead Way.com\u2019s social media strategy, driving brand awareness and engagement across platforms. Manage content, community, analytics, and partnerships."
-    },
-    {
-        "job_title": "Academic Coordinator (IT)",
-        "company": "Scalgo Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34921",
-        "location": "Technopark",
-        "closing_date": "18 Jan 2027",
-        "job_description": "<h2>Job Title</h2>\n<p>Academic Coordinator \u2013 IT Training</p>\n<h2>Department</h2>\n<p>Academic Operations / Training &amp; Development</p>\n<h2>Location</h2>\n<p>Thiruvananthapuram, Kerala</p>\n<h2>Employment Type</h2>\n<p>Full-Time</p>\n<h2>Experience Required</h2>\n<p>2\u20135 Years</p>\n<h2>Qualification</h2>\n<p>Bachelor's Degree in Computer Science, IT, or a Related Field</p>\n<h2>Job Summary</h2>\n<p>We are looking for a highly organized and proactive Academic Coordinator to manage and coordinate IT training programs, trainers, student batches, and academic operations. The ideal candidate should have a good understanding of IT technologies, software development training, academic scheduling, and student management. The role requires strong communication, coordination, and organizational skills to ensure the smooth delivery of technical training programs.</p>\n<h2>Key Responsibilities</h2>\n<h3>1. Academic Planning &amp; Coordination</h3>\n<ul>\n<li>Plan, organize, and manage IT training programs, batch schedules, and academic calendars.</li>\n<li>Coordinate technical training sessions, workshops, assessments, and practical sessions.</li>\n<li>Ensure timely completion of training modules and course syllabuses.</li>\n<li>Monitor daily academic activities and ensure adherence to training schedules.</li>\n</ul>\n<h3>2. Trainer &amp; Faculty Coordination</h3>\n<ul>\n<li>Coordinate with technical trainers, mentors, and industry experts.</li>\n<li>Assign trainers to batches based on technical expertise and availability.</li>\n<li>Monitor trainer performance, session delivery, and syllabus completion.</li>\n<li>Arrange backup trainers or alternative sessions when required.</li>\n</ul>\n<h3>3. Student &amp; Batch Management</h3>\n<ul>\n<li>Manage student enrollment, batch allocation, attendance, and academic progress.</li>\n<li>Monitor student performance through assignments, assessments, and practical evaluations.</li>\n<li>Address student queries, concerns, and academic-related issues.</li>\n<li>Coordinate additional training or mentoring sessions for students requiring improvement.</li>\n</ul>\n<h3>4. Technical Training &amp; Curriculum Coordination</h3>\n<ul>\n<li>Coordinate training programs in technologies such as Python, Java, .NET, React, Angular, Flutter, and other relevant IT domains.</li>\n<li>Work with technical trainers to update course content based on industry requirements.</li>\n<li>Ensure practical assignments, coding exercises, and projects are conducted as scheduled.</li>\n<li>Coordinate technical assessments, mock interviews, and project evaluations.</li>\n</ul>\n<h3>5. Placement &amp; Industry Coordination</h3>\n<ul>\n<li>Coordinate with placement teams to prepare students for technical interviews.</li>\n<li>Schedule mock interviews, aptitude tests, and technical evaluations.</li>\n<li>Track students' placement readiness and training completion.</li>\n<li>Support industry interaction sessions, internships, and placement activities.</li>\n</ul>\n<h3>6. Reporting &amp; Administration</h3>\n<ul>\n<li>Maintain accurate records of student attendance, academic performance, and trainer activities.</li>\n<li>Prepare daily, weekly, and monthly academic progress reports.</li>\n<li>Track batch completion rates, assessment results, and student feedback.</li>\n<li>Coordinate with management regarding academic performance and operational improvements.</li>\n</ul>",
-        "tags": [
-            "2-5 Years",
-            "Python",
-            "Java",
-            "React"
-        ],
-        "summary": "Coordinate IT training programs, manage trainers and student batches, and oversee curriculum and placement activities. Requires 2\u20135 years experience in academic operations."
-    },
-    {
-        "job_title": "Senior Database Administrator (MySQL & MongoDB)",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34920",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>About the Role</h2>\n<p>We are looking for an experienced and detail\u2011oriented <strong>Database Administrator (DBA)</strong> with at least <strong>7 years</strong> of hands\u2011on database management experience, preferably within high\u2011traffic eCommerce or online portal environments. The ideal candidate is a master at optimizing performance, tuning complex queries, and managing modern relational and NoSQL databases at scale.</p>\n<h2>Key Responsibilities</h2>\n<h3>Database Administration &amp; Operations</h3>\n<ul>\n<li>Manage, monitor, and maintain production, staging, and development database environments (<strong>MySQL</strong> and <strong>MongoDB</strong>) to ensure high availability, security, and performance.</li>\n</ul>\n<h3>Performance Tuning &amp; Optimization</h3>\n<ul>\n<li>Proactively monitor database workloads, analyze execution plans, and conduct extensive MySQL query tuning to resolve bottlenecks and optimize response times.</li>\n</ul>\n<h3>Modern MySQL Architecture</h3>\n<ul>\n<li>Leverage advanced features and architectural improvements in MySQL <strong>8.x</strong> and <strong>9.x</strong> (e.g., InnoDB performance enhancements, invisible indexes, JSON data functions, window functions, and advanced replication topologies).</li>\n</ul>\n<h3>NoSQL Integration</h3>\n<ul>\n<li>Administer and optimize MongoDB instances, ensuring seamless integration and data handling alongside core relational databases.</li>\n</ul>\n<h3>Scalability &amp; High Availability</h3>\n<ul>\n<li>Design and implement robust backup/recovery strategies, replication, partitioning, indexing strategies, and failover mechanisms.</li>\n</ul>\n<h3>Collaboration</h3>\n<ul>\n<li>Work closely with software engineering and DevOps teams to review schema designs, deployment scripts, and architecture for high\u2011concurrency online portals and eCommerce workloads.</li>\n</ul>\n<p><em>Apply Now:</em> https://waydot.greythr.com/hire/jobs/senior-database-administrator</p>",
-        "tags": [
-            "7+ Years",
-            "MySQL",
-            "MongoDB",
-            "Performance Tuning"
-        ],
-        "summary": "Senior DBA needed to manage MySQL and MongoDB, ensuring performance, scalability, and high availability for high\u2011traffic eCommerce platforms. Requires 7+ years hands\u2011on DBA experience."
-    },
-    {
-        "job_title": "IT System Engineer",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34919",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>About Us</h2>\n<p>Way.com \u2014 America\u2019s dominant automotive super app, powering every mile for over 10\u202fmillion customers\u2014from auto insurance and parking to EV charging and more. Leveraging cutting\u2011edge AI, machine learning, and advanced data analytics, we deliver innovative, personalized solutions that transform car ownership. Featured by Bloomberg, ranked 48th on Andreessen Horowitz\u2019s Marketplace list of fastest\u2011growing companies worldwide, and recognized as the top Product in Insurance by UnitQ.</p>\n<h2>Job Title</h2>\n<p><strong>IT System Engineer</strong></p>\n<h2>Experience</h2>\n<p><strong>2\u20114 Years</strong></p>\n<h2>Work Arrangement</h2>\n<p><strong>On\u2011site</strong></p>\n<h2>Employment Type</h2>\n<p><strong>Full\u2011time</strong></p>\n<h2>Apply Here</h2>\n<p><a href=\"https://waydot.greythr.com/hire/jobs/it-system-engineer\">Apply Now</a></p>\n<h2>Role Overview</h2>\n<p>We are seeking an experienced IT System Engineer with 2\u20134 years of experience in IT infrastructure management, Office\u202f365 administration, and system support. The ideal candidate will have hands\u2011on experience in Linux and Windows environments, networking (Fortigate or similar routers), and cloud\u2011based server deployments. The role also involves infrastructure monitoring using Grafana, Zabbix, or similar tools, with opportunities to grow into DevOps and automation domains.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Provide technical support and troubleshooting for hardware, software, and networking issues.</li>\n<li>Manage and maintain IT infrastructure, ensuring uptime, performance, and security.</li>\n<li>Administer and support Office\u202f365, including Exchange Online, Teams, SharePoint, and OneDrive.</li>\n<li>Configure and manage Fortigate routers/firewalls and VPN connections.</li>\n<li>Perform Linux system administration \u2013 user management, configurations, patching, and updates.</li>\n<li>Support Windows environments for installation, configuration, and maintenance.</li>\n<li>Deploy and manage virtual machines (VMs) on cloud platforms such as DigitalOcean and OVH.</li>\n<li>Implement and manage infrastructure monitoring using Grafana, Zabbix, or similar tools.</li>\n<li>Maintain IT documentation, system configurations, and internal knowledge base.</li>\n<li>Collaborate with teams to support the transition toward DevOps workflows and infrastructure automation.</li>\n</ul>",
-        "tags": [
-            "2-4 Years",
-            "Office 365",
-            "Fortigate",
-            "Linux"
-        ],
-        "summary": "IT System Engineer role managing infrastructure, Office 365, and cloud VMs, with focus on monitoring and DevOps transition. Requires 2\u20114 years experience."
-    },
-    {
-        "job_title": "Senior Full Stack .NET Developer",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34918",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Brief Description</h2>\n<p>We are seeking an experienced <strong>Senior Full Stack .NET Developer</strong> with <strong>4+ years</strong> of experience to join our development team. The ideal candidate should have strong expertise in backend development using <strong>ASP.NET Core</strong> along with frontend technologies such as <strong>React.js</strong> and <strong>Vue.js</strong>. The candidate will be responsible for designing, developing, integrating, and maintaining scalable web applications, including <strong>AI\u2011powered features</strong> and solutions.</p>\n<h2>Roles &amp; Responsibilities</h2>\n<ul>\n<li>Design, develop, test, and deploy web applications using <strong>ASP.NET Core</strong></li>\n<li>Develop responsive and interactive user interfaces using <strong>React.js / Vue.js</strong></li>\n<li>Build and maintain <strong>RESTful APIs</strong> and web services</li>\n<li>Integrate AI\u2011powered solutions, APIs, and services into existing and new applications</li>\n<li>Work with databases such as <strong>SQL Server</strong> and <strong>MongoDB</strong></li>\n<li>Implement database design, optimization, stored procedures, and complex SQL queries</li>\n<li>Use <strong>Entity Framework Core</strong> and other ORM tools for database operations</li>\n<li>Debug, troubleshoot, and optimize application performance</li>\n<li>Collaborate with cross\u2011functional teams to understand requirements and deliver solutions</li>\n<li>Participate in code reviews and follow coding standards and best practices</li>\n<li>Maintain and enhance existing applications and ensure scalability and security</li>\n<li>Document technical designs, application workflows, and development processes</li>\n<li>Provide technical support and resolve production\u2011related issues.</li>\n</ul>",
-        "tags": [
-            "4+ Years",
-            "ASP.NET Core",
-            "React.js",
-            "SQL Server"
-        ],
-        "summary": "Senior Full Stack .NET Developer needed to build and maintain scalable web applications using ASP.NET Core, React/Vue, and SQL databases. Includes AI integration."
-    },
-    {
-        "job_title": "Android Automotive Engineer",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34917",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Job Summary</h2>\n<p>We are seeking a skilled <strong>Android Automotive Engineer</strong> with <strong>3\u20137 years</strong> of experience in Android application development and/or Android Automotive OS platform development. The candidate will design, develop, integrate, test, and maintain software for automotive infotainment and connected\u2011vehicle systems.</p>\n<p>The ideal candidate has strong programming skills in <strong>Kotlin</strong> and <strong>Java</strong>, a solid understanding of Android architecture, and practical exposure to Android Automotive OS, automotive APIs, and system integration. Experience with <strong>AOSP</strong> customization, Vehicle HAL (VHAL), and automotive middleware is a plus.</p>\n<hr />\n<h2>Key Responsibilities</h2>\n<h3>Android Application Development</h3>\n<ul>\n<li>Design, develop, and maintain Android applications using <strong>Kotlin</strong> and <strong>Java</strong>.</li>\n<li>Build responsive and maintainable UIs using Android Views and <strong>Jetpack Compose</strong> (where supported).</li>\n<li>Implement application architecture using <strong>MVVM</strong>, clean architecture, and appropriate design patterns.</li>\n<li>Integrate REST APIs, external services, media frameworks, Bluetooth, Wi\u2011Fi, and other connectivity features.</li>\n<li>Optimize performance, memory usage, startup time, and responsiveness.</li>\n<li>Develop reusable components and uphold high code\u2011quality standards.</li>\n</ul>\n<h3>Android Automotive OS and AOSP</h3>\n<ul>\n<li>Develop and maintain applications and services for <strong>Android Automotive OS (AAOS)</strong>.</li>\n<li>Understand AAOS architecture, automotive system services, and differences between AAOS and Android Auto.</li>\n<li>Work with Android framework components, system services, Binder IPC, AIDL, and permissions.</li>\n<li>Customize or integrate AOSP/AAOS components per project requirements.</li>\n<li>Configure and build Android platform components using Soong and Gradle.</li>\n<li>Support integration, deployment, and debugging on emulators and target automotive hardware.</li>\n</ul>\n<h3>Automotive API and Vehicle Integration</h3>\n<ul>\n<li>Integrate automotive features using Car APIs, Car Service, and Vehicle HAL (VHAL).</li>\n<li>Work with vehicle properties such as speed, gear position, fuel level, battery status, and HVAC controls.</li>\n</ul>\n<hr />\n<p><strong>Apply Now:</strong> https://waydot.greythr.com/hire/jobs/android-automotive-engineer</p>",
-        "tags": [
-            "3-7 Years",
-            "Kotlin",
-            "Android Automotive OS",
-            "Jetpack Compose"
-        ],
-        "summary": "Android Automotive Engineer needed to develop, integrate, and maintain infotainment software. Requires 3\u20137 years experience with Kotlin, Java, and Android Automotive OS."
-    },
-    {
-        "job_title": "Senior Android Automotive Engineer",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34916",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Job Summary</h2>\n<p>We are seeking an experienced <strong>Senior Android Automotive Engineer</strong> to design, develop, integrate, and maintain automotive applications and platform components based on Android Automotive OS (AAOS). The ideal candidate will have strong expertise in Android framework development, Kotlin/Java programming, automotive middleware, vehicle integration, and in\u2011vehicle infotainment (IVI) systems. The candidate will collaborate with architects, product managers, hardware teams, and automotive OEMs to deliver robust, secure, scalable, and high\u2011performance automotive software solutions.</p>\n<h2>Key Responsibilities</h2>\n<h3>Android Automotive Application Development</h3>\n<ul>\n<li>Design and develop automotive applications using <strong>Kotlin</strong> and <strong>Java</strong>.</li>\n<li>Build user interfaces with Android Views and <strong>Jetpack Compose</strong> (where supported).</li>\n<li>Implement navigation, media, vehicle settings, climate control, and connected\u2011car features.</li>\n<li>Ensure compliance with Android Automotive UX restrictions and distraction\u2011optimized design requirements.</li>\n<li>Optimize app startup time, memory usage, responsiveness, and overall system performance.</li>\n</ul>\n<h3>Android Automotive OS and Framework</h3>\n<ul>\n<li>Develop and customize Android Automotive OS platform components.</li>\n<li>Work with Android framework services such as System UI, Package Manager, Activity Manager, etc.</li>\n<li>Configure and customize AOSP/AAOS builds using <strong>Soong</strong>, <strong>Gradle</strong>, and Android build tools.</li>\n<li>Integrate Android Automotive services with vehicle hardware and system\u2011level components.</li>\n<li>Debug framework, native service, and application\u2011level issues.</li>\n</ul>\n<h3>Vehicle Integration and Automotive Middleware</h3>\n<ul>\n<li>Work with Vehicle HAL (VHAL), Car Service, Car APIs, and vehicle property management.</li>\n<li>Integrate vehicle signals (speed, gear, fuel/battery status, HVAC, etc.).</li>\n<li>Understand communication protocols: CAN, LIN, Automotive Ethernet, and diagnostic interfaces.</li>\n<li>Collaborate with embedded software, BSP, hardware, and middleware teams.</li>\n<li>Support integration with automotive sensors, ECUs, and external services.</li>\n</ul>\n<h3>Testing, Debugging, and Quality</h3>\n<ul>\n<li>Use ADB, Logcat, Android Studio, and profiling tools for debugging and performance analysis.</li>\n<li>Develop unit, integration, and automated tests.</li>\n<li>Troubleshoot crashes, ANRs, memory leaks, startup issues, and system stability problems.</li>\n<li>Perform compatibility, regression, and device integration testing.</li>\n<li>Follow coding standards, peer\u2011review practices, and automotive software quality processes.</li>\n</ul>\n<h3>Technical Leadership</h3>\n<ul>\n<li>Lead feature development and conduct code reviews.</li>\n<li>Mentor junior engineers and establish engineering best practices.</li>\n<li>Participate in architecture reviews, effort estimation, sprint planning, and technical discussions.</li>\n<li>Coordinate with cross\u2011functional teams to resolve complex integration issues.</li>\n<li>Support technical documentation, release planning, and customer demonstrations.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "Android Automotive OS",
-            "Kotlin",
-            "Vehicle Integration"
-        ],
-        "summary": "Senior Android Automotive Engineer designs and builds AAOS applications, integrating vehicle systems and middleware. Leads technical teams and ensures high\u2011performance, secure IVI solutions."
-    },
-    {
-        "job_title": "Software Testing | Freshers - 2026/2027 Batch",
-        "company": "Reizend (P) Ltd",
-        "url": "https://technopark.in/job-details/34915",
-        "location": "Technopark",
-        "closing_date": "01 Feb 2027",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a highly motivated and passionate <strong>Test and Implementation Engineer</strong> to join our team. This role is ideal for a recent graduate eager to learn and grow in the field.</p>\n<h2>Job Responsibilities</h2>\n<ul>\n<li>Configure, implement, and demonstrate software products.</li>\n<li>Manage the implementation cycle, including requirements validation, project oversight, internal testing, and guiding clients through user acceptance to go\u2011live status.</li>\n<li>Develop and deliver training for administrators and end\u2011users.</li>\n<li>Document all customer interactions in the designated CRM and ensure excellent customer experiences.</li>\n<li>Guide and drive clients toward the best solution for their business needs.</li>\n<li>Analyze existing systems, interface requirements, and business processes.</li>\n<li>Partner with clients to understand their business and related needs.</li>\n<li>Perform testing and provide final QA/QC before client go\u2011live.</li>\n<li>Test all aspects of the product/system: functional/component, system, performance, regression, and service.</li>\n<li>Collaborate with the development team to identify and capture test cases, set up test environments, design test plans, develop test cases/scenarios/usage cases, and execute them.</li>\n<li>Provide feedback on usability and serviceability, trace results to quality risk, and report to relevant stakeholders.</li>\n<li>Demonstrate strong communication skills, articulate clearly, and possess a solid command of English.</li>\n</ul>\n<h2>Desired Qualifications</h2>\n<ul>\n<li>Recent graduate or equivalent experience.</li>\n<li>Strong desire to learn and grow.</li>\n<li>Excellent communication and interpersonal abilities.</li>\n<li>Ability to work collaboratively with clients and development teams.</li>\n</ul>\n<p><em>No contact information was provided in the original description.</em></p>",
-        "tags": [
-            "0-1 Years",
-            "Software Implementation",
-            "Testing & QA",
-            "Client Training"
-        ],
-        "summary": "Entry\u2011level Test and Implementation Engineer role focusing on software deployment, testing, and client training, ideal for recent graduates."
-    },
-    {
-        "job_title": "Android AOSP Hardware Enablement Engineer",
-        "company": "Way Dot Com (P) Ltd",
-        "url": "https://technopark.in/job-details/34914",
-        "location": "Technopark",
-        "closing_date": "25 Dec 2026",
-        "job_description": "<h2>Job Summary</h2>\n<p>We are looking for an experienced <strong>Android AOSP Hardware Enablement Engineer</strong> to bring up and enable automotive hardware platforms for Android Open Source Project (AOSP) and Android Automotive OS (AAOS) builds. The engineer will enable the hardware and software stack required to build, boot, and operate Android on an automotive SoC platform, covering bootloader configuration, Linux kernel integration, device\u2011tree development, vendor BSP integration, driver enablement, Android build configuration, and debugging of hardware\u2011related boot and runtime issues. Collaboration with SoC vendors, hardware teams, BSP developers, kernel engineers, and Android framework teams is essential to deliver a stable Android infotainment platform.</p>\n<h2>Key Responsibilities</h2>\n<h3>AOSP Build System and Platform Integration</h3>\n<ul>\n<li>Set up and maintain AOSP source code and development environments.</li>\n<li>Configure and execute Android platform builds using Soong, Android.bp, Make, and related tools.</li>\n<li>Integrate vendor\u2011provided Android BSP packages into the AOSP source tree.</li>\n<li>Configure product definitions, device configurations, board configurations, and vendor\u2011specific build components.</li>\n<li>Develop and maintain device\u2011specific build configurations (device/, vendor/, kernel integration).</li>\n<li>Manage product makefiles, build variants, and system/vendor partition requirements.</li>\n<li>Resolve build failures, dependency issues, missing modules, and compilation errors.</li>\n<li>Maintain build scripts and documentation for repeatable platform builds.</li>\n</ul>\n<h3>Bootloader and Platform Bring\u2011Up</h3>\n<ul>\n<li>Enable Android boot process on new or existing automotive hardware platforms.</li>\n<li>Work with bootloaders such as U\u2011Boot or vendor\u2011specific implementations.</li>\n<li>Configure boot arguments, image loading, memory reservations, and device\u2011tree handoff.</li>\n<li>Coordinate with SoC vendors to resolve platform\u2011specific boot and firmware issues.</li>\n</ul>\n<h3>Linux Kernel and Device Tree Enablement</h3>\n<ul>\n<li>Integrate and configure vendor Linux kernels compatible with the selected Android release.</li>\n<li>Enable required kernel configurations and device drivers for target hardware.</li>\n<li>Develop, modify, and debug Device Tree Source (DTS/DTSI) files and overlays.</li>\n<li>Configure hardware resources (GPIOs, clocks, regulators, interrupts, IOMMU, DMA, memory regions).</li>\n<li>Integrate vendor kernel modules and troubleshoot module loading or dependency issues.</li>\n</ul>\n<h3>Hardware Driver and Peripheral Enablement</h3>\n<ul>\n<li>Enable and validate peripherals required for automotive infotainment, including:</li>\n<li>Display interfaces (MIPI DSI, eDP, LVDS, HDMI)</li>\n<li>Touchscreen controllers and input devices</li>\n<li>Audio codecs, I\u00b2S/TDM interfaces, amplifiers</li>\n<li>USB host/device controllers, storage, connectivity</li>\n<li>Wi\u2011Fi, Bluetooth, GNSS, Ethernet</li>\n<li>Camera interfaces and sensors</li>\n<li>I\u00b2C, SPI, UART, GPIO, PCIe, other SoC peripherals</li>\n<li>Automotive CAN interfaces and transceivers</li>\n<li>Power\u2011management ICs, thermal sensors, watchdogs, suspend/resume functionality</li>\n</ul>\n<h3>Hardware Debugging and System Validation</h3>\n<ul>\n<li>Debug the complete boot flow from bootloader to Android launcher.</li>\n<li>Analyze bootloader logs, kernel dmesg, Android Logcat, tombstones, and service startup logs.</li>\n<li>Use ADB, fastboot, serial consoles, JTAG, and other hardware debugging tools.</li>\n</ul>\n<h3>Automotive Platform Integration</h3>\n<ul>\n<li>Enable and validate Android Automotive OS on reference boards and target hardware.</li>\n<li>Work with automotive SoC platforms and vendor BSPs from Qualcomm, NXP, MediaTek, etc.</li>\n<li>Coordinate with hardware design, BSP, firmware, Android framework, and application teams.</li>\n<li>Support hardware variants, board revisions, and product\u2011specific configurations.</li>\n<li>Assist with Android compatibility testing and platform validation.</li>\n<li>Integrate automotive features such as vehicle properties, audio, display, connectivity, and power\u2011state management.</li>\n<li>Follow automotive development, security, and software quality requirements.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "AOSP",
-            "Linux Kernel",
-            "Bootloader"
-        ],
-        "summary": "Experienced engineer needed to enable Android AOSP and Automotive OS on automotive SoCs, handling bootloaders, kernels, device trees, and peripherals."
-    },
-    {
-        "job_title": "Lead Generation Executive",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34913",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position: Lead Generation Executive</h2>\n<p>We are looking for a motivated and target\u2011oriented Lead Generation Executive to support our sales and marketing activities. The candidate will be responsible for generating new leads, following up with existing leads, making outbound calls, understanding customer requirements, and promoting the company\u2019s products and services.</p>\n<p><strong>Key Responsibilities</strong>\n- Generate new leads through cold calling, online research, referrals, and other lead\u2011generation activities.\n- Make outbound calls to prospective customers and introduce the company\u2019s products and services.\n- Follow up with existing leads and maintain regular communication with potential customers.\n- Understand customer requirements and provide relevant product information.\n- Qualify leads based on customer needs, interest, budget, and business requirements.\n- Support the Sales and Marketing team in converting qualified leads into business opportunities.\n- Maintain and regularly update lead and customer information in the CRM/database.\n- Ensure timely follow\u2011up with prospects and track the status of leads.\n- Achieve assigned daily, weekly, and monthly lead\u2011generation and calling targets.\n- Prepare weekly and monthly reports on calls, leads generated, follow\u2011ups, and conversions.\n- Coordinate with the sales team for further follow\u2011up and lead conversion.\n- Handle communication with clients and prospects through phone, email, and other channels.\n- Participate in marketing campaigns, promotional activities, and company events when required.\n- Maintain a professional attitude while interacting with customers and prospects.\n- Perform other duties and responsibilities as assigned based on business requirements.</p>",
-        "tags": [
-            "2-4 Years",
-            "Cold Calling",
-            "CRM",
-            "Lead Generation"
-        ],
-        "summary": "Lead Generation Executive will generate and qualify new leads, manage follow\u2011ups, and support sales conversion. Must meet daily/weekly targets and maintain CRM data."
-    },
-    {
-        "job_title": "Operations Trainee",
-        "company": "Softnotions Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34912",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Operations Trainee</h2>\n<p>We are seeking a <strong>proactive and detail\u2011oriented Operations Trainee</strong> to support the day\u2011to\u2011day operational activities of the organization.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Support daily operational tasks across the organization.</li>\n<li>Gain hands\u2011on experience in:</li>\n<li>Business operations</li>\n<li>Project coordination</li>\n<li>Process documentation</li>\n<li>Reporting</li>\n<li>Cross\u2011functional collaboration</li>\n</ul>\n<h3>Ideal Candidate</h3>\n<ul>\n<li>Fresh graduate eager to build a career in <strong>Operations</strong>, <strong>Project Management</strong>, or <strong>Business Administration</strong>.</li>\n</ul>\n<p><em>No contact information provided.</em></p>",
-        "tags": [
-            "0-1 Years",
-            "Operations Management",
-            "Project Coordination",
-            "Process Documentation"
-        ],
-        "summary": "Operations Trainee supports daily activities, gaining experience in business operations, project coordination, and documentation. Ideal for fresh graduates targeting operations or project management careers."
-    },
-    {
-        "job_title": "Senior Talent Acquisition Specialist",
-        "company": "Softnotions Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34911",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Job Responsibilities</h2>\n<ul>\n<li>Manage end-to-end recruitment for technical and non-technical positions.</li>\n<li>Understand hiring requirements and coordinate with hiring managers.</li>\n<li>Source, screen, interview, and evaluate candidates through various recruitment channels.</li>\n<li>Manage interview scheduling, offer negotiation, and candidate onboarding.</li>\n<li>Drive employee engagement activities, celebrations, and team\u2011building initiatives.</li>\n<li>Organize employee events, recognition programs, and internal engagement activities.</li>\n<li>Maintain recruitment trackers, MIS reports, and hiring dashboards.</li>\n<li>Support employer branding and HR initiatives.</li>\n</ul>",
-        "tags": [
-            "2+ Years",
-            "Recruitment",
-            "Talent Acquisition",
-            "Employee Engagement"
-        ],
-        "summary": "Oversee full-cycle recruitment and employee engagement initiatives, handling sourcing, interviewing, onboarding, and event coordination. Drive branding and HR support."
-    },
-    {
-        "job_title": "MERN STACK TRAINEE",
-        "company": "Softnotions Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34910",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Role Overview</h2>\n<p>We are seeking a skilled developer proficient in <strong>JavaScript / jQuery</strong>, <strong>Node.js</strong>, <strong>React.js</strong>, <strong>MongoDB</strong>, <strong>MySQL</strong>, and related technologies.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Write reusable, testable, and efficient code.</li>\n<li>Implement security and data protection measures.</li>\n<li>Handle asynchronous requests and performance optimization.</li>\n<li>Translate wireframes into functional UI.</li>\n<li>Bind UI elements to JavaScript object models.</li>\n<li>Create RESTful services and ensure mobile responsiveness using HTML5, CSS3, and jQuery.</li>\n<li>Develop both front\u2011end and back\u2011end components.</li>\n<li>Work in a cross\u2011functional team to deliver complete user experiences.</li>\n<li>Create unit and integration tests to maintain code quality.</li>\n<li>Respond to change and feature requests promptly.</li>\n<li>Write cross\u2011platform and cross\u2011device compatible code.</li>\n<li>Debug Node.js applications and work with REST APIs.</li>\n<li>Use Git and Jira for version control and task tracking.</li>\n<li>Integrate NoSQL data storage solutions.</li>\n<li>Apply modern frameworks, design patterns, and Agile methodologies.</li>\n</ul>\n<h2>Required Skills &amp; Technologies</h2>\n<ul>\n<li><strong>JavaScript / jQuery</strong></li>\n<li><strong>Node.js</strong> (debugging, REST APIs)</li>\n<li><strong>React.js</strong> (Hooks, Redux, Context API)</li>\n<li><strong>MySQL</strong>, <strong>MongoDB</strong>, NoSQL databases</li>\n<li><strong>HTML5</strong>, <strong>CSS3</strong>, mobile responsiveness</li>\n<li>Unit &amp; integration testing</li>\n<li>Git, Jira, Agile workflows</li>\n</ul>\n<h2>Desired Experience</h2>\n<ul>\n<li>Proven front\u2011end and back\u2011end development experience.</li>\n<li>Familiarity with performance testing and optimization.</li>\n<li>Experience with version control systems (Git) and Agile development.</li>\n</ul>",
-        "tags": [
-            "3+ Years",
-            "JavaScript",
-            "Node.js",
-            "React.js"
-        ],
-        "summary": "Full-stack developer needed to build and maintain scalable web applications using JavaScript, Node.js, and React. Responsibilities include coding, testing, and API integration."
-    },
-    {
-        "job_title": "SEO Content Strategist \u2013 AEO, GEO & Content Marketing",
-        "company": "Iboson Innovations (P) Ltd",
-        "url": "https://technopark.in/job-details/34909",
-        "location": "Technopark",
-        "closing_date": "26 Dec 2026",
-        "job_description": "<h2>SEO Content Strategist</h2>\n<p>We are looking for an experienced <strong>SEO Content Strategist</strong> with expertise in <strong>SEO</strong>, <strong>AEO</strong>, <strong>GEO</strong>, and content marketing to develop and execute content strategies that improve organic visibility, search rankings, brand authority, and engagement across search engines and AI\u2011powered platforms.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Develop and execute SEO\u2011driven content strategies aligned with business goals.</li>\n<li>Conduct keyword research, competitor analysis, and identify content opportunities.</li>\n<li>Create and optimize content for SEO, AEO, and GEO.</li>\n<li>Develop content plans, editorial calendars, blogs, landing pages, and website content.</li>\n<li>Optimize existing content to improve rankings, traffic, and engagement.</li>\n<li>Improve brand visibility across search engines and AI\u2011powered search platforms.</li>\n<li>Monitor content performance and identify opportunities for improvement.</li>\n<li>Collaborate with marketing, design, and product teams to execute content initiatives.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "SEO",
-            "AEO",
-            "Content Marketing"
-        ],
-        "summary": "Seeking an SEO Content Strategist to create SEO, AEO, and GEO strategies that increase organic visibility and engagement. Responsibilities include research, optimization, and cross\u2011team collaboration."
-    },
-    {
-        "job_title": "Senior Organic Growth Specialist \u2013 SEO & AI Search",
-        "company": "Iboson Innovations (P) Ltd",
-        "url": "https://technopark.in/job-details/34908",
-        "location": "Technopark",
-        "closing_date": "26 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking an experienced <strong>Senior Organic Growth Specialist</strong> with strong expertise in <strong>SEO</strong>, <strong>AEO</strong>, <strong>GEO</strong>, and organic growth strategies. The role focuses on improving organic search visibility, driving website traffic, increasing qualified leads, and strengthening brand presence across traditional search engines and AI\u2011powered platforms.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and execute organic growth strategies across SEO, AEO, and GEO.</li>\n<li>Identify growth opportunities through keyword research, competitor analysis, and search intent analysis.</li>\n<li>Manage on\u2011page, off\u2011page, and technical SEO activities to improve search performance.</li>\n<li>Optimize website content for Google Search, Google AI Overviews, ChatGPT, Gemini, and Perplexity.</li>\n<li>Conduct comprehensive website SEO audits and implement improvements to enhance organic visibility.</li>\n<li>Improve website indexing, crawling, site architecture, internal linking, and overall search performance.</li>\n<li>Build topical authority through content clustering, semantic SEO, and strategic content optimization.</li>\n<li>Develop strategies to improve organic traffic, qualified leads, and website conversions.</li>\n<li>Optimize landing pages and website content to improve user engagement and conversion rates.</li>\n<li>Implement structured data, schema markup, and FAQ optimization.</li>\n<li>Build quality backlinks and improve domain authority through ethical link\u2011building practices.</li>\n<li>Optimize content for featured snippets, People Also Ask, and conversational search queries.</li>\n<li>Monitor organic traffic, keyword rankings, search visibility, conversions, and acquisition performance.</li>\n<li>Analyze website performance using GA4, Google Search Console, and other SEO analytics tools.</li>\n<li>Prepare performance reports, identify growth opportunities, and recommend actionable improvements.</li>\n<li>Collaborate with content writers, developers, and marketing teams to execute organic growth initiatives.</li>\n<li>Stay updated with Google algorithm changes, SEO developments, and emerging AI search trends.</li>\n</ul>",
-        "tags": [
-            "5+ Years",
-            "SEO",
-            "AEO",
-            "GEO"
-        ],
-        "summary": "Senior Organic Growth Specialist drives SEO, AEO, and GEO strategies to boost organic traffic, leads, and brand presence. Focus on technical SEO and data-driven growth."
+        "summary": "Senior Business Analyst with 4+ years IT experience leads requirement gathering, stakeholder liaison, and Agile delivery to ensure project success."
     }
 ]
