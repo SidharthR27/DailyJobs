@@ -6,392 +6,22 @@ from datetime import datetime, timedelta
 import json
 import markdown
 from groq import Groq
+from ai_processing import parse_with_retries
+from job_store import can_reuse, job_key, load_jobs, merge_jobs, save_jobs
 import urllib3
 from urllib3.exceptions import InsecureRequestWarning
 
 urllib3.disable_warnings(InsecureRequestWarning)
 
-def fetch_infopark_jobs():
+def fetch_infopark_jobs(cache):
+    from infopark import fetch_jobs
+
     global combined_new_jobs
-    print("🔎 Fetching jobs from Infopark...")
+    print("Fetching jobs from Infopark...")
+    combined_new_jobs.extend(fetch_jobs(cache))
 
-    HEADERS = {
-        "accept": "*/*",
-        "accept-encoding": "gzip, deflate, br, zstd",
-        "accept-language": "en-GB,en;q=0.8",
-        "referer": "https://infopark.in/companies-job?page=1",
-        "user-agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/138.0.0.0 Safari/537.36"
-        ),
-        "x-requested-with": "XMLHttpRequest"
-    }
 
-    # CURRENT Infopark AJAX endpoint
-    BASE_URL = "https://infopark.in/companies-job?page={page}&search="
-
-    # ---------------------------------------------------------
-    # Get total number of pages
-    # ---------------------------------------------------------
-    def get_total_pages():
-        try:
-            response = requests.get(
-                BASE_URL.format(page=1),
-                headers=HEADERS,
-                verify=False,
-                timeout=30
-            )
-            response.raise_for_status()
-
-            data = response.json()
-            pagination_html = data.get("pagination", "")
-
-            soup = BeautifulSoup(pagination_html, "html.parser")
-
-            pages = []
-
-            # Extract page numbers from pagination links
-            for link in soup.find_all("a", href=True):
-                text = link.get_text(strip=True)
-
-                if text.isdigit():
-                    pages.append(int(text))
-
-                # Also extract page number from href if available
-                href = link.get("href", "")
-                match = __import__("re").search(r"[?&]page=(\d+)", href)
-
-                if match:
-                    pages.append(int(match.group(1)))
-
-            total_pages = max(pages) if pages else 1
-
-            print(f"📑 Infopark has {total_pages} page(s).")
-
-            return total_pages
-
-        except Exception as e:
-            print(f"⚠️ Error getting Infopark page count: {e}")
-            return 1
-
-    # ---------------------------------------------------------
-    # Fetch jobs from listing pages
-    # ---------------------------------------------------------
-    def fetch_all_jobs():
-        total_pages = get_total_pages()
-        jobs = {}
-
-        today = datetime.today().date()
-
-        # Last 3 calendar days:
-        # today, yesterday and day before yesterday
-        oldest_date = today - timedelta(days=2)
-
-        for page in range(1, total_pages + 1):
-
-            print(f"📄 Fetching Infopark page {page}/{total_pages}...")
-
-            try:
-                response = requests.get(
-                    BASE_URL.format(page=page),
-                    headers=HEADERS,
-                    verify=False,
-                    timeout=30
-                )
-
-                response.raise_for_status()
-
-                data = response.json()
-                jobs_html = data.get("all_jobs", "")
-
-                if not jobs_html:
-                    print(f"⚠️ No job HTML returned for page {page}")
-                    continue
-
-                soup = BeautifulSoup(jobs_html, "html.parser")
-                rows = soup.find_all("tr")
-
-                page_dates = []
-
-                for row in rows:
-
-                    cols = row.find_all("td")
-
-                    if len(cols) < 5:
-                        continue
-
-                    date_posted = cols[0].get_text(" ", strip=True)
-                    title = cols[1].get_text(" ", strip=True)
-                    company = cols[2].get_text(" ", strip=True)
-                    last_date = cols[3].get_text(" ", strip=True)
-
-                    link = cols[4].find("a", href=True)
-
-                    if not link:
-                        continue
-
-                    full_url = link["href"].strip()
-
-                    # Make URL absolute if Infopark ever returns
-                    # a relative URL
-                    if full_url.startswith("/"):
-                        full_url = "https://infopark.in" + full_url
-
-                    # Parse posting date
-                    try:
-                        posted_date = datetime.strptime(
-                            date_posted,
-                            "%d-%m-%Y"
-                        ).date()
-
-                        page_dates.append(posted_date)
-
-                    except ValueError:
-                        print(
-                            f"⚠️ Could not parse date "
-                            f"'{date_posted}' for {title}"
-                        )
-                        continue
-
-                    # Only keep jobs posted within last 3 days
-                    if oldest_date <= posted_date <= today:
-
-                        # Use URL as the unique identifier.
-                        # This avoids relying on Infopark's numeric
-                        # job ID for date detection.
-                        jobs[full_url] = {
-                            "date_posted": date_posted,
-                            "posted_date": posted_date,
-                            "title": title,
-                            "company": company,
-                            "last_date": last_date,
-                            "url": full_url
-                        }
-
-                        print(
-                            f"   ✅ {date_posted} | "
-                            f"{title} | {company}"
-                        )
-
-                # Infopark currently sorts jobs newest first.
-                # Once the oldest job on a page is older than our
-                # 3-day window, there is no need to fetch further pages.
-                if page_dates and min(page_dates) < oldest_date:
-                    print(
-                        f"⏹️ Page {page} contains jobs older than "
-                        f"the 3-day window. Stopping pagination."
-                    )
-                    break
-
-                time.sleep(1)
-
-            except Exception as e:
-                print(
-                    f"⚠️ Error fetching Infopark page {page}: {e}"
-                )
-
-        return jobs
-
-    # ---------------------------------------------------------
-    # Extract job description from current Infopark detail page
-    # ---------------------------------------------------------
-    def fetch_job_details(jobs_to_fetch):
-
-        job_details_dict = {}
-
-        print(
-            f"\n🔍 Fetching details for "
-            f"{len(jobs_to_fetch)} Infopark job(s)...\n"
-        )
-
-        for job_url, job in jobs_to_fetch.items():
-
-            try:
-                print(f"🔗 Visiting: {job['url']}")
-
-                response = requests.get(
-                    job["url"],
-                    headers=HEADERS,
-                    verify=False,
-                    timeout=30
-                )
-
-                response.raise_for_status()
-
-                soup = BeautifulSoup(
-                    response.text,
-                    "html.parser"
-                )
-
-                # Remove elements that are not part of the job content
-                for element in soup.find_all(
-                    ["script", "style", "noscript"]
-                ):
-                    element.decompose()
-
-                # -------------------------------------------------
-                # Current Infopark detail pages no longer reliably
-                # use the old "deatil-box" class.
-                #
-                # Find the job title in the rendered page and use
-                # the content following it.
-                # -------------------------------------------------
-                page_text = soup.get_text(
-                    "\n",
-                    strip=True
-                )
-
-                description = ""
-
-                title = job["title"].strip()
-
-                # Find the LAST occurrence of the title.
-                # This helps avoid breadcrumbs/navigation text.
-                title_position = page_text.rfind(title)
-
-                if title_position != -1:
-
-                    description = page_text[
-                        title_position + len(title):
-                    ].strip()
-
-                    # Remove common footer content
-                    footer_markers = [
-                        "About Infopark",
-                        "About Us",
-                        "© Copyright",
-                        "Copyright ©",
-                        "Follow Us"
-                    ]
-
-                    for marker in footer_markers:
-
-                        marker_position = description.find(marker)
-
-                        if marker_position != -1:
-                            description = description[
-                                :marker_position
-                            ].strip()
-
-                # -------------------------------------------------
-                # Fallback: use main/body content if title was not
-                # found for some reason.
-                # -------------------------------------------------
-                if not description:
-
-                    main_content = (
-                        soup.find("main")
-                        or soup.find("body")
-                    )
-
-                    if main_content:
-
-                        description = main_content.get_text(
-                            "\n",
-                            strip=True
-                        )
-
-                if description:
-
-                    job_details_dict[job_url] = {
-                        "title": job["title"],
-                        "company": job["company"],
-                        "details_html": description,
-                        "url": job["url"],
-                        "last_date": job["last_date"]
-                    }
-
-                    combined_new_jobs.append({
-                        "job_title": job["title"],
-                        "company": job["company"],
-                        "url": job["url"],
-                        "location": "Infopark",
-                        "closing_date": job["last_date"],
-                        "job_description": description
-                    })
-
-                    print(
-                        f"   ✅ Description fetched: "
-                        f"{job['title']}"
-                    )
-
-                else:
-
-                    print(
-                        f"❌ Could not extract description "
-                        f"for {job['title']}"
-                    )
-
-                time.sleep(1)
-
-            except Exception as e:
-
-                print(
-                    f"⚠️ Error fetching "
-                    f"{job['url']}: {e}"
-                )
-
-        return job_details_dict
-
-    # ---------------------------------------------------------
-    # MAIN INFOPARK PROCESS
-    # ---------------------------------------------------------
-
-    print(
-        "🔎 Checking for jobs posted "
-        "within last 3 days at Infopark..."
-    )
-
-    # Fetch only jobs from the actual date range.
-    jobs_last_3_days = fetch_all_jobs()
-
-    if not jobs_last_3_days:
-
-        print(
-            "📭 No Infopark jobs found "
-            "within the last 3 days."
-        )
-
-        print("🔚 Finished processing Infopark jobs.")
-        return
-
-    print(
-        f"\n✅ Found {len(jobs_last_3_days)} "
-        f"Infopark job(s) posted within last 3 days."
-    )
-
-    # Fetch detailed information
-    detailed_jobs = fetch_job_details(
-        jobs_last_3_days
-    )
-
-    if detailed_jobs:
-
-        print(
-            f"\n📋 Successfully fetched details for "
-            f"{len(detailed_jobs)} Infopark job(s):"
-        )
-
-        for job_url, details in detailed_jobs.items():
-
-            print(
-                f"  • {details['title']} "
-                f"at {details['company']}"
-            )
-
-    else:
-
-        print(
-            "📭 No detailed Infopark job information "
-            "could be fetched."
-        )
-
-    print("🔚 Finished processing Infopark jobs.")
-
-
-
-def fetch_technopark_jobs():
+def fetch_technopark_jobs(cache):
     import json
     import requests
     from datetime import datetime
@@ -496,6 +126,8 @@ def fetch_technopark_jobs():
     # 3. Extract descriptions from the job-detail pages
     # -----------------------------------------------------
     for job in technopark_new_jobs:
+        if can_reuse(job, cache):
+            continue
         print(f"🔗 Visiting: {job['url']}")
 
         try:
@@ -595,17 +227,25 @@ def fetch_technopark_jobs():
         print("No new jobs at Technopark, exiting...")
 
 
-def ai_parsing():
+def ai_parsing(cache):
 
     global combined_new_jobs
     global final_jobs_list
     # client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
     print("Firing🔥 up the AI🌪️...")
-    client = Groq(api_key=os.environ["GEMINI_API_KEY"])
+    client = None
+    seen = set()
 
 
     for job in combined_new_jobs:
+        key = job_key(job)
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        if can_reuse(job, cache):
+            print(f"Reusing cached job: {job['job_title']}")
+            continue
         structured_data = None
         try:
             messy_job_description = job.get("job_description", "")
@@ -629,19 +269,11 @@ def ai_parsing():
             """
 
             # 3. The API Call
-            chat_completion = client.chat.completions.create(
-               model="openai/gpt-oss-120b", # <--- CHANGED to the smarter model
-                messages=[
-                    {"role": "system", "content": system_instruction},
-                    {"role": "user", "content": messy_job_description}
-                ],
-                response_format={"type": "json_object"}, # Forces valid JSON output
-                temperature=0.2  # Low temperature for precision
+            if client is None:
+                client = Groq(api_key=os.environ["GEMINI_API_KEY"], max_retries=0)
+            structured_data = parse_with_retries(
+                client, system_instruction, messy_job_description
             )
-
-            # 4. Parsing
-            response_content = chat_completion.choices[0].message.content
-            structured_data = json.loads(response_content)
 
             print(f"\n--- Parsed Job Data for {job['job_title']} ---")
             
@@ -661,7 +293,6 @@ def ai_parsing():
 
         except Exception as e:
             print(f"⚠️ Error parsing job {job['job_title']}: {e}")
-            time.sleep(300)
             continue
 
 def main():
@@ -669,12 +300,12 @@ def main():
     global final_jobs_list
     combined_new_jobs = []
     final_jobs_list = []
-    fetch_infopark_jobs()
-    fetch_technopark_jobs()
-    ai_parsing()
-    with open("jobs.json", "w") as f:
-        json.dump(final_jobs_list, f, indent=4)
-    # print(final_jobs_list)
+    cache = load_jobs("jobs.json")
+    fetch_infopark_jobs(cache)
+    fetch_technopark_jobs(cache)
+    ai_parsing(cache)
+    jobs = merge_jobs(cache, final_jobs_list, datetime.today().date())
+    save_jobs("jobs.json", jobs)
 
 if __name__ == "__main__":
     main()
