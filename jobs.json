@@ -1,5 +1,440 @@
 [
     {
+        "job_title": "Azure Administrator",
+        "company": "KOTT SOFTWARE PRIVATE LIMITED",
+        "url": "https://infopark.in/jobs/kott-software-private-limited/azure-administrator-1",
+        "location": "Infopark",
+        "closing_date": "31-Jan-2027",
+        "job_description": "<h2>Company Overview</h2>\n<p>KOTT Software Private Limited is a well\u2011established, ISO 9001:2015 certified, 100% EOU company specializing in offshore software development and enterprise product development since 1997. The firm serves a dedicated global clientele and is recognized for delivering robust, client\u2011focused business solutions across diverse industries.</p>\n<h2>Role Overview</h2>\n<p><strong>Position:</strong> Azure Administrator\n<strong>Location:</strong> Not specified\n<strong>Experience Required:</strong> 3+ years in Azure administration and data engineering</p>\n<p>The Azure Administrator will manage, monitor, and maintain Microsoft Azure cloud infrastructure, ensuring availability, performance, and security of cloud\u2011based resources.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Design, deploy, and manage cloud\u2011based solutions using Microsoft Azure services.</li>\n<li>Administer Azure Active Directory, IAM, RBAC, and user access policies.</li>\n<li>Configure and maintain Azure VMs, VNets, Subnets, Load Balancers, VPN Gateways, and NSGs.</li>\n<li>Optimize resource usage (storage accounts, managed disks, blob storage, backup retention, data lifecycle policies) for performance and cost efficiency.</li>\n<li>Automate deployment and infrastructure management with ARM Templates, PowerShell, Terraform, Azure DevOps, and Azure CLI.</li>\n<li>Monitor performance, availability, and security using Azure Monitor, Log Analytics, and Application Insights.</li>\n<li>Implement backup, disaster recovery, business continuity, and high\u2011availability solutions.</li>\n<li>Design and manage Azure SQL Database backup, restore, geo\u2011replication, failover groups, and DR solutions.</li>\n<li>Ensure compliance with security standards, governance policies, Azure Policies, and best practices.</li>\n<li>Provide L2/L3 technical support for infrastructure, networking, access control, and application hosting issues.</li>\n<li>Maintain technical documentation for architecture, configurations, SOPs, and deployment processes.</li>\n<li>Perform patch management, OS updates, vulnerability remediation, and regular system maintenance.</li>\n</ul>\n<h2>Technical Skills Required</h2>\n<ul>\n<li>3+ years Azure admin and data engineering experience; proficient in SQL.</li>\n<li>Strong hands\u2011on experience with Azure VMs, VNets, Subnets, NSGs, Load Balancers, VPN Gateways, and Storage Accounts.</li>\n<li>Experience managing Azure SQL Database (backup, restore, geo\u2011replication, failover groups, DR).</li>\n<li>Hands\u2011on with Azure Data Factory for ETL, pipeline creation, scheduling, and data integration.</li>\n<li>Knowledge of Azure Blob Storage, Managed Disks, File Storage, backup retention, and storage optimization.</li>\n<li>Experience with Azure Monitor, Log Analytics, Application Insights, and performance monitoring tools.</li>\n<li>Understanding of cloud security, governance, Azure Policies, and compliance standards.</li>\n<li>Strong networking concepts: DNS, Firewall, VPN, VNet Peering, NSG, Load Balancing.</li>\n<li>Experience in cloud migration projects from on\u2011premises to Azure.</li>\n<li>Problem\u2011solving skills for data\u2011related issues.</li>\n</ul>\n<h2>Certifications (mandatory, at least one)</h2>\n<ul>\n<li>Microsoft Azure Administrator Associate (AZ\u2011104)</li>\n<li>Microsoft Azure Database Administrator Associate (DP\u2011300)</li>\n<li>Microsoft Azure Data Engineer Associate (DP\u2011203)</li>\n</ul>\n<h2>Education</h2>\n<ul>\n<li>B.Tech Computer Science / IT, M.Tech CS, MCA, or M.Sc Computer Science.</li>\n</ul>\n<p><em>Contact information was not provided in the original posting.</em></p>",
+        "tags": [
+            "3+ Years",
+            "Microsoft Azure",
+            "Azure SQL Database",
+            "Azure Data Factory"
+        ],
+        "summary": "Seeking an Azure Administrator with 3+ years experience to manage and secure Azure cloud infrastructure. Must handle VMs, networking, SQL DB, and automation."
+    },
+    {
+        "job_title": "UI/UX & Front-End Developer",
+        "company": "KOTT SOFTWARE PRIVATE LIMITED",
+        "url": "https://infopark.in/jobs/kott-software-private-limited/uiux-front-end-developer",
+        "location": "Infopark",
+        "closing_date": "28-Feb-2027",
+        "job_description": "<h2>Company Overview</h2>\n<p>KOTT Software is a globally recognized, ISO 9001:2015\u2011certified company with a strong legacy in enterprise product development and offshore software services since 1997. It serves an international clientele, delivering robust, client\u2011focused business solutions across diverse industries and partnering with global organizations to accelerate digital transformation.</p>\n<h2>Role: UI/UX and Front\u2011end Developer</h2>\n<p>We are looking for a talented and detail\u2011oriented UI/UX and Front\u2011end Developer to join our product team. The candidate will design intuitive, visually appealing user interfaces and translate those designs into responsive, interactive, and functional web applications. Collaboration with product managers, back\u2011end developers, and QA teams is essential.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Understand business and product requirements and translate them into intuitive, user\u2011friendly design solutions.</li>\n<li>Create wireframes, user flows, mockups, and interactive prototypes using <strong>Figma</strong> or <strong>Adobe XD</strong>.</li>\n<li>Design visually appealing and responsive user interfaces for web applications, ensuring seamless experience across devices and screen sizes.</li>\n<li>Develop and maintain consistent design systems, reusable UI components, and style guidelines.</li>\n<li>Convert UI/UX designs and prototypes into responsive, interactive, functional web interfaces.</li>\n<li>Develop and maintain web applications using <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>.</li>\n<li>Exposure to modern front\u2011end frameworks such as <strong>React.js</strong> and <strong>Angular</strong> is an advantage.</li>\n<li>Ensure cross\u2011browser compatibility, application responsiveness, and optimal performance.</li>\n<li>Identify, troubleshoot, and resolve UI\u2011related bugs and technical issues.</li>\n<li>Collaborate closely with product managers, back\u2011end developers, and QA engineers to deliver high\u2011quality applications.</li>\n<li>Incorporate feedback and continuously improve design, usability, functionality, and overall user experience.</li>\n</ul>\n<h2>Required Skills &amp; Qualifications</h2>\n<ul>\n<li><strong>3+ years</strong> of experience in UI/UX design.</li>\n<li>Experience in front\u2011end development is a plus.</li>\n<li>Proficiency in UI/UX design tools such as <strong>Figma</strong>, <strong>Adobe XD</strong>, or similar.</li>\n<li>Strong knowledge of <strong>HTML5</strong>, <strong>CSS3</strong>, and <strong>JavaScript</strong>.</li>\n<li>Experience with modern front\u2011end frameworks such as <strong>React.js</strong> or <strong>Angular</strong> is an advantage.</li>\n<li>Good understanding of UI/UX principles, wireframing, prototyping, and responsive design.</li>\n<li>Knowledge of REST API integration and front\u2011end development practices is a plus.</li>\n<li>Familiarity with Git or other version control systems.</li>\n<li>Understanding of cross\u2011browser compatibility and web performance optimization.</li>\n<li>Good analytical, problem\u2011solving, and communication skills.</li>\n<li>Proficiency in rapid product development using AI tools.</li>\n</ul>\n<h2>Preferred Skills</h2>\n<ul>\n<li>Experience with <strong>Bootstrap</strong>, <strong>Tailwind CSS</strong>, or similar CSS frameworks.</li>\n<li>Understanding of component\u2011based architecture and reusable design systems.</li>\n<li>Experience designing and developing SaaS or enterprise web applications.</li>\n<li>Familiarity with Agile/Scrum development methodologies.</li>\n</ul>\n<h2>Education</h2>\n<ul>\n<li>BTech in Computer Science, Information Technology, Multimedia, or any related discipline.</li>\n</ul>\n<h2>Application</h2>\n<ul>\n<li>Apply by emailing: <strong>designer@kottsoftware.com</strong></li>\n</ul>",
+        "tags": [
+            "3+ Years",
+            "Figma",
+            "React.js",
+            "HTML5/CSS3"
+        ],
+        "summary": "Design and develop responsive UI/UX for web applications, collaborating with product and engineering teams. Requires 3+ years UI/UX experience and front\u2011end skills."
+    },
+    {
+        "job_title": "Graphic Designer cum Video Editor Intern",
+        "company": "LucidPlus Infotech Pvt Ltd",
+        "url": "https://infopark.in/jobs/lucidplus/graphic-designer-cum-video-editor-intern",
+        "location": "Infopark",
+        "closing_date": "31-Dec-2026",
+        "job_description": "<h2>Internship Opportunity</h2>\n<p>We are offering an <strong>unpaid 3\u2011month internship</strong> for a creative and enthusiastic <strong>Graphic Designer cum Video Editor</strong>. This role is ideal for candidates with a solid understanding of graphic design and video editing techniques who want hands\u2011on experience through real\u2011time projects.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Create social media posts, banners, and other marketing creatives.</li>\n<li>Edit videos, reels, and promotional content.</li>\n<li>Develop creative designs based on project requirements.</li>\n<li>Work with tools such as <strong>Photoshop</strong>, <strong>Illustrator</strong>, <strong>Premiere Pro</strong>, <strong>After Effects</strong>, or <strong>Canva</strong>.</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Good knowledge of graphic designing and video editing.</li>\n<li>Hands\u2011on familiarity with relevant design and editing tools.</li>\n<li>Strong creativity and attention to detail.</li>\n<li>Ability to handle creative assignments and meet deadlines.</li>\n<li>Freshers with relevant skills are encouraged to apply.</li>\n</ul>\n<h2>Internship Details</h2>\n<ul>\n<li><strong>Duration:</strong> 3 Months</li>\n<li><strong>Type:</strong> Unpaid Internship</li>\n<li><strong>Opportunity:</strong> Based on performance, candidates may be considered for full\u2011time employment after 3 months.</li>\n</ul>\n<h2>Application Note</h2>\n<p>Candidates must attach their portfolios, design samples, video editing works, or links to current projects along with their resumes.</p>",
+        "tags": [
+            "0-1 Years",
+            "Photoshop",
+            "Illustrator",
+            "Premiere Pro"
+        ],
+        "summary": "Unpaid 3\u2011month internship for a Graphic Designer/Video Editor to create social media assets and edit promotional videos. Opportunity for full\u2011time hire."
+    },
+    {
+        "job_title": "Active Directory & SCCM Administrator",
+        "company": "Feathersoft Info Solutions Private Ltd",
+        "url": "https://infopark.in/jobs/feathersoft-info-solutions-private-ltd/active-directory-sccm-administrator",
+        "location": "Infopark",
+        "closing_date": "25-Jan-2027",
+        "job_description": "<h2>Key Responsibilities</h2>\n<ul>\n<li>Manage and troubleshoot Active Directory, Group Policies (GPOs), DNS and DHCP.</li>\n<li>Manage Domain Controllers, AD replication, authentication and access permissions.</li>\n<li>Administer and maintain SCCM/MECM infrastructure and clients.</li>\n<li>Manage application packaging, software deployment and patch management.</li>\n<li>Configure and troubleshoot OS deployment, task sequences and Windows upgrades.</li>\n<li>Monitor SCCM infrastructure health, inventory and patch compliance.</li>\n<li>Perform PowerShell scripting and administrative automation.</li>\n<li>Handle L2/L3 technical incidents and root cause analysis.</li>\n<li>Maintain technical documentation and change management procedures.</li>\n</ul>\n<h2>Required Skills</h2>\n<ul>\n<li>Experience required: 2-5 years</li>\n<li>Strong hands\u2011on experience in Active Directory and SCCM</li>\n<li>Windows Server administration and troubleshooting</li>\n<li>Application packaging and OS deployment</li>\n<li>Windows patch management and WSUS</li>\n<li>PowerShell scripting</li>\n<li>Strong troubleshooting and communication skills</li>\n</ul>\n<h2>Preferred Skills</h2>\n<ul>\n<li>Microsoft Intune and Microsoft Entra ID</li>\n<li>SCCM and Intune co\u2011management</li>\n<li>Hybrid Entra Join and Windows Autopilot</li>\n<li>Endpoint security and compliance management</li>\n</ul>",
+        "tags": [
+            "2-5 Years",
+            "Active Directory",
+            "SCCM",
+            "PowerShell"
+        ],
+        "summary": "Manage AD, SCCM, and related Windows infrastructure while automating tasks with PowerShell. Provide L2/L3 support and ensure system compliance."
+    },
+    {
+        "job_title": "Senior Data Analyst",
+        "company": "Thomsun Infocare LLP",
+        "url": "https://infopark.in/jobs/thomsun-infocare-llp/senior-data-analyst-1",
+        "location": "Infopark",
+        "closing_date": "31-Jan-2027",
+        "job_description": "<h2>Experience</h2>\n<ul>\n<li><strong>2\u20135 Years</strong></li>\n</ul>\n<h2>Mode</h2>\n<ul>\n<li>Work From Home</li>\n</ul>\n<h2>Employment Type</h2>\n<ul>\n<li>Full-Time</li>\n</ul>\n<h2>Joining</h2>\n<ul>\n<li>Immediate Joiner Preferred</li>\n</ul>\n<h2>Job Summary</h2>\n<p>We are looking for an experienced <strong>Senior Data Analyst / Demand Planner</strong> to join our Procurement Department. The ideal candidate should have strong analytical and reporting capabilities, advanced MS\u202fExcel knowledge, and experience in demand planning, inventory management, and procurement reporting. The role involves analysing inventory trends, preparing demand forecasts, monitoring stock replenishment requirements, and developing reports and dashboards to support procurement and business decisions.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Prepare and analyse inventory forecasts and purchase planning reports.</li>\n<li>Monitor stock replenishment requirements based on sales forecasts and stock movements.</li>\n<li>Generate regular inventory, ordering, ageing, and upcoming material reports.</li>\n<li>Analyse stock availability and coordinate with Sales and other departments based on their requirements and forecasts.</li>\n<li>Identify stock shortages, excess inventory, and potential stock risks through data analysis.</li>\n<li>Develop and maintain advanced Excel\u2011based reports and dashboards to support procurement decisions.</li>\n<li>Analyse inventory data and identify trends to support effective demand planning.</li>\n<li>Prepare and present regular management reports and analytical insights.</li>\n<li>Coordinate with suppliers and internal departments to ensure accurate inventory and procurement planning.</li>\n<li>Ensure timely reporting and follow\u2011up on inventory and purchasing requirements.</li>\n</ul>\n<h2>Preferred Domain Exposure</h2>\n<ul>\n<li>Demand Planning and Forecasting</li>\n<li>Inventory Management</li>\n<li>Procurement and Purchase Planning</li>\n<li>Stock Replenishment and Inventory Control</li>\n<li>Supply Chain and Operations Analytics</li>\n<li>Inventory Reporting and Data Analysis</li>\n</ul>\n<h2>Required Skills</h2>\n<ul>\n<li>2\u20135 years of relevant experience in Data Analysis, Demand Planning, Inventory Management, or Procurement Analytics.</li>\n<li>Strong analytical and reporting capabilities.</li>\n<li><strong>Advanced MS Excel</strong> knowledge, including Pivot Tables, formulas, and Power Query.</li>\n<li>Experience in developing dashboards and management reports.</li>\n<li>Understanding of demand planning, inventory management, and procurement reporting.</li>\n<li>Ability to independently prepare, analyse, and present management reports.</li>\n<li>Strong data interpretation and problem\u2011solving abilities.</li>\n<li>Good coordination and communication skills with suppliers and internal departments.</li>\n<li>Ability to manage multiple tasks and meet deadlines.</li>\n<li>Strong attention to detail and accuracy in reporting.</li>\n</ul>\n<h2>Work Mode &amp; Working Conditions</h2>\n<ul>\n<li><strong>Work Mode:</strong> Completely Work From Home</li>\n<li><strong>Working Hours:</strong> 9:00\u202fAM to 6:00\u202fPM</li>\n<li><strong>Working Days:</strong> Monday to Saturday</li>\n<li><strong>Holiday Policy:</strong> UAE public holidays will be applicable</li>\n</ul>\n<h2>Education</h2>\n<ul>\n<li>Bachelor's degree in Business Administration, Commerce, Mathematics, Statistics, Computer Science, or a related field.</li>\n<li>Candidates with relevant experience in Data Analytics, Demand Planning, Inventory Management, or Procurement will be preferred.</li>\n</ul>\n<h2>Application</h2>\n<p>Interested candidates are requested to send their updated CV to <strong>careers@thomsuninfocare.com</strong>.</p>",
+        "tags": [
+            "2-5 Years",
+            "Advanced MS Excel",
+            "Demand Planning",
+            "Inventory Management"
+        ],
+        "summary": "Senior Data Analyst/Demand Planner needed to drive inventory forecasting and procurement reporting. Must excel in advanced Excel, demand planning, and analytics."
+    },
+    {
+        "job_title": "Senior AI-Driven .NET Developer",
+        "company": "Art Technology and Software.",
+        "url": "https://infopark.in/jobs/art-technology-and-software/senior-ai-driven-net-developer",
+        "location": "Infopark",
+        "closing_date": "28-Dec-2026",
+        "job_description": "<h2>Senior AI-Driven .NET Developer</h2>\n<p><strong>Cloud\u2011native development on Azure</strong></p>\n<h2>Role Overview</h2>\n<p>You will build services for RNHB\u2019s new lending platform. You\u2019ll use AI coding agents every day, from breaking down a story to reviewing the implementation. You own the quality of every change, including code an agent writes.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design scalable C# and .NET services on Azure with one business function per service.</li>\n<li>Keep business rules in the domain layer and define clear boundaries between contexts.</li>\n<li>Work with analysts, architects and test engineers to turn requirements into small tasks with clear acceptance criteria and tests.</li>\n<li>Direct the agent, inspect its changes, correct mistakes and verify the result against the tests.</li>\n<li>Maintain reusable agent instructions, skills and development guidelines in each repository.</li>\n<li>Build event\u2011driven microservices with Azure Service Bus and Cosmos DB. Design secure REST APIs and document their contracts in OpenAPI.</li>\n<li>Manage infrastructure with Terraform and automate builds, tests and deployments through continuous integration and delivery (CI/CD) pipelines.</li>\n</ul>\n<h2>How the Team Works</h2>\n<p>RNHB is renewing its lending platform over several years. Our small team uses AI coding agents as standard tools. Every story follows agreed steps from analysis to acceptance. At each step, you record a reviewed and confirmed artefact in Git.</p>\n<h2>Mandatory Technical Skills and Experience</h2>\n<ul>\n<li>At least eight years of hands\u2011on C# and .NET development on Microsoft Azure.</li>\n<li>Proven daily use of Claude Code, GitHub Copilot or a comparable coding agent, including task breakdown, critical review and maintenance of agent instructions and skills.</li>\n<li>Domain\u2011driven design (DDD), bounded contexts, microservices and event\u2011driven architecture.</li>\n<li>Azure Service Bus, Azure Cosmos DB, REST APIs and OpenAPI specifications.</li>\n<li>Terraform, infrastructure as code, automated CI/CD pipelines and Git workflows.</li>\n<li>Strong knowledge of automated testing and test\u2011driven development (TDD).</li>\n</ul>\n<h2>Desirable Skills</h2>\n<p>Experience building screens with Blazor or TypeScript, modernising legacy platforms or creating reusable agent skills across repositories is valuable. Banking, lending or financial services experience is welcome.</p>\n<h2>Professional Competencies</h2>\n<ul>\n<li>Work independently, take responsibility for everything you deliver and communicate clearly in written and spoken English with Dutch colleagues.</li>\n<li>Use analytical judgement to spot weaknesses in generated code.</li>\n<li>Explain your design choices and how your tests demonstrate that each business rule works.</li>\n</ul>\n<h2>Mandatory Practical Assignment</h2>\n<p>Before the final interview, every candidate completes a role\u2011specific task based on the same small, fictional case.</p>\n<p><strong>Take\u2011home assignment (up to three hours)</strong>\n- Use an AI coding agent. Submit your implementation and tests together with the agent session log and the instructions you wrote for the agent.</p>\n<p><strong>Live session (45 minutes)</strong>\n- Share your screen, explain your decisions and make a small change to your work during the session.</p>\n<h2>What We Assess</h2>\n<p>We look at how you direct the agent, catch and correct its mistakes, put tests first and ask questions when requirements are unclear. For this role, we also assess code quality, how you break work into tasks and how your tests verify business rules. Speed and syntax are outside the assessment criteria.</p>",
+        "tags": [
+            "8+ Years",
+            ".NET",
+            "Azure",
+            "Terraform"
+        ],
+        "summary": "Build AI\u2011enhanced .NET microservices on Azure for RNHB\u2019s lending platform, leading code quality and CI/CD pipelines. Requires 8+ years experience."
+    },
+    {
+        "job_title": "Senior Solution Architect",
+        "company": "Art Technology and Software.",
+        "url": "https://infopark.in/jobs/art-technology-and-software/senior-solution-architect-2",
+        "location": "Infopark",
+        "closing_date": "28-Dec-2026",
+        "job_description": "<h2>Senior Solution Architect \u2013 Azure Architecture and AI\u2011Assisted Engineering</h2>\n<p><strong>Role overview</strong>\nYou will define and govern the target architecture for RNHB\u2019s lending platform across multiple repositories and engineering teams. Your design reviews and working agreements will help teams use AI coding agents while keeping service contracts and business rules consistent.</p>\n<p><strong>Key responsibilities</strong>\n- Define and maintain the target architecture for scalable, secure, and resilient cloud\u2011native applications on Azure.\n- Model bounded contexts, aggregates, and a shared domain model. Agree clear service boundaries with business stakeholders, analysts, and engineers.\n- Define service contracts, API standards, and event\u2011driven communication patterns across repositories. Guide teams on distributed systems and domain\u2011driven design.\n- Set engineering standards and document the instructions, constraints, and working agreements that AI coding agents must follow.\n- Review and approve designs before implementation. Identify departures from the target architecture and address avoidable technical debt.\n- Assess security, scalability, maintainability, and operational resilience with developers and test engineers.\n- Guide legacy platform modernisation and migration. Record architecture decisions and approved designs in Git.</p>\n<p><strong>How the team works</strong>\nRNHB is renewing its lending platform over several years. Our small team uses AI coding agents as standard tools. Every story follows agreed steps from analysis to acceptance. At each step, you record a reviewed and confirmed artefact in Git.</p>\n<p><strong>Mandatory technical skills and experience</strong>\n- Extensive enterprise solution architecture experience and deep expertise in Microsoft Azure, cloud security, and secure application design.\n- Domain\u2011Driven Design (DDD), bounded contexts, aggregates, and shared domain models.\n- Microservices, distributed systems, event\u2011driven architecture and Azure Service Bus.\n- API design, OpenAPI specifications and strong knowledge of the C# and .NET ecosystem.\n- Architecture governance across multiple repositories and Git\u2011based engineering workflows.\n- Practical experience with AI\u2011assisted engineering and setting instructions, constraints, and working agreements for coding agents.</p>\n<p><strong>Desirable skills</strong>\nExperience with Cosmos DB, Azure AI Foundry, Kubernetes, Terraform, and infrastructure as code is welcome. Other useful areas include architecture decision records (ADRs), automated architecture checks, LLM applications, legacy migration, banking and lending platforms, and financial services security and regulatory requirements.</p>\n<p><strong>Professional competencies</strong>\n- Work independently, take responsibility for everything you deliver, and communicate clearly in written and spoken English with Dutch colleagues.\n- Lead design discussions and challenge decisions constructively.\n- Explain trade\u2011offs to technical and business stakeholders, balancing delivery speed with long\u2011term architectural integrity.</p>\n<p><strong>Mandatory practical assignment</strong>\nBefore the final interview, every candidate completes a role\u2011specific task based on the same small, fictional case.\n- <strong>Take\u2011home assignment (up to three hours)</strong>: Use an AI coding agent. Submit your design and architecture artefacts together with the agent session log and the instructions you wrote for the agent.\n- <strong>Live session (45 minutes)</strong>: Share your screen, explain your decisions and make a small change to your work during the session.</p>\n<p><strong>What we assess</strong>\nWe look at how you direct the agent, catch and correct its mistakes, put tests first and ask questions when requirements are unclear. For this role, we also assess domain modelling, service boundaries, architectural trade\u2011offs and how you detect flaws in agent\u2011generated designs. Speed and syntax are outside the assessment criteria.</p>",
+        "tags": [
+            "5+ Years",
+            "Microsoft Azure",
+            "Domain-Driven Design",
+            "C#/.NET"
+        ],
+        "summary": "Lead architecture for RNHB\u2019s lending platform, defining Azure cloud\u2011native solutions and guiding AI coding agents. Ensure security, scalability, and governance across teams."
+    },
+    {
+        "job_title": "Senior Test Engineer",
+        "company": "Art Technology and Software.",
+        "url": "https://infopark.in/jobs/art-technology-and-software/senior-test-engineer-7",
+        "location": "Infopark",
+        "closing_date": "28-Dec-2026",
+        "job_description": "<h2>Senior Test Engineer \u2013 AI\u2011driven Quality Engineering</h2>\n<h3>Role Overview</h3>\n<p>You will write automated tests that define what RNHB\u2019s lending software must do before an AI agent implements it. The same tests then verify the result. This hands\u2011on coding role requires you to challenge the implementation and identify gaps in the requirements.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Lead test\u2011driven development (TDD). Write a failing test to define the agent\u2019s task and verify that the implementation makes it pass.</li>\n<li>Work with analysts and business stakeholders to translate acceptance criteria into executable behaviour\u2011driven development (BDD) scenarios in Gherkin using <strong>Reqnroll</strong>.</li>\n<li>Test business rules first at the domain level so engineers get fast feedback.</li>\n<li>Build automated unit, API, integration and regression tests. Use <strong>WebApplicationFactory</strong> and <strong>Testcontainers</strong> for API integration tests.</li>\n<li>Run identical cases against the legacy and new platforms. Investigate, document and explain every difference in behaviour.</li>\n<li>Build evaluation datasets for AI applications. Review agent\u2011generated code, challenge assumptions and identify missing test coverage.</li>\n<li>Run all automated tests and AI evaluations in the CI/CD pipeline on every change. Maintain scenarios, test artefacts and supporting documentation in Git.</li>\n</ul>\n<h3>How the Team Works</h3>\n<p>RNHB is renewing its lending platform over several years. Our small team uses AI coding agents as standard tools. Every story follows agreed steps from analysis to acceptance. At each step, you record a reviewed and confirmed artefact in Git.</p>\n<h3>Mandatory Technical Skills and Experience</h3>\n<ul>\n<li>Senior\u2011level quality engineering experience with strong hands\u2011on <strong>C#</strong> and <strong>.NET</strong> programming.</li>\n<li>TDD, BDD and executable specifications using Gherkin and <strong>Reqnroll</strong>.</li>\n<li>Unit and domain testing with <strong>xUnit</strong>, <strong>Moq</strong>, <strong>AutoFixture</strong> and <strong>FluentAssertions</strong>.</li>\n<li>API and integration test automation using <strong>WebApplicationFactory</strong> and <strong>Testcontainers</strong>.</li>\n<li>Parity testing across legacy and modern systems, including business rule validation.</li>\n<li>Git workflows, automated CI/CD testing, AI coding agents such as Claude Code or GitHub Copilot, and evaluation datasets for AI applications.</li>\n</ul>\n<h3>Desirable Skills</h3>\n<p>Experience with Azure, Azure Service Bus, Cosmos DB, contract testing or testing event\u2011driven microservices is valuable. Experience with legacy migrations, AI application evaluation and monitoring, or lending and financial services is also welcome.</p>\n<h3>Professional Competencies</h3>\n<ul>\n<li>Work independently, take responsibility for everything you deliver and communicate clearly in written and spoken English with Dutch colleagues.</li>\n<li>Use analytical judgement to uncover ambiguous acceptance criteria and edge cases.</li>\n<li>Challenge generated implementations and explain what your tests prove to business and engineering colleagues.</li>\n</ul>\n<h3>Mandatory Practical Assignment</h3>\n<p><strong>Take\u2011home assignment (up to three hours)</strong> \u2013 Use an AI coding agent. Submit your test code, scenarios and supporting artefacts together with the agent session log and the instructions you wrote for the agent.</p>\n<p><strong>Live session (45 minutes)</strong> \u2013 Share your screen, explain your decisions and make a small change to your work during the session.</p>\n<h3>What We Assess</h3>\n<p>We look at how you direct the agent, catch and correct its mistakes, put tests first and ask questions when requirements are unclear. For this role, we also assess test\u2011first reasoning, executable specifications, edge cases and whether your tests detect faulty implementations. Speed and syntax are outside the assessment criteria.</p>",
+        "tags": [
+            "5+ Years",
+            "C#",
+            ".NET",
+            "TDD/BDD"
+        ],
+        "summary": "Senior Test Engineer drives AI\u2011assisted test automation for RNHB's lending platform, leading TDD/BDD efforts and ensuring parity across legacy and modern systems."
+    },
+    {
+        "job_title": "Senior Sales Coordinator \u2013 Projects",
+        "company": "Thomsun Infocare LLP",
+        "url": "https://infopark.in/jobs/thomsun-infocare-llp/senior-sales-coordinator-projects",
+        "location": "Infopark",
+        "closing_date": "31-Jan-2027",
+        "job_description": "<h2>Experience</h2>\n<p>2\u20135 Years</p>\n<h2>Work Mode</h2>\n<p>Completely Work From Home (WFH)</p>\n<h2>Employment Type</h2>\n<p>Full-Time</p>\n<h2>Joining</h2>\n<p>Immediate Joiner Preferred</p>\n<h2>Job Summary</h2>\n<p>We are looking for an experienced <strong>Senior Sales Coordinator</strong> to support our Projects and Sales operations. The ideal candidate should have experience in quotation preparation, technical documentation, sales coordination, and reporting. Responsibilities include coordinating with customers, suppliers, and internal departments to ensure accurate quotations, timely follow\u2011ups, and smooth execution of sales\u2011related activities. Candidates with experience in building materials, plumbing, piping, or construction\u2011related products are preferred.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Prepare accurate quotations based on customer enquiries, requirements, and specifications.</li>\n<li>Review technical drawings and specifications to ensure accurate quotation preparation.</li>\n<li>Prepare technical submittals, datasheets, and product\u2011related documentation.</li>\n<li>Coordinate with suppliers to obtain product pricing, technical details, and availability.</li>\n<li>Follow up on pending quotations, customer enquiries, and sales opportunities.</li>\n<li>Prepare daily, weekly, and monthly sales reports.</li>\n<li>Maintain quotation records and track quotation status and follow\u2011ups.</li>\n<li>Coordinate with internal departments regarding pricing, stock availability, and order processing.</li>\n<li>Analyse sales data and prepare reports as required by management.</li>\n<li>Ensure timely communication and coordination with customers, suppliers, and internal teams.</li>\n<li>Handle multiple coordination activities and meet assigned deadlines.</li>\n<li>Perform additional sales coordination and reporting activities assigned by the Head of Department.</li>\n</ul>\n<h2>Preferred Domain Exposure</h2>\n<ul>\n<li>Building Materials</li>\n<li>Plumbing and Piping</li>\n<li>Construction Products</li>\n<li>Project Sales and Coordination</li>\n<li>Technical Products and Solutions</li>\n</ul>\n<h2>Required Skills</h2>\n<ul>\n<li>2\u20135 years of relevant experience in Sales Coordination or Project Sales Support.</li>\n<li>Good knowledge of ERP software and business applications.</li>\n<li>Proficiency in MS Excel, MS Word, and other MS Office applications.</li>\n<li>Experience in quotation preparation and pricing coordination.</li>\n<li>Knowledge of technical submittals, product datasheets, and technical documentation.</li>\n<li>Strong communication, coordination, and interpersonal skills.</li>\n<li>Ability to manage multiple tasks and meet deadlines.</li>\n<li>Excellent documentation, reporting, and organisational skills.</li>\n<li>Ability to coordinate effectively with customers, suppliers, and internal departments.</li>\n<li>Good analytical and problem\u2011solving abilities.</li>\n</ul>\n<h2>Work Mode &amp; Working Conditions</h2>\n<ul>\n<li><strong>Work Mode:</strong> Completely Work From Home (WFH).</li>\n<li><strong>Working Hours:</strong> 9:00\u202fAM to 6:00\u202fPM.</li>\n<li><strong>Working Days:</strong> Monday to Saturday.</li>\n<li><strong>Holiday Policy:</strong> UAE public holidays will be applicable.</li>\n</ul>\n<h2>Education</h2>\n<p>Bachelor's degree in Business Administration, Commerce, Engineering, or a related field. Relevant experience in Sales Coordination, Project Coordination, or Technical Sales Support is preferred.</p>\n<h2>Application</h2>\n<p>Interested candidates are requested to send their updated CV to <strong>careers@thomsuninfocare.com</strong>.</p>",
+        "tags": [
+            "2-5 Years",
+            "Quotation Preparation",
+            "ERP Software",
+            "MS Excel"
+        ],
+        "summary": "Senior Sales Coordinator needed to manage quotations, technical documentation, and reporting for construction\u2011related products. Remote full\u2011time role with immediate start."
+    },
+    {
+        "job_title": "Senior AI Engineer-",
+        "company": "Art Technology and Software.",
+        "url": "https://infopark.in/jobs/art-technology-and-software/senior-ai-engineer-3",
+        "location": "Infopark",
+        "closing_date": "28-Dec-2026",
+        "job_description": "<h2>Senior AI Engineer \u2013 Generative AI &amp; LLM Applications</h2>\n<h3>Role Overview</h3>\n<ul>\n<li>Build AI capabilities into RNHB\u2019s lending workflows within the .NET development team.</li>\n<li>Develop Python applications powered by large language models (LLMs).</li>\n<li>Use repeatable evaluations to measure performance changes.</li>\n</ul>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Design Python applications using models served through <strong>Azure AI Foundry</strong> and integrate them with lending services and business applications.</li>\n<li>Package AI services in containers and deploy on <strong>Kubernetes</strong>.</li>\n<li>Build evaluation datasets and frameworks to measure accuracy, reliability, and consistency; run evaluations in CI/CD pipeline on every change and investigate regressions.</li>\n<li>Monitor model outputs and improve application behavior when results fall short.</li>\n<li>Implement security, data privacy, and governance controls for AI applications.</li>\n<li>Collaborate with architects, developers, and test engineers to align AI services with domain boundaries, APIs, and event\u2011driven workflows.</li>\n<li>Use coding agents daily, break stories into tasks, review generated code, and maintain reusable agent skills, instructions, and development guidelines.</li>\n</ul>\n<h3>How the Team Works</h3>\n<ul>\n<li>RNHB is renewing its lending platform over several years.</li>\n<li>Small team uses AI coding agents as standard tools.</li>\n<li>Every story follows agreed steps from analysis to acceptance, with reviewed artefacts recorded in Git.</li>\n</ul>\n<h3>Mandatory Technical Skills &amp; Experience</h3>\n<ul>\n<li><strong>At least eight years</strong> of hands\u2011on C# and .NET development on Azure, plus practical experience building AI applications in Python.</li>\n<li>LLM integration, prompt engineering, Azure AI Foundry, Kubernetes, and container deployment.</li>\n<li>Design of evaluation datasets and automated frameworks for measuring AI application quality.</li>\n<li>Proven daily use of Claude Code, GitHub Copilot, or equivalent AI coding agent.</li>\n<li>Domain\u2011driven design, event\u2011driven services, Azure Service Bus, Cosmos DB, REST APIs, and OpenAPI.</li>\n<li>Terraform, Git, and automated CI/CD pipelines.</li>\n</ul>\n<h3>Desirable Skills</h3>\n<ul>\n<li>Retrieval\u2011augmented generation (RAG), vector databases, semantic search, or multi\u2011agent workflows.</li>\n<li>LLM monitoring, guardrails, responsible AI practices, and optimization of model performance and cost.</li>\n<li>Banking, lending, or financial services experience.</li>\n</ul>\n<h3>Professional Competencies</h3>\n<ul>\n<li>Work independently, take responsibility for deliverables, and communicate clearly in English with Dutch colleagues.</li>\n<li>Apply sound engineering judgment to model limitations and risks.</li>\n<li>Explain evaluation methods and discuss trade\u2011offs with business and technical stakeholders.</li>\n</ul>\n<h3>Mandatory Practical Assignment</h3>\n<ol>\n<li><strong>Take\u2011home assignment (up to 3 hours)</strong> \u2013 Use an AI coding agent, submit solution, evaluation artefacts, agent session log, and instructions.</li>\n<li><strong>Live session (45 minutes)</strong> \u2013 Share screen, explain decisions, and make a small change.</li>\n</ol>\n<h3>What We Assess</h3>\n<ul>\n<li>Ability to direct the AI agent, catch and correct its mistakes, prioritize tests, and ask clarifying questions.</li>\n<li>Design of AI applications, evaluation methodology, and identification of unreliable outputs.</li>\n<li>Speed and syntax are <strong>not</strong> assessment criteria.</li>\n</ul>",
+        "tags": [
+            "8+ Years",
+            ".NET",
+            "Azure AI Foundry",
+            "Kubernetes"
+        ],
+        "summary": "Senior AI Engineer will build Python AI services on Azure, integrating LLMs into lending workflows. Requires 8+ years .NET experience and AI expertise."
+    },
+    {
+        "job_title": "Senior Adobe Commerce Developer - Remote",
+        "company": "McFadyen Digital",
+        "url": "https://infopark.in/jobs/mcfadyen-digital/senior-adobe-commerce-developer-remote",
+        "location": "Infopark",
+        "closing_date": "29-Jan-2027",
+        "job_description": "<h2>Opportunity</h2>\n<p>Do you have a passion for technology and solving problems? Are you an innovative, self\u2011directed, confident professional who can work with minimal supervision? Highly self\u2011motivated with a head full of ideas? If yes, we want to talk to you!</p>\n<p>McFadyen Digital is looking for an A\u2011player to join our e\u2011commerce team. If you love working with Adobe Commerce and enjoy big challenges, let\u2019s discuss this amazing opportunity.</p>\n<h2>Responsibilities</h2>\n<h3>Top 5 Responsibilities</h3>\n<ul>\n<li>Develop and maintain scalable, high\u2011performance modules for Adobe Commerce 2 EE/Cloud, focusing on back\u2011end functionality.</li>\n<li>Write clean, modular, efficient PHP code following best practices and design patterns.</li>\n<li>Design and develop custom APIs, services, and integrations with third\u2011party applications.</li>\n<li>Optimize database queries and tune performance for high\u2011traffic environments using MySQL or other relational databases.</li>\n<li>Conduct unit testing, integration testing, and code reviews to ensure quality and security standards.</li>\n</ul>\n<h3>Additional Responsibilities</h3>\n<ul>\n<li>Collaborate with DevOps teams for CI/CD pipeline integration, automated deployments, and cloud hosting (AWS, Azure, GCP).</li>\n<li>Debug and resolve server\u2011side performance bottlenecks, security vulnerabilities, and scalability issues.</li>\n<li>Research and implement microservices architecture and headless commerce solutions for modern Adobe Commerce applications.</li>\n<li>Work with GraphQL and REST APIs for seamless data exchange between front\u2011end and back\u2011end systems.</li>\n<li>Stay up\u2011to\u2011date with Adobe Commerce security patches, upgrades, and best practices to maintain system integrity.</li>\n</ul>\n<h2>Qualifications</h2>\n<h3>Top 5 Qualifications</h3>\n<ul>\n<li>Strong expertise in PHP, Adobe Commerce 2 (EE/Cloud), and object\u2011oriented programming (OOP).</li>\n<li>Advanced experience with MySQL, including query optimization, indexing, and database design.</li>\n<li>Solid understanding of Adobe Commerce 2 system architecture, dependency injection (DI), repositories, and services.</li>\n<li>Experience developing custom Adobe Commerce extensions (payment, shipping, checkout, etc.) following Magento coding standards.</li>\n<li>Familiarity with Agile methodologies, version control (Git), and modern development workflows.</li>\n</ul>\n<h3>AI Development Experience</h3>\n<ul>\n<li>Hands\u2011on experience using Claude, Claude Code, GitHub Copilot, Cursor, or equivalent AI\u2011assisted development tools.</li>\n<li>Experience using AI tools for code generation, debugging, refactoring, testing, documentation, and technical investigation.</li>\n<li>Ability to guide AI coding tools to understand existing codebases, investigate issues, and implement changes.</li>\n<li>Strong engineering judgment to review, test, debug, and validate AI\u2011generated code before production use.</li>\n<li>Understanding of AI\u2011generated code risks involving security, authentication, authorization, data integrity, performance, and destructive operations.</li>\n<li>Familiarity with AI\u2011assisted development within established Git, pull\u2011request, code\u2011review, and automated testing workflows.</li>\n</ul>\n<h3>Additional Qualifications</h3>\n<ul>\n<li>Knowledge of Redis, Elasticsearch, and Varnish for caching and performance improvements.</li>\n<li>Experience with Docker, Kubernetes, and cloud platforms (AWS, Azure, GCP) is a plus.</li>\n<li>Strong understanding of RESTful APIs, GraphQL, and SOAP web services.</li>\n<li>Exposure to headless Magento (PWA, Vue Storefront, Adobe Commerce API) is an advantage.</li>\n<li>Familiarity with server\u2011side scripting, cron jobs, and performance monitoring tools.</li>\n<li>Experience with Mirakl or other marketplace platforms is a huge plus.</li>\n</ul>\n<h2>What We Can Offer You</h2>\n<ul>\n<li>A career with thought leaders who literally wrote the book on marketplace best practices.</li>\n<li>Work in the fast\u2011paced world of retail eCommerce, digital marketplaces, and platform businesses.</li>\n<li>Join first movers deploying new business models and strategies worldwide.</li>\n<li>Flat management structure without rigid hierarchy or bureaucracy.</li>\n<li>Culture that rewards creativity, innovation, risk\u2011taking, and teamwork.</li>\n</ul>\n<h2>Company Description</h2>\n<p>McFadyen Digital is a leading advisor and implementer of eCommerce marketplace solutions. Over 15 years we have built dozens of platforms generating billions of dollars in gross merchandise value (GMV). We have supported 10% of the Fortune 500 with their digital marketplace initiatives.</p>\n<p>More than 250 global brands\u2014including ABB, AB InBev, ACCO, Albertsons, American Red Cross, American Eagle Outfitters, US Army, and US Agriculture Dept\u2014trust us with their digital transformations. We operate global offices across the US, Brazil, and India. McFadyen Digital has been a trusted employer for 35 years and is certified as a Great Place to Work.</p>\n<p>Learn more at https://www.mcfadyen.com</p>\n<h2>Additional Information</h2>\n<h3>Core Values</h3>\n<ul>\n<li>Caring</li>\n<li>Adaptable</li>\n<li>Proactive Ownership</li>\n<li>Empowering Clients</li>\n</ul>\n<h3>Keywords</h3>\n<p>Adobe Commerce, Magento 2, Magento developer, Magento web developer, remote job, e\u2011commerce, agile, Adobe app builder.</p>\n<h3>eCommerce &amp; Marketplace Platforms</h3>\n<p><strong>Primary:</strong> Adobe Commerce (Magento), Adobe Edge Delivery Services (EDS).\n<strong>Additional Exposure:</strong> commercetools, Mirakl, Salesforce Commerce Cloud (SFCC), SAP Commerce Cloud (Hybris), BigCommerce, Shopify Plus, Oracle Commerce, Elastic Path, Spryker, and other enterprise commerce platforms.</p>\n<h3>Technology &amp; Tools</h3>\n<p>CRM (Salesforce), SaaS Sales, PIM (Product Information Management), CPQ (Configure Price Quote), CMS (Content Management Systems), OMS (Order Management Systems), ERP (Enterprise Resource Planning), BI Tools (Business Intelligence).</p>",
+        "tags": [
+            "5+ Years",
+            "Adobe Commerce",
+            "PHP",
+            "AI Development"
+        ],
+        "summary": "Senior Adobe Commerce developer needed to build high\u2011performance, AI\u2011enhanced eCommerce solutions. Must master PHP, MySQL, and cloud deployment."
+    },
+    {
+        "job_title": "UI/UX Designer (with HTML & CSS Skills)",
+        "company": "Kenland It Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/35041",
+        "location": "Technopark",
+        "closing_date": "01 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for a creative and detail\u2011oriented <strong>UI/UX Designer</strong> with <strong>1+ years</strong> of hands\u2011on experience to join our team. The ideal candidate should have a strong understanding of user\u2011centered design principles along with practical knowledge of HTML and CSS. You will be responsible for designing intuitive user interfaces and enhancing user experiences across web and digital platforms.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design visually appealing and user\u2011friendly UI/UX for web and mobile applications</li>\n<li>Translate user requirements and business needs into wireframes, mockups, and prototypes</li>\n<li>Create responsive designs and ensure consistency across platforms</li>\n<li>Collaborate with developers to implement designs using HTML and CSS</li>\n<li>Convert UI designs into responsive web pages using HTML, CSS, and Bootstrap</li>\n<li>Conduct basic user research and usability testing to improve user experience</li>\n<li>Design marketing creatives such as banners, brochures, posters, and digital assets</li>\n<li>Maintain and update design systems, style guides, and UI components</li>\n<li>Stay updated with the latest UI/UX trends, tools, and best practices</li>\n</ul>",
+        "tags": [
+            "1+ Years",
+            "UI/UX Design",
+            "HTML/CSS",
+            "Bootstrap"
+        ],
+        "summary": "Creative UI/UX Designer with 1+ year experience needed to craft intuitive web and mobile interfaces. Responsibilities include design, prototyping, and HTML/CSS implementation."
+    },
+    {
+        "job_title": "Senior Magento developer",
+        "company": "Kenland It Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/35040",
+        "location": "Technopark",
+        "closing_date": "01 Jan 2027",
+        "job_description": "<h2>Position: PHP Laravel Magento Developer</h2>\n<p><strong>Experience Required:</strong> 3-6 years</p>\n<p>We are seeking a skilled PHP Laravel Magento Developer to join our team. The ideal candidate will have expertise in PHP, Laravel, and Magento, with a strong background in developing and maintaining web applications and eCommerce platforms. You will work on building high\u2011performance, scalable solutions while ensuring security, reliability, and maintainability. Immediate joiners preferred.</p>\n<h3>Key Responsibilities</h3>\n<p><strong>Magento Development</strong>\n- Develop and customize Magento themes and extensions.\n- Configure and maintain Magento e\u2011commerce websites.\n- Implement new features and functionalities based on business requirements.</p>\n<p><strong>Backend Development</strong>\n- Build and maintain PHP\u2011based applications.\n- Optimize application performance and database queries.\n- Integrate third\u2011party APIs and services with Magento.</p>\n<p><strong>Code Quality</strong>\n- Write clean, scalable, and well\u2011documented code.\n- Conduct code reviews and optimize legacy code.</p>\n<p><strong>Collaboration</strong>\n- Work closely with UI/UX designers, front\u2011end developers, and stakeholders.\n- Provide technical solutions and recommendations.</p>\n<p><strong>Testing and Maintenance</strong>\n- Perform unit and integration testing.\n- Troubleshoot and resolve technical issues in a timely manner.</p>",
+        "tags": [
+            "3-6 Years",
+            "PHP",
+            "Laravel",
+            "Magento"
+        ],
+        "summary": "Seeking a PHP Laravel Magento Developer with 3-6 years experience to build and maintain high-performance eCommerce solutions. Immediate joiners preferred."
+    },
+    {
+        "job_title": "Operations Executive (Sales Order Processing, Logistics and eCommerce)",
+        "company": "Itwagon (P) Ltd",
+        "url": "https://technopark.in/job-details/35039",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Job Overview</h2>\n<p>We are looking for suitable candidates who will be responsible for supporting all stages of the sales cycle.</p>\n<h2>Duties and Responsibilities</h2>\n<ul>\n<li><strong>Sales order management</strong></li>\n<li><strong>Logistics management</strong> \u2013 liaise with delivery agents and ensure smooth product delivery</li>\n<li><strong>Inventory management</strong> and verification</li>\n<li>Liaise with customers to schedule delivery</li>\n<li>Track long\u2011term sales data</li>\n<li>Monitor and assist with customer retention</li>\n<li><strong>eCommerce activities</strong></li>\n<li>Availability to work extended hours or across different time zones to meet product delivery schedules</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Sales Order Management",
+            "Logistics Coordination",
+            "eCommerce"
+        ],
+        "summary": "Manage end-to-end sales cycle, including order, logistics, inventory, and eCommerce activities. Ensure timely delivery and support customer retention."
+    },
+    {
+        "job_title": "Procurement Executive",
+        "company": "Itwagon (P) Ltd",
+        "url": "https://technopark.in/job-details/35038",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for experienced candidates who will be responsible for procurement (IT Hardware) process. This job demands good communication skills in English.</p>\n<h2>Duties and Responsibilities</h2>\n<ul>\n<li>Responsible for sourcing of IT equipment, materials &amp; services and managing vendors.</li>\n<li>Identify, comprehend specifications and source products requested by clients.</li>\n<li>Estimate effective cost of items to be procured, adding up other expenses such as freight, warehousing, etc.</li>\n<li>Constantly find new vendors, distributors, manufacturers to ensure best pricing and quality.</li>\n<li>Prepare comparison of quotes, release purchase orders and follow up with suppliers for timely delivery of quality products.</li>\n<li>Ready to work extended hours or in different time zones to meet product delivery schedule.</li>\n</ul>",
+        "tags": [
+            "0+ Years",
+            "IT Hardware Procurement",
+            "Vendor Management",
+            "Cost Estimation"
+        ],
+        "summary": "Procure IT hardware, manage vendors, and control costs while ensuring timely delivery. Requires strong English communication and flexibility for extended hours."
+    },
+    {
+        "job_title": "Finance Executive",
+        "company": "Itwagon (P) Ltd",
+        "url": "https://technopark.in/job-details/35037",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Finance Executive \u2013 Singapore Distribution Company</h2>\n<p>We are seeking a <strong>Finance Executive</strong> to manage day\u2011to\u2011day finance functions for our client, a distribution company based in Singapore. This role involves developing and maintaining financial controls and systems aligned with organizational requirements, providing financial management expertise, and ensuring effective monitoring, control, and reporting.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Consolidate and finalize the organization\u2019s books of accounts.</li>\n<li>Develop, implement, and ensure compliance with internal financial and accounting policies and procedures.</li>\n<li>Maintain a thorough understanding of statutory and legal aspects related to payroll and income tax compliance.</li>\n<li>Oversee month\u2011end closing processes and corporate reporting.</li>\n<li>Lead and coordinate audits, preparing necessary documents for tax auditors to ensure timely completion.</li>\n<li>Prepare accurate and timely financial statements.</li>\n<li>Document and maintain complete and accurate supporting information for all financial transactions.</li>\n<li>Oversee and coordinate annual internal, external, and statutory audits, collaborating with auditors to resolve any issues.</li>\n<li>Conduct finance, accounting, and business analysis, providing insights to management.</li>\n</ul>",
+        "tags": [
+            "3-5 Years",
+            "Financial Reporting",
+            "Audit Management",
+            "Financial Controls"
+        ],
+        "summary": "Finance Executive oversees accounting, reporting, and audit functions for a Singapore distribution firm, ensuring compliance and strategic financial insights. Leads month\u2011end close and policy development."
+    },
+    {
+        "job_title": "Data Migration Architect / Lead",
+        "company": "Rq Technologies Llp ( Relq )",
+        "url": "https://technopark.in/job-details/35036",
+        "location": "Technopark",
+        "closing_date": "31 Dec 2026",
+        "job_description": "<h2>Location</h2>\n<p>Trivandrum, Kerala (Onsite \u2013 Work from Office)</p>\n<h2>Experience</h2>\n<p>12+ Years (Preferred)</p>\n<h2>Employment Type</h2>\n<p>Full-Time</p>\n<h2>Job Summary</h2>\n<p>We are looking for an experienced Data Migration Architect with strong technical expertise in enterprise data migration, data architecture, and people management. The ideal candidate will have hands\u2011on experience designing and executing complex data migration projects, leading technical teams, managing stakeholders, and ensuring successful data transformation and integration across enterprise systems.</p>\n<h2>Roles &amp; Responsibilities</h2>\n<h3>Data Migration &amp; Architecture</h3>\n<ul>\n<li>Design and implement end\u2011to\u2011end enterprise data migration strategies.</li>\n<li>Lead large\u2011scale data migration projects involving legacy systems, cloud platforms, and modern databases.</li>\n<li>Define migration architecture, data mapping, transformation, validation, and reconciliation processes.</li>\n<li>Ensure data integrity, security, quality, and performance throughout migration activities.</li>\n<li>Identify technical risks and develop mitigation strategies.</li>\n<li>Establish best practices for data migration frameworks and methodologies.</li>\n</ul>\n<h3>Technical Execution</h3>\n<ul>\n<li>Architect and oversee ETL/ELT processes and data integration pipelines.</li>\n<li>Apply hands\u2011on expertise in SQL, data modeling, and database technologies across on\u2011premises, cloud (Azure, AWS, or GCP), and hybrid environments.</li>\n<li>Enforce data governance, data quality, and master data management standards.</li>\n</ul>\n<h3>People Management &amp; Leadership</h3>\n<ul>\n<li>Lead, mentor, and manage teams of data engineers, developers, and migration specialists.</li>\n<li>Handle resource planning, workload allocation, and team development.</li>\n<li>Conduct performance reviews and support employee career development.</li>\n<li>Coordinate with cross\u2011functional teams to drive technical decision\u2011making and resolve complex migration challenges.</li>\n<li>Build a collaborative, high\u2011performing engineering team.</li>\n</ul>\n<h3>Project Delivery &amp; Stakeholder Management</h3>\n<ul>\n<li>Own technical delivery of enterprise data migration initiatives.</li>\n<li>Collaborate with business stakeholders, project managers, and solution architects.</li>\n<li>Define migration timelines, milestones, dependencies, and deliverables.</li>\n<li>Manage migration risks, production cutovers, and post\u2011migration stabilization.</li>\n<li>Communicate project progress, challenges, and solutions to senior leadership.</li>\n</ul>",
+        "tags": [
+            "12+ Years",
+            "Data Migration Architecture",
+            "ETL/ELT",
+            "Cloud Platforms (Azure, AWS, GCP)"
+        ],
+        "summary": "Lead enterprise data migration initiatives, designing architecture and overseeing ETL pipelines. Manage teams and stakeholders to ensure secure, high-quality data transformation."
+    },
+    {
+        "job_title": "QA Engineer",
+        "company": "Stackmod Innovations (P) Ltd",
+        "url": "https://technopark.in/job-details/35035",
+        "location": "Technopark",
+        "closing_date": "25 Jan 2027",
+        "job_description": "<h2>QA Engineer (Quality Assurance)</h2>\n<p><strong>Role Overview</strong>\n- Detail\u2011oriented and enthusiastic QA Engineer to join our team.</p>\n<p><strong>Key Responsibilities</strong>\n- Perform manual testing of web applications.\n- Perform manual testing of mobile applications.\n- Apply strong understanding of quality assurance processes.</p>\n<p><strong>Qualifications</strong>\n- Hands\u2011on experience in software testing, especially manual testing of web and mobile apps.\n- Strong grasp of QA methodologies.</p>\n<p><em>Contact information not provided.</em></p>",
+        "tags": [
+            "0-1 Years",
+            "Manual Testing",
+            "Web Applications",
+            "Mobile Applications"
+        ],
+        "summary": "Seeking a detail\u2011oriented QA Engineer to perform manual testing of web and mobile applications. Must understand QA processes and ensure software quality."
+    },
+    {
+        "job_title": "Senior Business Analyst",
+        "company": "Kenland It Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/35034",
+        "location": "Technopark",
+        "closing_date": "01 Jan 2027",
+        "job_description": "<h2>Senior Business Analyst</h2>\n<p><strong>Experience Required:</strong> 4+ years in IT or software development environments.</p>\n<p><strong>Key Responsibilities</strong>\n- Conduct requirement gathering sessions with clients and stakeholders via calls and meetings.\n- Translate business needs into clear, concise, and detailed functional and non-functional requirements.\n- Create use case diagrams, flowcharts, and wireframes as needed.\n- Act as liaison between client and technical team, ensuring clarity and consistency.\n- Participate in daily stand-ups, sprint planning, and project status meetings.\n- Assist in backlog grooming and creation of user stories in Agile environments.\n- Ensure timely and accurate communication with internal teams and external stakeholders.\n- Manage requirement changes using structured change control processes.\n- Contribute to product vision, roadmap discussions, and process improvements.</p>",
+        "tags": [
+            "4+ Years",
+            "Agile",
+            "Requirement Gathering",
+            "Stakeholder Management"
+        ],
+        "summary": "Senior Business Analyst with 4+ years IT experience drives requirement gathering and stakeholder communication in Agile projects. Ensures clear deliverables and project success."
+    },
+    {
+        "job_title": "Customer Care Executive",
+        "company": "Kenland It Solutions (P) Ltd",
+        "url": "https://technopark.in/job-details/35033",
+        "location": "Technopark",
+        "closing_date": "01 Jan 2027",
+        "job_description": "<h2>Position: Customer Care Executive</h2>\n<p><strong>Overview</strong>\nWe are seeking a proactive, customer\u2011focused Customer Care Executive to join our team. The role involves communicating with prospective and existing clients, introducing the company\u2019s products and services, identifying business opportunities, and building long\u2011term client relationships.</p>\n<p><strong>Key Responsibilities</strong>\n- Make outbound calls to prospective and existing clients to introduce the company\u2019s products and services.\n- Identify potential customers, understand their requirements, and generate business leads.\n- Communicate product and service information effectively to prospective clients.\n- Conduct regular follow\u2011ups with potential clients to develop business opportunities.\n- Handle client inquiries, feedback, and concerns professionally.\n- Coordinate with internal teams to address client requirements and ensure timely resolution.\n- Maintain accurate records of client interactions, inquiries, leads, and follow\u2011up activities.\n- Work towards achieving assigned calling, lead generation, and customer engagement targets.</p>\n<p><strong>Qualifications &amp; Skills</strong>\n- Excellent communication and interpersonal skills.\n- Positive attitude and strong customer service orientation.\n- Ability to understand customer requirements and ensure a positive client experience.</p>",
+        "tags": [
+            "0-1 Years",
+            "Customer Service",
+            "Lead Generation",
+            "Outbound Calls"
+        ],
+        "summary": "Proactive Customer Care Executive responsible for outbound outreach, lead generation, and client relationship management. Drives business opportunities while ensuring excellent client experience."
+    },
+    {
+        "job_title": "AI Video Content Creator and Motion Graphics Editor",
+        "company": "Acharya Panchakarma & Traditional Kerala Ayurveda (P) Ltd",
+        "url": "https://technopark.in/job-details/35032",
+        "location": "Technopark",
+        "closing_date": "10 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are looking for a highly creative <strong>AI Video Content Creator and Motion Graphics Editor</strong> who can produce engaging, innovative, and professional digital video content using modern AI technologies.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Create engaging promotional videos and marketing advertisements.</li>\n<li>Produce Instagram Reels, YouTube videos, short\u2011form videos, and digital campaigns.</li>\n<li>Generate AI\u2011powered video advertisements and creative brand content.</li>\n<li>Develop animated videos, motion graphics, titles, and visual effects.</li>\n<li>Produce professional explainer videos, product presentations, and corporate videos.</li>\n<li>Use AI tools to generate scripts, storyboards, images, animations, and video scenes.</li>\n<li>Develop attractive video content using AI avatars and AI voiceovers.</li>\n<li>Edit videos for different social\u2011media platforms and screen formats.</li>\n<li>Perform sound editing, colour correction, transitions, and final video enhancement.</li>\n<li>Create multiple creative versions of advertisements for marketing campaigns.</li>\n<li>Follow current social\u2011media video trends and AI content\u2011creation developments.</li>\n</ul>\n<h2>Required AI Tools and Software</h2>\n<h3>AI Video Creation</h3>\n<ul>\n<li>HeyGen</li>\n<li>Kling AI</li>\n<li>Google Gemini video tools</li>\n<li>Adobe Firefly</li>\n<li>Other AI video\u2011generation tools</li>\n</ul>\n<h3>Video Editing and Animation</h3>\n<ul>\n<li>Adobe Premiere Pro</li>\n<li>Adobe After Effects</li>\n<li>DaVinci Resolve</li>\n<li>CapCut</li>\n</ul>\n<h3>Creative AI Tools</h3>\n<ul>\n<li>Canva AI</li>\n<li>Midjourney</li>\n<li>AI image and animation tools</li>\n<li>AI voice\u2011over and text\u2011to\u2011speech platforms</li>\n<li>AI avatar and lip\u2011sync tools</li>\n</ul>",
+        "tags": [
+            "0+ Years",
+            "Adobe Premiere Pro",
+            "Adobe After Effects",
+            "Midjourney"
+        ],
+        "summary": "Seeking an AI Video Content Creator to produce promotional videos using AI tools and motion graphics. Must excel in editing, AI script generation, and trends."
+    },
+    {
+        "job_title": "AI Product Marketing & Demand Generation Lead - Remote",
+        "company": "Mcfadyen Consulting Software India (P) Ltd",
+        "url": "https://technopark.in/job-details/35031",
+        "location": "Technopark",
+        "closing_date": "28 Jan 2027",
+        "job_description": "<h2>Opportunity</h2>\n<p>Interested in using AI to market a platform about AI that is being built with AI? We are seeking an <strong>AI Product Marketing &amp; Demand Generation Lead</strong> to own both the product and the pipeline for <strong>AI Best Practices</strong>, a newly launched platform with an ambitious vision: to become the leading destination for AI business strategy, research, and discussion.</p>\n<p>As the senior marketing owner of the platform and a close partner to the CEO, you will set the product and demand\u2011generation strategy, shape the roadmap, launch new AI\u2011powered features, and build the engine that turns a growing, highly engaged audience into qualified leads for our sales team. This role is ideal for a hands\u2011on leader who already experiments with the latest AI tools, such as Claude Code, agents, and automation platforms, and wants to deploy them in production for large\u2011scale B2B marketing.</p>\n<h2>Responsibilities</h2>\n<h3>Top 5 Responsibilities</h3>\n<ul>\n<li>Own the product vision and roadmap for the AI Best Practices platform; set priorities, define requirements, and design high\u2011level features with the CEO and a team of seasoned enterprise architects and developers.</li>\n<li>Define the demand generation strategy and build a full\u2011funnel engine that converts platform traffic into qualified sales leads through email, paid media, retargeting, webinars, social channels, AEO/GEO, and automated multi\u2011channel sequences.</li>\n<li>Lead go\u2011to\u2011market for every launch, including positioning, messaging, audience segmentation, launch plans, and sales enablement for new platform features, tools, and content.</li>\n<li>Leverage GenAI and agentic tools to automate creation of video, audio, image, and text assets, while serving as the human\u2011in\u2011the\u2011loop reviewer of daily AI\u2011generated content, email drafts, reports, and automated workflows.</li>\n<li>Own lead and pipeline targets end\u2011to\u2011end, including lead scoring, handoff processes, CPL, conversion rates, and weekly/monthly reporting to the CEO with clear recommendations.</li>\n</ul>\n<h3>Additional Responsibilities</h3>\n<ul>\n<li>Design lead capture and conversion paths within the platform (gated content, newsletters, interactive tools, forms) to grow the contact database.</li>\n<li>Build, segment, and maintain contact databases in a CRM (HubSpot, GoHighLevel, or similar), enrich data with tools such as Lead Magic, ZoomInfo, or Clay, and run nurture and lifecycle programs.</li>\n<li>Plan and optimize paid media investment on Google Ads, LinkedIn Ads, and retargeting channels, focusing on CPL, cost per opportunity, and ROAS.</li>\n<li>Optimize and report on AEO, GEO, and SEO to grow domain authority on AI for eCommerce, marketplaces, and B2B commerce.</li>\n<li>Help develop AI\u2011powered tools that research, collect data, and create content from technology news, industry trends, new AI tool announcements, retailer/distributor news, and investor relations releases.</li>\n<li>Work with the development team to manage and accelerate feature development, QA, and production deployment timelines.</li>\n<li>Ensure UTMs, pixels, forms, landing pages, and CRM fields are accurate and functioning; run A/B tests and CRO experiments to improve conversion.</li>\n<li>Plan and promote webinars, partner co\u2011marketing campaigns, and content syndication programs.</li>\n<li>Track competitive platforms and buyer insights, using them to sharpen positioning and keep our solution ahead of the market.</li>\n<li>Research new tools, channels, and techniques; propose innovation through small tests; extend the platform with tools for marketing, sales, and strategy teams.</li>\n<li>Set standards, playbooks, and structured processes for campaigns, audiences, templates, and AI workflows, and ensure adherence.</li>\n<li>Guide and review work of AI agents, freelancers, agencies, and internal contributors; mentor team members on AI marketing practices.</li>\n<li>Own the marketing budget for the platform and recommend investments for highest return.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "GenAI",
+            "HubSpot",
+            "Paid Media"
+        ],
+        "summary": "Lead AI product marketing and demand generation for a new AI Best Practices platform, driving strategy, launches, and qualified pipeline."
+    },
+    {
+        "job_title": "Senior Adobe Commerce Developer - Remote",
+        "company": "Mcfadyen Consulting Software India (P) Ltd",
+        "url": "https://technopark.in/job-details/35030",
+        "location": "Technopark",
+        "closing_date": "28 Jan 2027",
+        "job_description": "<h2>Opportunity</h2>\n<p>Do you have a passion for technology and solving problems? Are you an innovative, self\u2011directed, confident individual who can work with minimal supervision? Are you highly self\u2011motivated with a head full of ideas? If you answered yes, we want to talk to you!</p>\n<p>McFadyen Digital is seeking an A\u2011player to join our e\u2011commerce team. Work with an overseas team, specialize in <strong>Adobe Commerce</strong>, and tackle big challenges.</p>\n<h2>Responsibilities</h2>\n<h3>Top 5 Responsibilities</h3>\n<ul>\n<li>Develop and maintain scalable, high\u2011performance modules for <strong>Adobe Commerce 2 EE/Cloud</strong> focusing on back\u2011end functionality.</li>\n<li>Write clean, modular, efficient <strong>PHP</strong> code following best practices and design patterns.</li>\n<li>Design and develop custom APIs, services, and integrations with third\u2011party applications.</li>\n<li>Optimize database queries and perform performance tuning for high\u2011traffic environments using <strong>MySQL</strong> or other relational databases.</li>\n<li>Conduct unit testing, integration testing, and code reviews to ensure quality and security standards.</li>\n</ul>\n<h3>Additional Responsibilities</h3>\n<ul>\n<li>Collaborate with DevOps teams for CI/CD pipeline integration, automated deployments, and cloud hosting (AWS, Azure, GCP).</li>\n<li>Debug and resolve server\u2011side performance bottlenecks, security vulnerabilities, and scalability issues.</li>\n<li>Research and implement microservices architecture and headless commerce solutions for modern Adobe Commerce applications.</li>\n<li>Work with <strong>GraphQL</strong> and <strong>REST</strong> APIs for seamless data exchange between front\u2011end and back\u2011end systems.</li>\n<li>Stay up\u2011to\u2011date with Adobe Commerce security patches, upgrades, and best practices to maintain system integrity.</li>\n</ul>",
+        "tags": [
+            "3+ Years",
+            "Adobe Commerce",
+            "PHP",
+            "MySQL"
+        ],
+        "summary": "Senior Adobe Commerce developer needed to build high\u2011performance back\u2011end modules and integrations. Must excel in PHP, MySQL, and cloud\u2011based CI/CD pipelines."
+    },
+    {
+        "job_title": "AI-ML Architect",
+        "company": "Reflections Info Systems (P) Ltd",
+        "url": "https://technopark.in/job-details/35029",
+        "location": "Technopark",
+        "closing_date": "08 Jan 2027",
+        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a <strong>10+ years experienced AI\u2011ML Architect</strong> to own the architecture of machine learning, Generative AI, and agentic solutions for enterprise clients in BFSI and other industries. You will set technical direction, select models and platforms, and stay close to code for prototyping and review.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Own reference architectures, design standards, and architecture decision records for ML, GenAI, and agentic solutions; conduct design reviews across delivery teams.</li>\n<li>Lead model and platform selection, evaluating commercial and open\u2011weight models and managed services on quality, latency, cost, and data residency; prepare effort estimates and total cost of ownership for proposals.</li>\n<li>Advise client CIO and CTO teams through discovery workshops to identify AI use cases, assess data readiness, and define business outcomes.</li>\n<li>Design agentic and multi\u2011agent systems, including orchestration, tool calling, memory, MCP\u2011based access to enterprise tools and data, and human approval for high\u2011impact actions.</li>\n<li>Build proofs of concept in Python, review code, and transition ML and GenAI solutions to secure, monitored production in the cloud or on\u2011premises.</li>\n<li>Implement evaluation gates using golden datasets, LLM\u2011as\u2011judge scoring, agent trajectory checks, and regression tests; monitor latency, errors, token usage, and cost.</li>\n<li>Define guardrails and responsible AI governance: prompt\u2011injection defenses, PII handling, least\u2011privilege tool access, verified model/library dependencies, and audit trails for compliance.</li>\n<li>Align solutions for regulated BFSI clients with applicable regulations such as RBI model risk guidance, India\u2019s DPDP Act, and the EU AI Act.</li>\n<li>Set cost and latency targets per use case and achieve them via model routing, caching, token budgets, inference sizing, and GPU capacity planning.</li>\n<li>Mentor engineers and data scientists, build reusable AI practice accelerators, and introduce AI\u2011assisted engineering practices like coding agents.</li>\n</ul>",
+        "tags": [
+            "10+ Years",
+            "Machine Learning",
+            "Generative AI",
+            "Python"
+        ],
+        "summary": "Lead AI/ML architecture for enterprise GenAI and agentic solutions, guiding design, implementation, and governance. Mentor teams and ensure secure, compliant production."
+    },
+    {
+        "job_title": "Full Stack Dev Lead",
+        "company": "Reflections Info Systems (P) Ltd",
+        "url": "https://technopark.in/job-details/35028",
+        "location": "Technopark",
+        "closing_date": "08 Jan 2027",
+        "job_description": "<h2>Full Stack Development Lead</h2>\n<p>We are hiring a <strong>Full Stack Dev Lead</strong> to lead a team of full\u2011stack developers and set the technical standard for how we build, review, document, and support software. You will be hands\u2011on, and you will enjoy teaching and mentoring as much as building.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Lead and mentor a team of full\u2011stack developers: plan the work, set technical direction, and unblock the team day\u2011to\u2011day.</li>\n<li>Own the front end: design and review <strong>React</strong> components, routing, state management, and server\u2011side rendering in <strong>Next.js</strong> with <strong>TypeScript</strong>.</li>\n<li>Own the back end: design and review <strong>Python (Flask)</strong> REST APIs, database schemas and migrations, and scheduled or background processing.</li>\n<li>Build and run applications on <strong>Microsoft Azure</strong>, with secure sign\u2011in through <strong>Entra ID</strong>, containers, and CI/CD pipelines.</li>\n<li>Set standards for code review, security, maintainability, and automated testing\u2014from unit tests to end\u2011to\u2011end.</li>\n<li>Run walk\u2011throughs and hands\u2011on sessions that build the team\u2019s knowledge, then check understanding by having engineers explain it back.</li>\n<li>Produce clear design documentation: screens, APIs, data, background jobs, and integrations.</li>\n<li>Be the senior escalation point for production issues, and lead root\u2011cause analysis, fixes, and upgrades of out\u2011of\u2011date components.</li>\n<li>Work with architects, quality engineers, business analysts, and product owners to keep delivery on track.</li>\n</ul>",
+        "tags": [
+            "5+ Years",
+            "React",
+            "Python (Flask)",
+            "Microsoft Azure"
+        ],
+        "summary": "Lead a full\u2011stack team, overseeing React/Next.js front\u2011end and Python/Flask back\u2011end development on Azure. Mentor engineers and ensure high\u2011quality, secure delivery."
+    },
+    {
+        "job_title": "Director\u2013 Data & AI Business Growth",
+        "company": "Reflections Info Systems (P) Ltd",
+        "url": "https://technopark.in/job-details/35027",
+        "location": "Technopark",
+        "closing_date": "08 Jan 2027",
+        "job_description": "<h2>Introduction</h2>\n<p>We are looking for a <strong>Data &amp; AI Business Leader</strong> with an entrepreneurial mindset to build and scale Reflections' Data &amp; AI business into a differentiated, profitable growth engine. The individual will own business growth strategy, revenue and bookings targets, go\u2011to\u2011market execution, new customer acquisition, strategic account expansion, and technology partnerships. The role requires proven ability to identify market opportunities, develop compelling service propositions, establish executive\u2011level customer relationships, originate strategic opportunities, and convert them into profitable business. The successful candidate will combine strong commercial and business leadership with deep technical acumen across enterprise data platforms, classical AI, data science, and modern generative and agentic AI. This is a business growth leadership role, suited to a former architect, technologist, or consulting leader who has evolved into owning revenue and growth.</p>\n<h2>Responsibilities</h2>\n<h3>Business Strategy and Revenue Growth</h3>\n<ul>\n<li>Define and execute growth strategy for Reflections' Data &amp; AI business with clear revenue, bookings, and profitability objectives.</li>\n<li>Identify priority industries, customer segments, target accounts, and market opportunities across data modernisation, predictive AI, GenAI, and agentic AI.</li>\n<li>Own the business pipeline, revenue forecast, bookings performance, and overall commercial outcomes.</li>\n<li>Build a balanced portfolio of opportunities across data platforms, data science, generative AI, and agentic solutions, prioritising measurable customer value and repeatable revenue.</li>\n<li>Build a predictable growth engine balancing existing\u2011account expansion with new customer acquisition.</li>\n</ul>\n<h3>New Customer Acquisition and Account Expansion</h3>\n<ul>\n<li>Personally drive new customer acquisition through executive relationships, industry networks, referrals, strategic prospecting, and partnerships.</li>\n<li>Build relationships with CIOs, CTOs, CDOs, CAIOs, and senior business decision\u2011makers.</li>\n<li>Lead strategic pursuits and complex consultative sales cycles from opportunity identification through negotiation and closure.</li>\n<li>Develop account expansion strategies in collaboration with sales and account management teams.</li>\n<li>Identify opportunities to deepen Reflections' presence within strategic customers.</li>\n</ul>\n<h3>Go\u2011to\u2011Market and Service Proposition Development</h3>\n<ul>\n<li>Develop and execute a focused go\u2011to\u2011market strategy for the Data &amp; AI business.</li>\n<li>Create differentiated service propositions aligned with customer needs, market demand, and Reflections' capabilities.</li>\n<li>Identify opportunities for industry\u2011led Data &amp; AI offerings across BFSI, Retail, Manufacturing, and Engineering.</li>\n<li>Develop technology\u2011led propositions around data engineering, cloud data modernisation, analytics, governance, data science, predictive modelling, machine learning, GenAI, enterprise knowledge AI, and agentic automation.</li>\n<li>Package AI\u2011led offerings spanning statistical modelling, regression, classification, forecasting, optimisation, recommendation systems, and MLOps/model lifecycle services.</li>\n<li>Shape customer propositions for modern AI applications, retrieval\u2011augmented generation, enterprise search, copilots, AI agents, multi\u2011agent workflows, and LLMOps/agent observability, embedding responsible AI, security, and governance.</li>\n<li>Lead market\u2011facing initiatives such as customer workshops, executive briefings, industry events, and targeted campaigns.</li>\n</ul>\n<h3>Technology Alliances and Ecosystem Development</h3>\n<ul>\n<li>Build strategic relationships with technology partners such as Microsoft, Snowflake, Databricks, AWS, Google Cloud, Anthropic, OpenAI, and other relevant ecosystem providers.</li>\n<li>Develop joint go\u2011to\u2011market plans, co\u2011selling initiatives, and partner\u2011led opportunities.</li>\n<li>Leverage partner programmes, investments, and capabilities to generate qualified pipeline and business.</li>\n<li>Develop co\u2011innovation and co\u2011sell motions with AI model providers, AI engineering platforms, and specialist ecosystem partners.</li>\n</ul>\n<h3>Commercial, Pre\u2011Sales and Organisation Leadership</h3>\n<ul>\n<li>Own commercial performance, including revenue, bookings, gross margins, pricing, and profitability.</li>\n<li>Lead strategic pre\u2011sales engagements, proposals, AI use\u2011case discovery, solution positioning, and commercial negotiations, working with data scientists, AI architects, solution architects, and delivery teams.</li>\n<li>Ensure customer commitments are commercially viable and aligned with delivery capabilities.</li>\n<li>Translate AI opportunities into credible value cases, feasibility assessments, build\u2011versus\u2011buy decisions, delivery models, and outcome\u2011led commercial proposals.</li>\n<li>Build Data &amp; AI capabilities, leadership depth, specialist talent, and reusable accelerators required to support the business growth strategy.</li>\n<li>Foster a culture of customer focus, commercial ownership, collaboration, and accountability.</li>\n</ul>",
+        "tags": [
+            "10+ Years",
+            "Enterprise Data Platforms",
+            "Generative AI",
+            "Strategic Partnerships"
+        ],
+        "summary": "Senior leader to drive Reflections' Data & AI business growth, shaping strategy, revenue, and partnerships across modern AI and data platforms."
+    },
+    {
+        "job_title": "SAP S/4HANA \u2013 ABAP Developer",
+        "company": "Reflections Info Systems (P) Ltd",
+        "url": "https://technopark.in/job-details/35026",
+        "location": "Technopark",
+        "closing_date": "08 Jan 2027",
+        "job_description": "<h2>Introduction</h2>\n<p>We are looking for <strong>5+ years</strong> experienced candidates for this role.</p>",
+        "tags": [
+            "5+ Years",
+            "N/A",
+            "N/A",
+            "N/A"
+        ],
+        "summary": "Seeking candidates with over 5 years of experience. Role details will be discussed."
+    },
+    {
+        "job_title": "SAP S/4HANA \u2013 SD and MM Analyst",
+        "company": "Reflections Info Systems (P) Ltd",
+        "url": "https://technopark.in/job-details/35025",
+        "location": "Technopark",
+        "closing_date": "08 Jan 2027",
+        "job_description": "<h2>Introduction</h2>\n<p>We are looking for <strong>5+ years</strong> experienced candidates for this role.</p>",
+        "tags": [
+            "5+ Years",
+            "Professional",
+            "Leadership",
+            "Communication"
+        ],
+        "summary": "Seeking candidates with over five years of experience. Ideal for professionals ready to contribute immediately."
+    },
+    {
+        "job_title": "Customer Success Executive",
+        "company": "Way Dot Com (P) Ltd",
+        "url": "https://technopark.in/job-details/35024",
+        "location": "Technopark",
+        "closing_date": "25 Dec 2026",
+        "job_description": "<h2>Customer Success Executive</h2>\n<p><strong>Apply Now:</strong> https://waydot.greythr.com/hire/jobs/customer-success-executive</p>\n<p>We are looking for a proactive and customer\u2011focused <strong>Customer Success Executive</strong> to join our team. In this role, you will be the first point of contact for customers, providing exceptional support and ensuring a seamless customer experience. You will handle customer inquiries, resolve issues efficiently, and work closely with internal teams to deliver timely solutions. If you enjoy helping people, solving problems, and building positive customer relationships, we'd love to hear from you.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>Respond to customer inquiries via phone, email, chat, or social media.</li>\n<li>Troubleshoot customer issues and provide timely and effective solutions.</li>\n<li>Assist customers with product inquiries, order status, returns, and general support.</li>\n<li>Record and maintain accurate customer information and interaction details in the CRM system.</li>\n<li>Escalate complex customer issues to the appropriate team when necessary.</li>\n<li>Track customer feedback and satisfaction to identify opportunities for service improvement.</li>\n<li>Ensure every customer interaction is handled professionally, courteously, and efficiently.</li>\n<li>Collaborate with cross\u2011functional teams to resolve customer concerns and improve the overall customer experience.</li>\n</ul>",
+        "tags": [
+            "0-1 Years",
+            "Customer Support",
+            "CRM",
+            "Communication"
+        ],
+        "summary": "Customer Success Executive provides first\u2011line support, resolves issues, and collaborates across teams to enhance the customer experience. Strong communication and CRM skills required."
+    },
+    {
         "job_title": "Server & Hosting Support Engineer",
         "company": "Phases India Technology Solutions Pvt Ltd.",
         "url": "https://infopark.in/jobs/phases-india-technology-solutions-pvt-ltd/server-hosting-support-engineer-1",
@@ -1425,51 +1860,6 @@
         "summary": "Seeking a Business Development Executive to drive lead generation and client acquisition in digital marketing. Must have 1+ year sales/marketing experience."
     },
     {
-        "job_title": "DIGITAL MARKETER",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34959",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>About the Role</h2>\n<p><strong>Company:</strong> Trainonex Solutions Pvt. Ltd.\n<strong>Location:</strong> Technopark</p>\n<p>Trainonex Solutions Pvt. Ltd. is seeking a creative, performance\u2011driven, result\u2011oriented <strong>Digital Marketer</strong> with a minimum of <strong>1 year</strong> of experience. The ideal candidate will have hands\u2011on experience in digital marketing, social media management, content planning, paid advertising, and lead generation. Responsibilities include developing and executing effective digital marketing strategies to strengthen brand presence, increase audience engagement, and generate measurable business results.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Develop and execute digital marketing strategies aligned with business objectives.</li>\n<li>Plan and manage monthly content calendars, campaigns, and promotional activities.</li>\n<li>Create and coordinate engaging content, including social media posts, reels, campaigns, and other digital creatives.</li>\n<li>Plan, launch, monitor, and optimize Meta Ads and other paid digital campaigns.</li>\n<li>Generate, monitor, and analyze leads from digital marketing campaigns.</li>\n<li>Track campaign performance and prepare regular performance reports.</li>\n<li>Analyze audience behaviour, engagement, reach, conversions, and other key performance metrics.</li>\n<li>Conduct competitor and market research to identify new digital marketing opportunities.</li>\n<li>Collaborate closely with creative and business development teams to ensure effective campaign execution.</li>\n<li>Stay updated with the latest digital marketing trends, social media algorithms, advertising tools, and industry best practices.</li>\n<li>Continuously test and optimize campaigns to improve reach, engagement, lead quality, and conversions.</li>\n</ul>",
-        "tags": [
-            "1+ Years",
-            "Digital Marketing",
-            "Social Media Management",
-            "Paid Advertising"
-        ],
-        "summary": "Seeking a creative Digital Marketer with 1+ year experience to develop strategies, manage content, and run paid campaigns, driving brand growth, engagement, and leads."
-    },
-    {
-        "job_title": "Graphic Designer",
-        "company": "Trainonex Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34958",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Job Overview</h2>\n<p><strong>Company:</strong> Trainonex Solutions Pvt. Ltd.\n<strong>Position:</strong> Graphic Designer\n<strong>Experience Required:</strong> Minimum 1 year</p>\n<p>Trainonex Solutions Pvt. Ltd. is looking for a creative and talented Graphic Designer with a strong creative mindset, good design skills, and the ability to create visually appealing graphics for digital marketing campaigns, social media platforms, and promotional activities.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design creative social media posts, banners, advertisements, and promotional materials.</li>\n<li>Create engaging graphics for digital marketing campaigns across various social media platforms.</li>\n<li>Develop creative concepts and layouts in accordance with company branding guidelines.</li>\n<li>Collaborate with the digital marketing and content teams to understand design requirements.</li>\n<li>Design brochures, flyers, presentations, and other marketing materials.</li>\n<li>Edit and enhance images, illustrations, and other visual assets.</li>\n<li>Maintain consistency in design quality, typography, colour schemes, and visual presentation.</li>\n<li>Incorporate feedback and make necessary revisions to designs.</li>\n<li>Manage multiple design projects and complete assigned tasks within deadlines.</li>\n<li>Stay updated with current graphic design trends, tools, and creative techniques.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Monthly Salary:</strong> \u20b920,000 onwards (based on experience and skills).</li>\n<li>Opportunity to work on real-time digital marketing and branding projects.</li>\n<li>Exposure to diverse creative projects and campaigns.</li>\n<li>Professional growth and skill development.</li>\n<li>Collaborative and creative working environment.</li>\n</ul>",
-        "tags": [
-            "1+ Years",
-            "Graphic Design",
-            "Adobe Photoshop",
-            "Social Media Marketing"
-        ],
-        "summary": "Creative Graphic Designer needed to produce digital marketing visuals and promotional materials. Join Trainonex Solutions for real\u2011time projects and growth."
-    },
-    {
-        "job_title": "Business Development Executive/ Telecaller",
-        "company": "Honeykode Technologies (P) Ltd",
-        "url": "https://technopark.in/job-details/34957",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Requirements</h2>\n<ul>\n<li>Minimum: +2 / Diploma / Graduate</li>\n<li>Experience: 1\u20132 years in telecalling, telesales, or business development</li>\n<li>Fluency in English and regional languages</li>\n</ul>\n<h2>Responsibilities</h2>\n<ul>\n<li>Make outbound calls to prospective clients and promote company products/services</li>\n<li>Understand customer needs and offer suitable solutions</li>\n<li>Maintain a database of leads and contacts using CRM tools</li>\n<li>Follow up on leads generated through various marketing campaigns</li>\n<li>Achieve daily, weekly, and monthly targets</li>\n<li>Schedule meetings or product demos for the field sales team</li>\n<li>Handle customer queries professionally</li>\n<li>Keep records of calls and customer responses</li>\n<li>Build and maintain strong client relationships</li>\n<li>Collaborate with marketing and sales teams to drive conversions</li>\n</ul>",
-        "tags": [
-            "1-2 Years",
-            "Telecalling",
-            "CRM",
-            "Lead Generation"
-        ],
-        "summary": "Telecalling & business development role requiring 1-2 years experience. Generate leads, manage CRM, and support sales team to meet targets."
-    },
-    {
         "job_title": "Senior Angular Developer",
         "company": "Fakeeh Technologies  (P) Ltd",
         "url": "https://technopark.in/job-details/34956",
@@ -1528,35 +1918,5 @@
             "Certified Coder"
         ],
         "summary": "Medvance Health seeks certified fresher medical coders for a full-time on-site role in Technopark, offering surgery coding training and up to \u20b915k monthly."
-    },
-    {
-        "job_title": "Senior Magento developer",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34952",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p>We are seeking a skilled <strong>PHP Laravel Magento Developer</strong> with <strong>3-6 years</strong> of experience. The ideal candidate will have expertise in PHP, Laravel, and Magento, with a strong background in developing and maintaining web applications and eCommerce platforms. You will work on building high\u2011performance, scalable solutions while ensuring security, reliability, and maintainability. Immediate joiners preferred.</p>\n<h2>Key Responsibilities</h2>\n<h3>Magento Development</h3>\n<ul>\n<li>Develop and customize Magento themes and extensions.</li>\n<li>Configure and maintain Magento e\u2011commerce websites.</li>\n<li>Implement new features and functionalities based on business requirements.</li>\n</ul>\n<h3>Backend Development</h3>\n<ul>\n<li>Build and maintain PHP\u2011based applications.</li>\n<li>Optimize application performance and database queries.</li>\n<li>Integrate third\u2011party APIs and services with Magento.</li>\n</ul>\n<h3>Code Quality</h3>\n<ul>\n<li>Write clean, scalable, and well\u2011documented code.</li>\n<li>Conduct code reviews and optimize legacy code.</li>\n</ul>\n<h3>Collaboration</h3>\n<ul>\n<li>Work closely with UI/UX designers, front\u2011end developers, and stakeholders.</li>\n<li>Provide technical solutions and recommendations.</li>\n</ul>\n<h3>Testing and Maintenance</h3>\n<ul>\n<li>Perform unit and integration testing.</li>\n<li>Troubleshoot and resolve technical issues in a timely manner.</li>\n</ul>",
-        "tags": [
-            "3-6 Years",
-            "PHP",
-            "Laravel",
-            "Magento"
-        ],
-        "summary": "Seeking a PHP Laravel Magento Developer with 3-6 years experience to build and maintain high-performance eCommerce solutions. Responsibilities include development, optimization, testing, and collaboration."
-    },
-    {
-        "job_title": "Senior Business Analyst",
-        "company": "Kenland It Solutions (P) Ltd",
-        "url": "https://technopark.in/job-details/34951",
-        "location": "Technopark",
-        "closing_date": "23 Dec 2026",
-        "job_description": "<h2>Position Overview</h2>\n<p><strong>Title:</strong> Senior Business Analyst\n<strong>Experience Required:</strong> 4+ years in IT or software development environments</p>\n<p>The ideal candidate will gather and analyze business requirements, facilitate communication between stakeholders and technical teams, and ensure project deliverables meet business needs. This key role directly contributes to project success by enabling effective planning, development, and execution.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Conduct requirement gathering sessions with clients and stakeholders via calls and meetings.</li>\n<li>Translate business needs into clear, concise, and detailed functional and non\u2011functional requirements.</li>\n<li>Create use case diagrams, flowcharts, and wireframes where applicable.</li>\n<li>Act as the liaison between the client and the technical team, ensuring clarity and consistency.</li>\n<li>Participate in daily stand\u2011ups, sprint planning, and project status meetings.</li>\n<li>Assist in backlog grooming and creation of user stories in Agile environments.</li>\n<li>Ensure timely and accurate communication with internal teams and external stakeholders.</li>\n<li>Manage requirement changes using structured change control processes.</li>\n<li>Contribute to product vision, roadmap discussions, and process improvements.</li>\n</ul>",
-        "tags": [
-            "4+ Years",
-            "Agile",
-            "Requirements Gathering",
-            "Stakeholder Management"
-        ],
-        "summary": "Senior Business Analyst with 4+ years IT experience leads requirement gathering, stakeholder liaison, and Agile delivery to ensure project success."
     }
 ]
